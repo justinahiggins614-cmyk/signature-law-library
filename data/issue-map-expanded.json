@@ -1,0 +1,9067 @@
+[
+ {
+  "issue": "assault",
+  "keywords": [
+   "assault",
+   "attack",
+   "hit",
+   "struck"
+  ],
+  "alike": [
+   "aggravated-assault",
+   "battery",
+   "sexual-assault"
+  ],
+  "category": "person"
+ },
+ {
+  "issue": "battery",
+  "keywords": [
+   "battery"
+  ],
+  "alike": [
+   "aggravated-assault",
+   "assault",
+   "domestic-violence"
+  ],
+  "category": "person"
+ },
+ {
+  "issue": "aggravated-assault",
+  "keywords": [
+   "aggravated",
+   "aggravated assault",
+   "assault"
+  ],
+  "alike": [
+   "assault",
+   "battery",
+   "child-abuse",
+   "domestic-violence",
+   "sexual-assault"
+  ],
+  "category": "person"
+ },
+ {
+  "issue": "domestic-violence",
+  "keywords": [
+   "domestic",
+   "domestic violence",
+   "violence"
+  ],
+  "alike": [
+   "aggravated-assault",
+   "battery",
+   "child-abuse",
+   "child-neglect",
+   "domestic-protective-order-violation"
+  ],
+  "category": "person"
+ },
+ {
+  "issue": "child-abuse",
+  "keywords": [
+   "abuse",
+   "child",
+   "child abuse"
+  ],
+  "alike": [
+   "abuse-of-authority",
+   "aggravated-assault",
+   "child-abduction-by-parent",
+   "child-custody-violation",
+   "child-exploitation-online",
+   "child-labor-violation",
+   "child-neglect",
+   "child-restraint-violation",
+   "child-support-nonpayment",
+   "debt-collection-abuse",
+   "domestic-violence",
+   "elder-abuse"
+  ],
+  "category": "person"
+ },
+ {
+  "issue": "child-neglect",
+  "keywords": [
+   "child",
+   "child neglect",
+   "neglect"
+  ],
+  "alike": [
+   "animal-neglect",
+   "child-abduction-by-parent",
+   "child-abuse",
+   "child-custody-violation",
+   "child-exploitation-online",
+   "child-labor-violation",
+   "child-restraint-violation",
+   "child-support-nonpayment",
+   "domestic-violence",
+   "elder-abuse",
+   "failure-to-report-child-abuse",
+   "nursing-home-neglect"
+  ],
+  "category": "person"
+ },
+ {
+  "issue": "elder-abuse",
+  "keywords": [
+   "abuse",
+   "elder",
+   "elder abuse"
+  ],
+  "alike": [
+   "abuse-of-authority",
+   "child-abuse",
+   "child-neglect",
+   "debt-collection-abuse",
+   "elder-guardianship-abuse",
+   "failure-to-report-child-abuse",
+   "harassment",
+   "monopoly-abuse",
+   "power-of-attorney-abuse",
+   "prisoner-abuse",
+   "stalking"
+  ],
+  "category": "person"
+ },
+ {
+  "issue": "stalking",
+  "keywords": [
+   "stalking"
+  ],
+  "alike": [
+   "child-neglect",
+   "elder-abuse",
+   "harassment",
+   "intimidation"
+  ],
+  "category": "person"
+ },
+ {
+  "issue": "harassment",
+  "keywords": [
+   "harassing",
+   "harassment",
+   "stalked"
+  ],
+  "alike": [
+   "elder-abuse",
+   "intimidation",
+   "online-harassment",
+   "sexual-harassment",
+   "sexual-harassment-at-work",
+   "stalking",
+   "threats",
+   "workplace-harassment"
+  ],
+  "category": "person"
+ },
+ {
+  "issue": "intimidation",
+  "keywords": [
+   "intimidation"
+  ],
+  "alike": [
+   "harassment",
+   "kidnapping",
+   "stalking",
+   "threats",
+   "voter-intimidation-by-official",
+   "witness-intimidation"
+  ],
+  "category": "person"
+ },
+ {
+  "issue": "threats",
+  "keywords": [
+   "threats"
+  ],
+  "alike": [
+   "false-imprisonment",
+   "harassment",
+   "intimidation",
+   "kidnapping",
+   "terroristic-threats"
+  ],
+  "category": "person"
+ },
+ {
+  "issue": "kidnapping",
+  "keywords": [
+   "kidnapping"
+  ],
+  "alike": [
+   "false-imprisonment",
+   "human-trafficking",
+   "intimidation",
+   "threats"
+  ],
+  "category": "person"
+ },
+ {
+  "issue": "false-imprisonment",
+  "keywords": [
+   "false",
+   "false imprisonment",
+   "imprisonment"
+  ],
+  "alike": [
+   "false-advertising",
+   "false-arrest",
+   "false-claims-act-violation",
+   "false-financial-statement",
+   "false-license-plate",
+   "false-light-privacy",
+   "human-trafficking",
+   "kidnapping",
+   "sexual-assault",
+   "threats"
+  ],
+  "category": "person"
+ },
+ {
+  "issue": "human-trafficking",
+  "keywords": [
+   "human",
+   "human trafficking",
+   "trafficking"
+  ],
+  "alike": [
+   "drug-trafficking",
+   "false-imprisonment",
+   "firearm-trafficking",
+   "human-smuggling",
+   "kidnapping",
+   "sexual-assault",
+   "sexual-harassment"
+  ],
+  "category": "person"
+ },
+ {
+  "issue": "sexual-assault",
+  "keywords": [
+   "assault",
+   "sexual",
+   "sexual assault"
+  ],
+  "alike": [
+   "aggravated-assault",
+   "assault",
+   "false-imprisonment",
+   "homicide",
+   "human-trafficking",
+   "sexual-harassment",
+   "sexual-harassment-at-work"
+  ],
+  "category": "person"
+ },
+ {
+  "issue": "sexual-harassment",
+  "keywords": [
+   "harassment",
+   "sexual",
+   "sexual harassment"
+  ],
+  "alike": [
+   "harassment",
+   "homicide",
+   "human-trafficking",
+   "manslaughter",
+   "online-harassment",
+   "sexual-assault",
+   "sexual-harassment-at-work",
+   "workplace-harassment"
+  ],
+  "category": "person"
+ },
+ {
+  "issue": "homicide",
+  "keywords": [
+   "homicide"
+  ],
+  "alike": [
+   "manslaughter",
+   "reckless-endangerment",
+   "sexual-assault",
+   "sexual-harassment",
+   "vehicular-homicide"
+  ],
+  "category": "person"
+ },
+ {
+  "issue": "manslaughter",
+  "keywords": [
+   "manslaughter"
+  ],
+  "alike": [
+   "coercion",
+   "homicide",
+   "reckless-endangerment",
+   "sexual-harassment"
+  ],
+  "category": "person"
+ },
+ {
+  "issue": "reckless-endangerment",
+  "keywords": [
+   "endangerment",
+   "reckless",
+   "reckless endangerment"
+  ],
+  "alike": [
+   "coercion",
+   "extortion",
+   "homicide",
+   "manslaughter",
+   "reckless-driving"
+  ],
+  "category": "person"
+ },
+ {
+  "issue": "coercion",
+  "keywords": [
+   "coercion"
+  ],
+  "alike": [
+   "blackmail",
+   "extortion",
+   "manslaughter",
+   "reckless-endangerment"
+  ],
+  "category": "person"
+ },
+ {
+  "issue": "extortion",
+  "keywords": [
+   "extortion"
+  ],
+  "alike": [
+   "blackmail",
+   "coercion",
+   "reckless-endangerment",
+   "witness-intimidation"
+  ],
+  "category": "person"
+ },
+ {
+  "issue": "blackmail",
+  "keywords": [
+   "blackmail"
+  ],
+  "alike": [
+   "coercion",
+   "extortion",
+   "retaliation",
+   "witness-intimidation"
+  ],
+  "category": "person"
+ },
+ {
+  "issue": "witness-intimidation",
+  "keywords": [
+   "intimidation",
+   "witness",
+   "witness intimidation"
+  ],
+  "alike": [
+   "blackmail",
+   "extortion",
+   "hate-crime",
+   "intimidation",
+   "retaliation",
+   "voter-intimidation-by-official"
+  ],
+  "category": "person"
+ },
+ {
+  "issue": "retaliation",
+  "keywords": [
+   "retaliation"
+  ],
+  "alike": [
+   "blackmail",
+   "bullying",
+   "fair-housing-retaliation",
+   "first-amendment-retaliation",
+   "hate-crime",
+   "retaliation-at-work",
+   "whistleblower-retaliation",
+   "witness-intimidation"
+  ],
+  "category": "person"
+ },
+ {
+  "issue": "hate-crime",
+  "keywords": [
+   "crime",
+   "hate",
+   "hate crime"
+  ],
+  "alike": [
+   "bullying",
+   "hazing",
+   "retaliation",
+   "witness-intimidation"
+  ],
+  "category": "person"
+ },
+ {
+  "issue": "bullying",
+  "keywords": [
+   "bullying"
+  ],
+  "alike": [
+   "abandonment",
+   "bullying-at-school",
+   "hate-crime",
+   "hazing",
+   "retaliation"
+  ],
+  "category": "person"
+ },
+ {
+  "issue": "hazing",
+  "keywords": [
+   "hazing"
+  ],
+  "alike": [
+   "abandonment",
+   "bullying",
+   "failure-to-protect",
+   "hate-crime",
+   "hazing-at-school"
+  ],
+  "category": "person"
+ },
+ {
+  "issue": "abandonment",
+  "keywords": [
+   "abandonment"
+  ],
+  "alike": [
+   "bullying",
+   "failure-to-protect",
+   "hazing",
+   "patient-abandonment",
+   "unlawful-restraint"
+  ],
+  "category": "person"
+ },
+ {
+  "issue": "failure-to-protect",
+  "keywords": [
+   "failure",
+   "failure to protect",
+   "protect",
+   "to"
+  ],
+  "alike": [
+   "abandonment",
+   "failure-to-appear",
+   "failure-to-file-taxes",
+   "failure-to-identify-policy",
+   "failure-to-intervene",
+   "failure-to-perform",
+   "failure-to-provide-medical-care-in-custody",
+   "failure-to-repair",
+   "failure-to-report-child-abuse",
+   "failure-to-yield",
+   "hazing",
+   "menacing"
+  ],
+  "category": "person"
+ },
+ {
+  "issue": "unlawful-restraint",
+  "keywords": [
+   "restraint",
+   "unlawful",
+   "unlawful restraint"
+  ],
+  "alike": [
+   "abandonment",
+   "child-restraint-violation",
+   "failure-to-protect",
+   "menacing",
+   "restraint-and-seclusion-violation",
+   "terroristic-threats",
+   "unlawful-checkpoint",
+   "unlawful-detention",
+   "unlawful-employment-of-immigrant",
+   "unlawful-eviction",
+   "unlawful-firearm-possession",
+   "unlawful-recording"
+  ],
+  "category": "person"
+ },
+ {
+  "issue": "menacing",
+  "keywords": [
+   "menacing"
+  ],
+  "alike": [
+   "failure-to-protect",
+   "terroristic-threats",
+   "unlawful-restraint"
+  ],
+  "category": "person"
+ },
+ {
+  "issue": "terroristic-threats",
+  "keywords": [
+   "terroristic",
+   "terroristic threats",
+   "threats"
+  ],
+  "alike": [
+   "menacing",
+   "threats",
+   "unlawful-restraint"
+  ],
+  "category": "person"
+ },
+ {
+  "issue": "theft",
+  "keywords": [
+   "steal",
+   "stole",
+   "theft"
+  ],
+  "alike": [
+   "burglary",
+   "identity-theft",
+   "larceny",
+   "mail-theft",
+   "package-theft",
+   "password-theft",
+   "tip-theft",
+   "trade-secret-cyber-theft",
+   "trade-secret-theft-by-employee",
+   "utility-theft",
+   "vehicle-theft",
+   "wage-theft"
+  ],
+  "category": "property"
+ },
+ {
+  "issue": "larceny",
+  "keywords": [
+   "larceny"
+  ],
+  "alike": [
+   "burglary",
+   "robbery",
+   "theft"
+  ],
+  "category": "property"
+ },
+ {
+  "issue": "burglary",
+  "keywords": [
+   "burglary"
+  ],
+  "alike": [
+   "arson",
+   "larceny",
+   "robbery",
+   "theft"
+  ],
+  "category": "property"
+ },
+ {
+  "issue": "robbery",
+  "keywords": [
+   "robbery"
+  ],
+  "alike": [
+   "arson",
+   "burglary",
+   "larceny",
+   "vandalism"
+  ],
+  "category": "property"
+ },
+ {
+  "issue": "arson",
+  "keywords": [
+   "arson"
+  ],
+  "alike": [
+   "burglary",
+   "criminal-mischief",
+   "robbery",
+   "vandalism"
+  ],
+  "category": "property"
+ },
+ {
+  "issue": "vandalism",
+  "keywords": [
+   "vandalism"
+  ],
+  "alike": [
+   "arson",
+   "criminal-mischief",
+   "robbery",
+   "trespass"
+  ],
+  "category": "property"
+ },
+ {
+  "issue": "criminal-mischief",
+  "keywords": [
+   "criminal",
+   "criminal mischief",
+   "mischief"
+  ],
+  "alike": [
+   "arson",
+   "conversion",
+   "trespass",
+   "vandalism"
+  ],
+  "category": "property"
+ },
+ {
+  "issue": "trespass",
+  "keywords": [
+   "trespass"
+  ],
+  "alike": [
+   "conversion",
+   "criminal-mischief",
+   "property-damage",
+   "vandalism"
+  ],
+  "category": "property"
+ },
+ {
+  "issue": "conversion",
+  "keywords": [
+   "conversion"
+  ],
+  "alike": [
+   "criminal-mischief",
+   "property-damage",
+   "shoplifting",
+   "trespass"
+  ],
+  "category": "property"
+ },
+ {
+  "issue": "property-damage",
+  "keywords": [
+   "damage",
+   "property",
+   "property damage"
+  ],
+  "alike": [
+   "abandoned-property-dispute",
+   "conversion",
+   "embezzlement",
+   "landlord-property-seizure",
+   "property-seizure-without-process",
+   "property-tax-dispute",
+   "receiving-stolen-property",
+   "shoplifting",
+   "tenant-property-damage",
+   "trespass"
+  ],
+  "category": "property"
+ },
+ {
+  "issue": "shoplifting",
+  "keywords": [
+   "shoplifting"
+  ],
+  "alike": [
+   "conversion",
+   "embezzlement",
+   "property-damage",
+   "vehicle-theft"
+  ],
+  "category": "property"
+ },
+ {
+  "issue": "embezzlement",
+  "keywords": [
+   "embezzlement"
+  ],
+  "alike": [
+   "embezzlement-financial",
+   "property-damage",
+   "shoplifting",
+   "unauthorized-use-of-vehicle",
+   "vehicle-theft"
+  ],
+  "category": "property"
+ },
+ {
+  "issue": "vehicle-theft",
+  "keywords": [
+   "theft",
+   "vehicle",
+   "vehicle theft"
+  ],
+  "alike": [
+   "embezzlement",
+   "identity-theft",
+   "mail-theft",
+   "overweight-vehicle",
+   "package-theft",
+   "password-theft",
+   "receiving-stolen-property",
+   "shoplifting",
+   "theft",
+   "tip-theft",
+   "trade-secret-cyber-theft",
+   "trade-secret-theft-by-employee"
+  ],
+  "category": "property"
+ },
+ {
+  "issue": "unauthorized-use-of-vehicle",
+  "keywords": [
+   "of",
+   "unauthorized",
+   "unauthorized use of vehicle",
+   "use",
+   "vehicle"
+  ],
+  "alike": [
+   "destruction-of-evidence",
+   "embezzlement",
+   "overweight-vehicle",
+   "receiving-stolen-property",
+   "unauthorized-computer-access",
+   "vehicle-registration-violation",
+   "vehicle-theft"
+  ],
+  "category": "property"
+ },
+ {
+  "issue": "receiving-stolen-property",
+  "keywords": [
+   "property",
+   "receiving",
+   "receiving stolen property",
+   "stolen"
+  ],
+  "alike": [
+   "abandoned-property-dispute",
+   "destruction-of-evidence",
+   "landlord-property-seizure",
+   "property-damage",
+   "property-seizure-without-process",
+   "property-tax-dispute",
+   "tampering-with-evidence",
+   "tenant-property-damage",
+   "unauthorized-use-of-vehicle",
+   "vehicle-theft"
+  ],
+  "category": "property"
+ },
+ {
+  "issue": "destruction-of-evidence",
+  "keywords": [
+   "destruction",
+   "destruction of evidence",
+   "evidence",
+   "of"
+  ],
+  "alike": [
+   "evidence-fabrication",
+   "littering",
+   "receiving-stolen-property",
+   "spoliation-of-evidence",
+   "tampering-with-evidence",
+   "unauthorized-use-of-vehicle"
+  ],
+  "category": "property"
+ },
+ {
+  "issue": "tampering-with-evidence",
+  "keywords": [
+   "evidence",
+   "tampering",
+   "tampering with evidence",
+   "with"
+  ],
+  "alike": [
+   "ballot-tampering",
+   "destruction-of-evidence",
+   "evidence-fabrication",
+   "illegal-dumping",
+   "littering",
+   "receiving-stolen-property",
+   "spoliation-of-evidence"
+  ],
+  "category": "property"
+ },
+ {
+  "issue": "littering",
+  "keywords": [
+   "littering"
+  ],
+  "alike": [
+   "destruction-of-evidence",
+   "illegal-dumping",
+   "nuisance",
+   "tampering-with-evidence"
+  ],
+  "category": "property"
+ },
+ {
+  "issue": "illegal-dumping",
+  "keywords": [
+   "dumping",
+   "illegal",
+   "illegal dumping"
+  ],
+  "alike": [
+   "encroachment",
+   "illegal-dumping-environmental",
+   "illegal-parking",
+   "littering",
+   "nuisance",
+   "tampering-with-evidence"
+  ],
+  "category": "property"
+ },
+ {
+  "issue": "nuisance",
+  "keywords": [
+   "nuisance"
+  ],
+  "alike": [
+   "easement-interference",
+   "encroachment",
+   "illegal-dumping",
+   "littering"
+  ],
+  "category": "property"
+ },
+ {
+  "issue": "encroachment",
+  "keywords": [
+   "encroachment"
+  ],
+  "alike": [
+   "easement-interference",
+   "illegal-dumping",
+   "landlord-property-seizure",
+   "nuisance"
+  ],
+  "category": "property"
+ },
+ {
+  "issue": "easement-interference",
+  "keywords": [
+   "easement",
+   "easement interference",
+   "interference"
+  ],
+  "alike": [
+   "election-interference",
+   "encroachment",
+   "landlord-property-seizure",
+   "nuisance",
+   "tenant-property-damage",
+   "tortious-interference",
+   "union-interference",
+   "visitation-interference"
+  ],
+  "category": "property"
+ },
+ {
+  "issue": "landlord-property-seizure",
+  "keywords": [
+   "landlord",
+   "landlord property seizure",
+   "property",
+   "seizure"
+  ],
+  "alike": [
+   "abandoned-property-dispute",
+   "easement-interference",
+   "encroachment",
+   "property-damage",
+   "property-seizure-without-process",
+   "property-tax-dispute",
+   "receiving-stolen-property",
+   "search-and-seizure-violation",
+   "tenant-property-damage",
+   "unlawful-seizure",
+   "utility-shutoff-by-landlord",
+   "utility-theft"
+  ],
+  "category": "property"
+ },
+ {
+  "issue": "tenant-property-damage",
+  "keywords": [
+   "damage",
+   "property",
+   "tenant",
+   "tenant property damage"
+  ],
+  "alike": [
+   "abandoned-property-dispute",
+   "easement-interference",
+   "landlord-property-seizure",
+   "mail-theft",
+   "property-damage",
+   "property-seizure-without-process",
+   "property-tax-dispute",
+   "receiving-stolen-property",
+   "utility-theft"
+  ],
+  "category": "property"
+ },
+ {
+  "issue": "utility-theft",
+  "keywords": [
+   "theft",
+   "utility",
+   "utility theft"
+  ],
+  "alike": [
+   "identity-theft",
+   "landlord-property-seizure",
+   "mail-theft",
+   "package-theft",
+   "password-theft",
+   "tenant-property-damage",
+   "theft",
+   "tip-theft",
+   "trade-secret-cyber-theft",
+   "trade-secret-theft-by-employee",
+   "utility-shutoff-by-landlord",
+   "vehicle-theft"
+  ],
+  "category": "property"
+ },
+ {
+  "issue": "mail-theft",
+  "keywords": [
+   "mail",
+   "mail theft",
+   "theft"
+  ],
+  "alike": [
+   "identity-theft",
+   "package-theft",
+   "password-theft",
+   "tenant-property-damage",
+   "theft",
+   "tip-theft",
+   "trade-secret-cyber-theft",
+   "trade-secret-theft-by-employee",
+   "utility-theft",
+   "vehicle-theft",
+   "wage-theft"
+  ],
+  "category": "property"
+ },
+ {
+  "issue": "package-theft",
+  "keywords": [
+   "package",
+   "package theft",
+   "theft"
+  ],
+  "alike": [
+   "identity-theft",
+   "mail-theft",
+   "password-theft",
+   "theft",
+   "tip-theft",
+   "trade-secret-cyber-theft",
+   "trade-secret-theft-by-employee",
+   "utility-theft",
+   "vehicle-theft",
+   "wage-theft"
+  ],
+  "category": "property"
+ },
+ {
+  "issue": "excessive-force",
+  "keywords": [
+   "excessive",
+   "excessive force",
+   "force"
+  ],
+  "alike": [
+   "excessive-bail",
+   "unlawful-search",
+   "unlawful-seizure"
+  ],
+  "category": "police-government"
+ },
+ {
+  "issue": "unlawful-search",
+  "keywords": [
+   "search",
+   "unlawful",
+   "unlawful search"
+  ],
+  "alike": [
+   "excessive-force",
+   "false-arrest",
+   "search-and-seizure-violation",
+   "unlawful-checkpoint",
+   "unlawful-detention",
+   "unlawful-employment-of-immigrant",
+   "unlawful-eviction",
+   "unlawful-firearm-possession",
+   "unlawful-recording",
+   "unlawful-restraint",
+   "unlawful-seizure"
+  ],
+  "category": "police-government"
+ },
+ {
+  "issue": "unlawful-seizure",
+  "keywords": [
+   "seizure",
+   "unlawful",
+   "unlawful seizure"
+  ],
+  "alike": [
+   "excessive-force",
+   "false-arrest",
+   "landlord-property-seizure",
+   "malicious-prosecution",
+   "property-seizure-without-process",
+   "search-and-seizure-violation",
+   "unlawful-checkpoint",
+   "unlawful-detention",
+   "unlawful-employment-of-immigrant",
+   "unlawful-eviction",
+   "unlawful-firearm-possession",
+   "unlawful-recording"
+  ],
+  "category": "police-government"
+ },
+ {
+  "issue": "false-arrest",
+  "keywords": [
+   "arrest",
+   "false",
+   "false arrest"
+  ],
+  "alike": [
+   "failure-to-identify-policy",
+   "false-advertising",
+   "false-claims-act-violation",
+   "false-financial-statement",
+   "false-imprisonment",
+   "false-license-plate",
+   "false-light-privacy",
+   "malicious-prosecution",
+   "unlawful-search",
+   "unlawful-seizure"
+  ],
+  "category": "police-government"
+ },
+ {
+  "issue": "malicious-prosecution",
+  "keywords": [
+   "malicious",
+   "malicious prosecution",
+   "prosecution"
+  ],
+  "alike": [
+   "body-camera-disclosure-denial",
+   "failure-to-identify-policy",
+   "false-arrest",
+   "unlawful-seizure"
+  ],
+  "category": "police-government"
+ },
+ {
+  "issue": "failure-to-identify-policy",
+  "keywords": [
+   "failure",
+   "failure to identify policy",
+   "identify",
+   "policy",
+   "to"
+  ],
+  "alike": [
+   "academic-policy-violation",
+   "body-camera-disclosure-denial",
+   "contract-policy-violation",
+   "failure-to-appear",
+   "failure-to-file-taxes",
+   "failure-to-intervene",
+   "failure-to-perform",
+   "failure-to-protect",
+   "failure-to-provide-medical-care-in-custody",
+   "failure-to-repair",
+   "failure-to-report-child-abuse",
+   "failure-to-yield"
+  ],
+  "category": "police-government"
+ },
+ {
+  "issue": "body-camera-disclosure-denial",
+  "keywords": [
+   "body",
+   "body-camera disclosure denial",
+   "camera",
+   "denial",
+   "disclosure"
+  ],
+  "alike": [
+   "access-to-courts-denial",
+   "benefits-denial",
+   "denial-of-counsel",
+   "denial-of-jury-trial",
+   "disability-accommodation-denial-housing",
+   "disability-accommodation-denial-work",
+   "failure-to-identify-policy",
+   "foia-denial",
+   "language-access-denial",
+   "licensing-denial-without-process",
+   "malicious-prosecution",
+   "medical-record-denial"
+  ],
+  "category": "police-government"
+ },
+ {
+  "issue": "public-records-denial",
+  "keywords": [
+   "denial",
+   "public",
+   "public records denial",
+   "records"
+  ],
+  "alike": [
+   "access-to-courts-denial",
+   "benefits-denial",
+   "body-camera-disclosure-denial",
+   "denial-of-counsel",
+   "denial-of-jury-trial",
+   "disability-accommodation-denial-housing",
+   "disability-accommodation-denial-work",
+   "due-process-violation",
+   "failure-to-identify-policy",
+   "foia-denial",
+   "language-access-denial",
+   "licensing-denial-without-process"
+  ],
+  "category": "police-government"
+ },
+ {
+  "issue": "open-meetings-violation",
+  "keywords": [
+   "meetings",
+   "open",
+   "open meetings violation",
+   "violation"
+  ],
+  "alike": [
+   "body-camera-disclosure-denial",
+   "due-process-violation",
+   "equal-protection-violation",
+   "public-records-denial"
+  ],
+  "category": "police-government"
+ },
+ {
+  "issue": "due-process-violation",
+  "keywords": [
+   "due",
+   "due process violation",
+   "process",
+   "violation"
+  ],
+  "alike": [
+   "deportation-process-violation",
+   "equal-protection-violation",
+   "expulsion-without-process",
+   "first-amendment-retaliation",
+   "licensing-denial-without-process",
+   "open-meetings-violation",
+   "property-seizure-without-process",
+   "public-records-denial",
+   "service-of-process-violation"
+  ],
+  "category": "police-government"
+ },
+ {
+  "issue": "equal-protection-violation",
+  "keywords": [
+   "equal",
+   "equal protection violation",
+   "protection",
+   "violation"
+  ],
+  "alike": [
+   "due-process-violation",
+   "first-amendment-retaliation",
+   "open-meetings-violation",
+   "unlawful-detention"
+  ],
+  "category": "police-government"
+ },
+ {
+  "issue": "first-amendment-retaliation",
+  "keywords": [
+   "amendment",
+   "first",
+   "first amendment retaliation",
+   "retaliation"
+  ],
+  "alike": [
+   "due-process-violation",
+   "equal-protection-violation",
+   "fair-housing-retaliation",
+   "miranda-violation",
+   "retaliation",
+   "retaliation-at-work",
+   "unlawful-detention",
+   "whistleblower-retaliation"
+  ],
+  "category": "police-government"
+ },
+ {
+  "issue": "unlawful-detention",
+  "keywords": [
+   "detention",
+   "unlawful",
+   "unlawful detention"
+  ],
+  "alike": [
+   "detention-violation-immigration",
+   "equal-protection-violation",
+   "evidence-fabrication",
+   "first-amendment-retaliation",
+   "miranda-violation",
+   "unlawful-checkpoint",
+   "unlawful-employment-of-immigrant",
+   "unlawful-eviction",
+   "unlawful-firearm-possession",
+   "unlawful-recording",
+   "unlawful-restraint",
+   "unlawful-search"
+  ],
+  "category": "police-government"
+ },
+ {
+  "issue": "miranda-violation",
+  "keywords": [
+   "miranda",
+   "miranda violation",
+   "violation"
+  ],
+  "alike": [
+   "evidence-fabrication",
+   "first-amendment-retaliation",
+   "perjury-by-official",
+   "unlawful-detention"
+  ],
+  "category": "police-government"
+ },
+ {
+  "issue": "evidence-fabrication",
+  "keywords": [
+   "evidence",
+   "evidence fabrication",
+   "fabrication"
+  ],
+  "alike": [
+   "destruction-of-evidence",
+   "miranda-violation",
+   "official-oppression",
+   "perjury-by-official",
+   "spoliation-of-evidence",
+   "tampering-with-evidence",
+   "unlawful-detention"
+  ],
+  "category": "police-government"
+ },
+ {
+  "issue": "perjury-by-official",
+  "keywords": [
+   "by",
+   "official",
+   "perjury",
+   "perjury by official"
+  ],
+  "alike": [
+   "abuse-of-authority",
+   "bribery-of-official",
+   "election-misinformation-official",
+   "evidence-fabrication",
+   "miranda-violation",
+   "official-corruption",
+   "official-oppression",
+   "voter-intimidation-by-official"
+  ],
+  "category": "police-government"
+ },
+ {
+  "issue": "official-oppression",
+  "keywords": [
+   "official",
+   "official oppression",
+   "oppression"
+  ],
+  "alike": [
+   "abuse-of-authority",
+   "bribery-of-official",
+   "election-misinformation-official",
+   "evidence-fabrication",
+   "failure-to-intervene",
+   "official-corruption",
+   "perjury-by-official",
+   "shareholder-oppression",
+   "voter-intimidation-by-official"
+  ],
+  "category": "police-government"
+ },
+ {
+  "issue": "abuse-of-authority",
+  "keywords": [
+   "abuse",
+   "abuse of authority",
+   "authority",
+   "of"
+  ],
+  "alike": [
+   "child-abuse",
+   "debt-collection-abuse",
+   "discriminatory-enforcement",
+   "elder-abuse",
+   "elder-guardianship-abuse",
+   "failure-to-intervene",
+   "failure-to-report-child-abuse",
+   "monopoly-abuse",
+   "official-oppression",
+   "perjury-by-official",
+   "power-of-attorney-abuse",
+   "prisoner-abuse"
+  ],
+  "category": "police-government"
+ },
+ {
+  "issue": "failure-to-intervene",
+  "keywords": [
+   "failure",
+   "failure to intervene",
+   "intervene",
+   "to"
+  ],
+  "alike": [
+   "abuse-of-authority",
+   "discriminatory-enforcement",
+   "failure-to-appear",
+   "failure-to-file-taxes",
+   "failure-to-identify-policy",
+   "failure-to-perform",
+   "failure-to-protect",
+   "failure-to-provide-medical-care-in-custody",
+   "failure-to-repair",
+   "failure-to-report-child-abuse",
+   "failure-to-yield",
+   "official-oppression"
+  ],
+  "category": "police-government"
+ },
+ {
+  "issue": "discriminatory-enforcement",
+  "keywords": [
+   "discriminatory",
+   "discriminatory enforcement",
+   "enforcement"
+  ],
+  "alike": [
+   "abuse-of-authority",
+   "code-enforcement-selective",
+   "failure-to-intervene",
+   "property-seizure-without-process",
+   "truancy-enforcement-violation",
+   "unlawful-checkpoint"
+  ],
+  "category": "police-government"
+ },
+ {
+  "issue": "unlawful-checkpoint",
+  "keywords": [
+   "checkpoint",
+   "unlawful",
+   "unlawful checkpoint"
+  ],
+  "alike": [
+   "denial-of-counsel",
+   "discriminatory-enforcement",
+   "failure-to-intervene",
+   "property-seizure-without-process",
+   "unlawful-detention",
+   "unlawful-employment-of-immigrant",
+   "unlawful-eviction",
+   "unlawful-firearm-possession",
+   "unlawful-recording",
+   "unlawful-restraint",
+   "unlawful-search",
+   "unlawful-seizure"
+  ],
+  "category": "police-government"
+ },
+ {
+  "issue": "property-seizure-without-process",
+  "keywords": [
+   "process",
+   "property",
+   "property seizure without process",
+   "seizure",
+   "without"
+  ],
+  "alike": [
+   "abandoned-property-dispute",
+   "cruel-and-unusual-punishment",
+   "denial-of-counsel",
+   "deportation-process-violation",
+   "discriminatory-enforcement",
+   "due-process-violation",
+   "expulsion-without-process",
+   "landlord-property-seizure",
+   "licensing-denial-without-process",
+   "property-damage",
+   "property-tax-dispute",
+   "receiving-stolen-property"
+  ],
+  "category": "police-government"
+ },
+ {
+  "issue": "denial-of-counsel",
+  "keywords": [
+   "counsel",
+   "denial",
+   "denial of counsel",
+   "of"
+  ],
+  "alike": [
+   "access-to-courts-denial",
+   "benefits-denial",
+   "body-camera-disclosure-denial",
+   "cruel-and-unusual-punishment",
+   "denial-of-jury-trial",
+   "disability-accommodation-denial-housing",
+   "disability-accommodation-denial-work",
+   "foia-denial",
+   "language-access-denial",
+   "licensing-denial-without-process",
+   "medical-record-denial",
+   "permit-denial"
+  ],
+  "category": "police-government"
+ },
+ {
+  "issue": "cruel-and-unusual-punishment",
+  "keywords": [
+   "and",
+   "cruel",
+   "cruel and unusual punishment",
+   "punishment",
+   "unusual"
+  ],
+  "alike": [
+   "corporal-punishment-violation",
+   "denial-of-counsel",
+   "failure-to-provide-medical-care-in-custody",
+   "prisoner-abuse",
+   "property-seizure-without-process"
+  ],
+  "category": "police-government"
+ },
+ {
+  "issue": "prisoner-abuse",
+  "keywords": [
+   "abuse",
+   "prisoner",
+   "prisoner abuse"
+  ],
+  "alike": [
+   "abuse-of-authority",
+   "child-abuse",
+   "cruel-and-unusual-punishment",
+   "debt-collection-abuse",
+   "denial-of-counsel",
+   "elder-abuse",
+   "elder-guardianship-abuse",
+   "failure-to-provide-medical-care-in-custody",
+   "failure-to-report-child-abuse",
+   "monopoly-abuse",
+   "power-of-attorney-abuse",
+   "prisoner-rights-violation"
+  ],
+  "category": "police-government"
+ },
+ {
+  "issue": "failure-to-provide-medical-care-in-custody",
+  "keywords": [
+   "care",
+   "custody",
+   "failure",
+   "failure to provide medical care in custody",
+   "in",
+   "medical",
+   "provide",
+   "to"
+  ],
+  "alike": [
+   "bribery-of-official",
+   "child-custody-violation",
+   "cruel-and-unusual-punishment",
+   "failure-to-appear",
+   "failure-to-file-taxes",
+   "failure-to-identify-policy",
+   "failure-to-intervene",
+   "failure-to-perform",
+   "failure-to-protect",
+   "failure-to-repair",
+   "failure-to-report-child-abuse",
+   "failure-to-yield"
+  ],
+  "category": "police-government"
+ },
+ {
+  "issue": "voter-intimidation-by-official",
+  "keywords": [
+   "by",
+   "intimidation",
+   "official",
+   "voter",
+   "voter intimidation by official"
+  ],
+  "alike": [
+   "bribery-of-official",
+   "election-misinformation-official",
+   "failure-to-provide-medical-care-in-custody",
+   "intimidation",
+   "official-corruption",
+   "official-oppression",
+   "perjury-by-official",
+   "prisoner-abuse",
+   "voter-fraud",
+   "voter-registration-violation",
+   "witness-intimidation"
+  ],
+  "category": "police-government"
+ },
+ {
+  "issue": "bribery-of-official",
+  "keywords": [
+   "bribery",
+   "bribery of official",
+   "of",
+   "official"
+  ],
+  "alike": [
+   "conflict-of-interest",
+   "election-misinformation-official",
+   "failure-to-provide-medical-care-in-custody",
+   "official-corruption",
+   "official-oppression",
+   "perjury-by-official",
+   "voter-intimidation-by-official"
+  ],
+  "category": "police-government"
+ },
+ {
+  "issue": "official-corruption",
+  "keywords": [
+   "corruption",
+   "official",
+   "official corruption"
+  ],
+  "alike": [
+   "bribery-of-official",
+   "conflict-of-interest",
+   "election-misinformation-official",
+   "ethics-violation",
+   "official-oppression",
+   "perjury-by-official",
+   "voter-intimidation-by-official"
+  ],
+  "category": "police-government"
+ },
+ {
+  "issue": "conflict-of-interest",
+  "keywords": [
+   "conflict",
+   "conflict of interest",
+   "interest",
+   "of"
+  ],
+  "alike": [
+   "bribery-of-official",
+   "ethics-violation",
+   "official-corruption",
+   "whistleblower-retaliation"
+  ],
+  "category": "police-government"
+ },
+ {
+  "issue": "ethics-violation",
+  "keywords": [
+   "ethics",
+   "ethics violation",
+   "violation"
+  ],
+  "alike": [
+   "conflict-of-interest",
+   "official-corruption",
+   "professional-ethics-violation",
+   "whistleblower-retaliation"
+  ],
+  "category": "police-government"
+ },
+ {
+  "issue": "whistleblower-retaliation",
+  "keywords": [
+   "retaliation",
+   "whistleblower",
+   "whistleblower retaliation"
+  ],
+  "alike": [
+   "conflict-of-interest",
+   "ethics-violation",
+   "fair-housing-retaliation",
+   "first-amendment-retaliation",
+   "retaliation",
+   "retaliation-at-work"
+  ],
+  "category": "police-government"
+ },
+ {
+  "issue": "unlawful-eviction",
+  "keywords": [
+   "eviction",
+   "unlawful",
+   "unlawful eviction"
+  ],
+  "alike": [
+   "retaliatory-eviction",
+   "self-help-lockout",
+   "unlawful-checkpoint",
+   "unlawful-detention",
+   "unlawful-employment-of-immigrant",
+   "unlawful-firearm-possession",
+   "unlawful-recording",
+   "unlawful-restraint",
+   "unlawful-search",
+   "unlawful-seizure",
+   "utility-shutoff-by-landlord"
+  ],
+  "category": "housing"
+ },
+ {
+  "issue": "self-help-lockout",
+  "keywords": [
+   "help",
+   "lockout",
+   "self",
+   "self-help lockout"
+  ],
+  "alike": [
+   "security-deposit-violation",
+   "unlawful-eviction",
+   "utility-shutoff-by-landlord"
+  ],
+  "category": "housing"
+ },
+ {
+  "issue": "utility-shutoff-by-landlord",
+  "keywords": [
+   "by",
+   "landlord",
+   "shutoff",
+   "utility",
+   "utility shutoff by landlord"
+  ],
+  "alike": [
+   "habitability-violation",
+   "landlord-property-seizure",
+   "security-deposit-violation",
+   "self-help-lockout",
+   "unlawful-eviction",
+   "utility-theft"
+  ],
+  "category": "housing"
+ },
+ {
+  "issue": "security-deposit-violation",
+  "keywords": [
+   "deposit",
+   "security",
+   "security deposit violation",
+   "violation"
+  ],
+  "alike": [
+   "habitability-violation",
+   "housing-discrimination",
+   "security-guard-violation",
+   "self-help-lockout",
+   "social-security-disability-denial",
+   "utility-shutoff-by-landlord"
+  ],
+  "category": "housing"
+ },
+ {
+  "issue": "habitability-violation",
+  "keywords": [
+   "habitability",
+   "habitability violation",
+   "violation"
+  ],
+  "alike": [
+   "housing-discrimination",
+   "security-deposit-violation",
+   "source-of-income-discrimination",
+   "utility-shutoff-by-landlord"
+  ],
+  "category": "housing"
+ },
+ {
+  "issue": "housing-discrimination",
+  "keywords": [
+   "discrimination",
+   "housing",
+   "housing discrimination"
+  ],
+  "alike": [
+   "age-discrimination",
+   "disability-accommodation-denial-housing",
+   "disability-discrimination",
+   "education-discrimination",
+   "fair-housing-retaliation",
+   "genetic-information-discrimination",
+   "habitability-violation",
+   "housing-policy-violation",
+   "lgbtq-discrimination-where-protected",
+   "national-origin-discrimination",
+   "pregnancy-discrimination",
+   "public-accommodation-discrimination"
+  ],
+  "category": "housing"
+ },
+ {
+  "issue": "source-of-income-discrimination",
+  "keywords": [
+   "discrimination",
+   "income",
+   "of",
+   "source",
+   "source-of-income discrimination"
+  ],
+  "alike": [
+   "age-discrimination",
+   "disability-discrimination",
+   "education-discrimination",
+   "genetic-information-discrimination",
+   "habitability-violation",
+   "housing-discrimination",
+   "lgbtq-discrimination-where-protected",
+   "national-origin-discrimination",
+   "pregnancy-discrimination",
+   "public-accommodation-discrimination",
+   "race-discrimination",
+   "religion-discrimination"
+  ],
+  "category": "housing"
+ },
+ {
+  "issue": "retaliatory-eviction",
+  "keywords": [
+   "eviction",
+   "retaliatory",
+   "retaliatory eviction"
+  ],
+  "alike": [
+   "housing-discrimination",
+   "lease-violation",
+   "rent-overcharge",
+   "source-of-income-discrimination",
+   "unlawful-eviction"
+  ],
+  "category": "housing"
+ },
+ {
+  "issue": "rent-overcharge",
+  "keywords": [
+   "overcharge",
+   "rent",
+   "rent overcharge"
+  ],
+  "alike": [
+   "failure-to-repair",
+   "lease-violation",
+   "retaliatory-eviction",
+   "source-of-income-discrimination"
+  ],
+  "category": "housing"
+ },
+ {
+  "issue": "lease-violation",
+  "keywords": [
+   "lease",
+   "lease violation",
+   "violation"
+  ],
+  "alike": [
+   "failure-to-repair",
+   "mold-and-pest-violation",
+   "rent-overcharge",
+   "retaliatory-eviction"
+  ],
+  "category": "housing"
+ },
+ {
+  "issue": "failure-to-repair",
+  "keywords": [
+   "failure",
+   "failure to repair",
+   "repair",
+   "to"
+  ],
+  "alike": [
+   "failure-to-appear",
+   "failure-to-file-taxes",
+   "failure-to-identify-policy",
+   "failure-to-intervene",
+   "failure-to-perform",
+   "failure-to-protect",
+   "failure-to-provide-medical-care-in-custody",
+   "failure-to-report-child-abuse",
+   "failure-to-yield",
+   "lead-paint-violation",
+   "lease-violation",
+   "mold-and-pest-violation"
+  ],
+  "category": "housing"
+ },
+ {
+  "issue": "mold-and-pest-violation",
+  "keywords": [
+   "and",
+   "mold",
+   "mold and pest violation",
+   "pest",
+   "violation"
+  ],
+  "alike": [
+   "building-code-violation",
+   "failure-to-repair",
+   "lead-paint-violation",
+   "lease-violation"
+  ],
+  "category": "housing"
+ },
+ {
+  "issue": "lead-paint-violation",
+  "keywords": [
+   "lead",
+   "lead paint violation",
+   "paint",
+   "violation"
+  ],
+  "alike": [
+   "building-code-violation",
+   "failure-to-repair",
+   "mold-and-pest-violation",
+   "zoning-violation"
+  ],
+  "category": "housing"
+ },
+ {
+  "issue": "building-code-violation",
+  "keywords": [
+   "building",
+   "building code violation",
+   "code",
+   "violation"
+  ],
+  "alike": [
+   "lead-paint-violation",
+   "mold-and-pest-violation",
+   "short-term-rental-violation",
+   "zoning-violation"
+  ],
+  "category": "housing"
+ },
+ {
+  "issue": "zoning-violation",
+  "keywords": [
+   "violation",
+   "zoning",
+   "zoning violation"
+  ],
+  "alike": [
+   "building-code-violation",
+   "hoa-violation",
+   "lead-paint-violation",
+   "short-term-rental-violation",
+   "zoning-denial"
+  ],
+  "category": "housing"
+ },
+ {
+  "issue": "short-term-rental-violation",
+  "keywords": [
+   "rental",
+   "short",
+   "short-term rental violation",
+   "term",
+   "violation"
+  ],
+  "alike": [
+   "building-code-violation",
+   "foreclosure-violation",
+   "hoa-violation",
+   "zoning-violation"
+  ],
+  "category": "housing"
+ },
+ {
+  "issue": "hoa-violation",
+  "keywords": [
+   "HOA violation",
+   "hoa",
+   "violation"
+  ],
+  "alike": [
+   "foreclosure-violation",
+   "mortgage-servicing-violation",
+   "short-term-rental-violation",
+   "zoning-violation"
+  ],
+  "category": "housing"
+ },
+ {
+  "issue": "foreclosure-violation",
+  "keywords": [
+   "foreclosure",
+   "foreclosure violation",
+   "violation"
+  ],
+  "alike": [
+   "fair-housing-retaliation",
+   "hoa-violation",
+   "mortgage-servicing-violation",
+   "short-term-rental-violation"
+  ],
+  "category": "housing"
+ },
+ {
+  "issue": "mortgage-servicing-violation",
+  "keywords": [
+   "mortgage",
+   "mortgage servicing violation",
+   "servicing",
+   "violation"
+  ],
+  "alike": [
+   "disability-accommodation-denial-housing",
+   "fair-housing-retaliation",
+   "foreclosure-violation",
+   "hoa-violation",
+   "mortgage-fraud"
+  ],
+  "category": "housing"
+ },
+ {
+  "issue": "fair-housing-retaliation",
+  "keywords": [
+   "fair",
+   "fair housing retaliation",
+   "housing",
+   "retaliation"
+  ],
+  "alike": [
+   "disability-accommodation-denial-housing",
+   "first-amendment-retaliation",
+   "foreclosure-violation",
+   "guest-removal-dispute",
+   "housing-discrimination",
+   "housing-policy-violation",
+   "mortgage-servicing-violation",
+   "retaliation",
+   "retaliation-at-work",
+   "whistleblower-retaliation"
+  ],
+  "category": "housing"
+ },
+ {
+  "issue": "disability-accommodation-denial-housing",
+  "keywords": [
+   "accommodation",
+   "denial",
+   "disability",
+   "disability accommodation denial housing",
+   "housing"
+  ],
+  "alike": [
+   "access-to-courts-denial",
+   "benefits-denial",
+   "body-camera-disclosure-denial",
+   "denial-of-counsel",
+   "denial-of-jury-trial",
+   "disability-accommodation-denial-work",
+   "disability-discrimination",
+   "fair-housing-retaliation",
+   "foia-denial",
+   "guest-removal-dispute",
+   "housing-discrimination",
+   "housing-policy-violation"
+  ],
+  "category": "housing"
+ },
+ {
+  "issue": "guest-removal-dispute",
+  "keywords": [
+   "dispute",
+   "guest",
+   "guest removal dispute",
+   "removal"
+  ],
+  "alike": [
+   "abandoned-property-dispute",
+   "disability-accommodation-denial-housing",
+   "fair-housing-retaliation",
+   "indemnity-dispute",
+   "intestate-succession-dispute",
+   "mechanic-lien-dispute",
+   "occupant-removal-dispute",
+   "property-tax-dispute",
+   "squatting-dispute"
+  ],
+  "category": "housing"
+ },
+ {
+  "issue": "occupant-removal-dispute",
+  "keywords": [
+   "dispute",
+   "occupant",
+   "occupant removal dispute",
+   "removal"
+  ],
+  "alike": [
+   "abandoned-property-dispute",
+   "disability-accommodation-denial-housing",
+   "guest-removal-dispute",
+   "indemnity-dispute",
+   "intestate-succession-dispute",
+   "mechanic-lien-dispute",
+   "property-tax-dispute",
+   "squatting-dispute"
+  ],
+  "category": "housing"
+ },
+ {
+  "issue": "squatting-dispute",
+  "keywords": [
+   "dispute",
+   "squatting",
+   "squatting dispute"
+  ],
+  "alike": [
+   "abandoned-property-dispute",
+   "guest-removal-dispute",
+   "indemnity-dispute",
+   "intestate-succession-dispute",
+   "mechanic-lien-dispute",
+   "occupant-removal-dispute",
+   "property-tax-dispute"
+  ],
+  "category": "housing"
+ },
+ {
+  "issue": "abandoned-property-dispute",
+  "keywords": [
+   "abandoned",
+   "abandoned property dispute",
+   "dispute",
+   "property"
+  ],
+  "alike": [
+   "guest-removal-dispute",
+   "indemnity-dispute",
+   "intestate-succession-dispute",
+   "landlord-property-seizure",
+   "mechanic-lien-dispute",
+   "occupant-removal-dispute",
+   "property-damage",
+   "property-seizure-without-process",
+   "property-tax-dispute",
+   "receiving-stolen-property",
+   "squatting-dispute",
+   "tenant-property-damage"
+  ],
+  "category": "housing"
+ },
+ {
+  "issue": "wage-theft",
+  "keywords": [
+   "theft",
+   "wage",
+   "wage theft"
+  ],
+  "alike": [
+   "identity-theft",
+   "mail-theft",
+   "minimum-wage-violation",
+   "package-theft",
+   "password-theft",
+   "theft",
+   "tip-theft",
+   "trade-secret-cyber-theft",
+   "trade-secret-theft-by-employee",
+   "unpaid-overtime",
+   "utility-theft",
+   "vehicle-theft"
+  ],
+  "category": "employment"
+ },
+ {
+  "issue": "unpaid-overtime",
+  "keywords": [
+   "overtime",
+   "unpaid",
+   "unpaid overtime"
+  ],
+  "alike": [
+   "minimum-wage-violation",
+   "wage-theft",
+   "workplace-discrimination"
+  ],
+  "category": "employment"
+ },
+ {
+  "issue": "minimum-wage-violation",
+  "keywords": [
+   "minimum",
+   "minimum wage violation",
+   "violation",
+   "wage"
+  ],
+  "alike": [
+   "unpaid-overtime",
+   "wage-theft",
+   "workplace-discrimination",
+   "workplace-harassment"
+  ],
+  "category": "employment"
+ },
+ {
+  "issue": "workplace-discrimination",
+  "keywords": [
+   "discrimination",
+   "workplace",
+   "workplace discrimination"
+  ],
+  "alike": [
+   "age-discrimination",
+   "disability-discrimination",
+   "education-discrimination",
+   "genetic-information-discrimination",
+   "housing-discrimination",
+   "lgbtq-discrimination-where-protected",
+   "minimum-wage-violation",
+   "national-origin-discrimination",
+   "pregnancy-discrimination",
+   "public-accommodation-discrimination",
+   "race-discrimination",
+   "religion-discrimination"
+  ],
+  "category": "employment"
+ },
+ {
+  "issue": "workplace-harassment",
+  "keywords": [
+   "harassment",
+   "workplace",
+   "workplace harassment"
+  ],
+  "alike": [
+   "harassment",
+   "minimum-wage-violation",
+   "online-harassment",
+   "sexual-harassment",
+   "sexual-harassment-at-work",
+   "unsafe-workplace",
+   "workplace-discrimination",
+   "wrongful-termination"
+  ],
+  "category": "employment"
+ },
+ {
+  "issue": "sexual-harassment-at-work",
+  "keywords": [
+   "at",
+   "harassment",
+   "sexual",
+   "sexual harassment at work",
+   "work"
+  ],
+  "alike": [
+   "harassment",
+   "online-harassment",
+   "retaliation-at-work",
+   "sexual-assault",
+   "sexual-harassment",
+   "workplace-discrimination",
+   "workplace-harassment",
+   "wrongful-termination"
+  ],
+  "category": "employment"
+ },
+ {
+  "issue": "wrongful-termination",
+  "keywords": [
+   "termination",
+   "wrongful",
+   "wrongful termination"
+  ],
+  "alike": [
+   "retaliation-at-work",
+   "sexual-harassment-at-work",
+   "unsafe-workplace",
+   "workplace-harassment",
+   "wrongful-death-medical"
+  ],
+  "category": "employment"
+ },
+ {
+  "issue": "retaliation-at-work",
+  "keywords": [
+   "at",
+   "retaliation",
+   "retaliation at work",
+   "work"
+  ],
+  "alike": [
+   "fair-housing-retaliation",
+   "first-amendment-retaliation",
+   "osha-violation",
+   "retaliation",
+   "sexual-harassment-at-work",
+   "unsafe-workplace",
+   "whistleblower-retaliation",
+   "wrongful-termination"
+  ],
+  "category": "employment"
+ },
+ {
+  "issue": "unsafe-workplace",
+  "keywords": [
+   "unsafe",
+   "unsafe workplace",
+   "workplace"
+  ],
+  "alike": [
+   "child-labor-violation",
+   "osha-violation",
+   "retaliation-at-work",
+   "workplace-discrimination",
+   "workplace-harassment",
+   "wrongful-termination"
+  ],
+  "category": "employment"
+ },
+ {
+  "issue": "osha-violation",
+  "keywords": [
+   "osha",
+   "osha violation",
+   "violation"
+  ],
+  "alike": [
+   "child-labor-violation",
+   "misclassification-of-worker",
+   "retaliation-at-work",
+   "unsafe-workplace"
+  ],
+  "category": "employment"
+ },
+ {
+  "issue": "child-labor-violation",
+  "keywords": [
+   "child",
+   "child labor violation",
+   "labor",
+   "violation"
+  ],
+  "alike": [
+   "child-abduction-by-parent",
+   "child-abuse",
+   "child-custody-violation",
+   "child-exploitation-online",
+   "child-neglect",
+   "child-restraint-violation",
+   "child-support-nonpayment",
+   "failure-to-report-child-abuse",
+   "misclassification-of-worker",
+   "osha-violation",
+   "unemployment-fraud",
+   "unsafe-workplace"
+  ],
+  "category": "employment"
+ },
+ {
+  "issue": "misclassification-of-worker",
+  "keywords": [
+   "misclassification",
+   "misclassification of worker",
+   "of",
+   "worker"
+  ],
+  "alike": [
+   "child-labor-violation",
+   "osha-violation",
+   "unemployment-fraud",
+   "workers-compensation-violation"
+  ],
+  "category": "employment"
+ },
+ {
+  "issue": "unemployment-fraud",
+  "keywords": [
+   "fraud",
+   "unemployment",
+   "unemployment fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "child-labor-violation",
+   "citizenship-fraud",
+   "contractor-fraud"
+  ],
+  "category": "employment"
+ },
+ {
+  "issue": "workers-compensation-violation",
+  "keywords": [
+   "compensation",
+   "violation",
+   "workers",
+   "workers compensation violation"
+  ],
+  "alike": [
+   "disability-accommodation-denial-work",
+   "family-leave-violation",
+   "misclassification-of-worker",
+   "unemployment-fraud"
+  ],
+  "category": "employment"
+ },
+ {
+  "issue": "family-leave-violation",
+  "keywords": [
+   "family",
+   "family leave violation",
+   "leave",
+   "violation"
+  ],
+  "alike": [
+   "disability-accommodation-denial-work",
+   "unemployment-fraud",
+   "union-interference",
+   "workers-compensation-violation"
+  ],
+  "category": "employment"
+ },
+ {
+  "issue": "disability-accommodation-denial-work",
+  "keywords": [
+   "accommodation",
+   "denial",
+   "disability",
+   "disability accommodation denial work",
+   "work"
+  ],
+  "alike": [
+   "access-to-courts-denial",
+   "benefits-denial",
+   "body-camera-disclosure-denial",
+   "denial-of-counsel",
+   "denial-of-jury-trial",
+   "disability-accommodation-denial-housing",
+   "disability-discrimination",
+   "family-leave-violation",
+   "foia-denial",
+   "language-access-denial",
+   "licensing-denial-without-process",
+   "medical-record-denial"
+  ],
+  "category": "employment"
+ },
+ {
+  "issue": "union-interference",
+  "keywords": [
+   "interference",
+   "union",
+   "union interference"
+  ],
+  "alike": [
+   "disability-accommodation-denial-work",
+   "easement-interference",
+   "election-interference",
+   "family-leave-violation",
+   "noncompete-violation",
+   "tortious-interference",
+   "trade-secret-theft-by-employee",
+   "visitation-interference"
+  ],
+  "category": "employment"
+ },
+ {
+  "issue": "noncompete-violation",
+  "keywords": [
+   "noncompete",
+   "noncompete violation",
+   "violation"
+  ],
+  "alike": [
+   "disability-accommodation-denial-work",
+   "tip-theft",
+   "trade-secret-theft-by-employee",
+   "union-interference"
+  ],
+  "category": "employment"
+ },
+ {
+  "issue": "trade-secret-theft-by-employee",
+  "keywords": [
+   "by",
+   "employee",
+   "secret",
+   "theft",
+   "trade",
+   "trade secret theft by employee"
+  ],
+  "alike": [
+   "deceptive-trade-practice",
+   "identity-theft",
+   "mail-theft",
+   "meal-break-violation",
+   "noncompete-violation",
+   "package-theft",
+   "password-theft",
+   "theft",
+   "tip-theft",
+   "trade-dress-violation",
+   "trade-secret-cyber-theft",
+   "trade-secret-misappropriation"
+  ],
+  "category": "employment"
+ },
+ {
+  "issue": "tip-theft",
+  "keywords": [
+   "theft",
+   "tip",
+   "tip theft"
+  ],
+  "alike": [
+   "identity-theft",
+   "mail-theft",
+   "meal-break-violation",
+   "noncompete-violation",
+   "package-theft",
+   "password-theft",
+   "pay-stub-violation",
+   "theft",
+   "trade-secret-cyber-theft",
+   "trade-secret-theft-by-employee",
+   "utility-theft",
+   "vehicle-theft"
+  ],
+  "category": "employment"
+ },
+ {
+  "issue": "meal-break-violation",
+  "keywords": [
+   "break",
+   "meal",
+   "meal break violation",
+   "violation"
+  ],
+  "alike": [
+   "background-check-violation",
+   "pay-stub-violation",
+   "tip-theft",
+   "trade-secret-theft-by-employee"
+  ],
+  "category": "employment"
+ },
+ {
+  "issue": "pay-stub-violation",
+  "keywords": [
+   "pay",
+   "pay stub violation",
+   "stub",
+   "violation"
+  ],
+  "alike": [
+   "background-check-violation",
+   "drug-testing-violation",
+   "meal-break-violation",
+   "tip-theft"
+  ],
+  "category": "employment"
+ },
+ {
+  "issue": "background-check-violation",
+  "keywords": [
+   "background",
+   "background check violation",
+   "check",
+   "violation"
+  ],
+  "alike": [
+   "check-fraud",
+   "drug-testing-violation",
+   "meal-break-violation",
+   "pay-stub-violation"
+  ],
+  "category": "employment"
+ },
+ {
+  "issue": "drug-testing-violation",
+  "keywords": [
+   "drug",
+   "drug testing violation",
+   "testing",
+   "violation"
+  ],
+  "alike": [
+   "background-check-violation",
+   "pay-stub-violation"
+  ],
+  "category": "employment"
+ },
+ {
+  "issue": "deceptive-trade-practice",
+  "keywords": [
+   "deceptive",
+   "deceptive trade practice",
+   "practice",
+   "trade"
+  ],
+  "alike": [
+   "bait-and-switch",
+   "false-advertising",
+   "trade-dress-violation",
+   "trade-secret-cyber-theft",
+   "trade-secret-misappropriation",
+   "trade-secret-theft-by-employee",
+   "unlicensed-medical-practice",
+   "unlicensed-practice-of-law"
+  ],
+  "category": "consumer"
+ },
+ {
+  "issue": "false-advertising",
+  "keywords": [
+   "advertising",
+   "false",
+   "false advertising"
+  ],
+  "alike": [
+   "bait-and-switch",
+   "deceptive-trade-practice",
+   "false-arrest",
+   "false-claims-act-violation",
+   "false-financial-statement",
+   "false-imprisonment",
+   "false-license-plate",
+   "false-light-privacy",
+   "price-gouging"
+  ],
+  "category": "consumer"
+ },
+ {
+  "issue": "bait-and-switch",
+  "keywords": [
+   "and",
+   "bait",
+   "bait and switch",
+   "switch"
+  ],
+  "alike": [
+   "deceptive-trade-practice",
+   "false-advertising",
+   "price-gouging",
+   "warranty-violation"
+  ],
+  "category": "consumer"
+ },
+ {
+  "issue": "price-gouging",
+  "keywords": [
+   "gouging",
+   "price",
+   "price gouging"
+  ],
+  "alike": [
+   "bait-and-switch",
+   "false-advertising",
+   "lemon-law-violation",
+   "price-fixing",
+   "warranty-violation"
+  ],
+  "category": "consumer"
+ },
+ {
+  "issue": "warranty-violation",
+  "keywords": [
+   "violation",
+   "warranty",
+   "warranty violation"
+  ],
+  "alike": [
+   "bait-and-switch",
+   "debt-collection-abuse",
+   "lemon-law-violation",
+   "price-gouging",
+   "warranty-breach-contract"
+  ],
+  "category": "consumer"
+ },
+ {
+  "issue": "lemon-law-violation",
+  "keywords": [
+   "law",
+   "lemon",
+   "lemon law violation",
+   "violation"
+  ],
+  "alike": [
+   "credit-reporting-error",
+   "debt-collection-abuse",
+   "price-gouging",
+   "warranty-violation"
+  ],
+  "category": "consumer"
+ },
+ {
+  "issue": "debt-collection-abuse",
+  "keywords": [
+   "abuse",
+   "collection",
+   "debt",
+   "debt collection abuse"
+  ],
+  "alike": [
+   "abuse-of-authority",
+   "child-abuse",
+   "credit-reporting-error",
+   "elder-abuse",
+   "elder-guardianship-abuse",
+   "failure-to-report-child-abuse",
+   "lemon-law-violation",
+   "monopoly-abuse",
+   "power-of-attorney-abuse",
+   "prisoner-abuse",
+   "unfair-lending",
+   "warranty-violation"
+  ],
+  "category": "consumer"
+ },
+ {
+  "issue": "credit-reporting-error",
+  "keywords": [
+   "credit",
+   "credit reporting error",
+   "error",
+   "reporting"
+  ],
+  "alike": [
+   "credit-card-fraud",
+   "debt-collection-abuse",
+   "diagnosis-error-claim",
+   "lemon-law-violation",
+   "predatory-lending",
+   "surgical-error-claim",
+   "unfair-lending"
+  ],
+  "category": "consumer"
+ },
+ {
+  "issue": "unfair-lending",
+  "keywords": [
+   "lending",
+   "unfair",
+   "unfair lending"
+  ],
+  "alike": [
+   "credit-reporting-error",
+   "debt-collection-abuse",
+   "predatory-lending",
+   "unfair-competition",
+   "usury"
+  ],
+  "category": "consumer"
+ },
+ {
+  "issue": "predatory-lending",
+  "keywords": [
+   "lending",
+   "predatory",
+   "predatory lending"
+  ],
+  "alike": [
+   "auto-dealer-fraud",
+   "credit-reporting-error",
+   "unfair-lending",
+   "usury"
+  ],
+  "category": "consumer"
+ },
+ {
+  "issue": "usury",
+  "keywords": [
+   "usury"
+  ],
+  "alike": [
+   "auto-dealer-fraud",
+   "predatory-lending",
+   "repair-fraud",
+   "unfair-lending"
+  ],
+  "category": "consumer"
+ },
+ {
+  "issue": "auto-dealer-fraud",
+  "keywords": [
+   "auto",
+   "auto dealer fraud",
+   "dealer",
+   "fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud",
+   "corporate-fraud",
+   "credit-card-fraud"
+  ],
+  "category": "consumer"
+ },
+ {
+  "issue": "repair-fraud",
+  "keywords": [
+   "fraud",
+   "repair",
+   "repair fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud",
+   "corporate-fraud"
+  ],
+  "category": "consumer"
+ },
+ {
+  "issue": "contractor-fraud",
+  "keywords": [
+   "contractor",
+   "contractor fraud",
+   "fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "citizenship-fraud",
+   "corporate-fraud",
+   "credit-card-fraud"
+  ],
+  "category": "consumer"
+ },
+ {
+  "issue": "telemarketing-violation",
+  "keywords": [
+   "telemarketing",
+   "telemarketing violation",
+   "violation"
+  ],
+  "alike": [
+   "contractor-fraud",
+   "repair-fraud",
+   "robocall-violation",
+   "spam-violation"
+  ],
+  "category": "consumer"
+ },
+ {
+  "issue": "robocall-violation",
+  "keywords": [
+   "robocall",
+   "robocall violation",
+   "violation"
+  ],
+  "alike": [
+   "contractor-fraud",
+   "spam-violation",
+   "subscription-trap",
+   "telemarketing-violation"
+  ],
+  "category": "consumer"
+ },
+ {
+  "issue": "spam-violation",
+  "keywords": [
+   "spam",
+   "spam violation",
+   "violation"
+  ],
+  "alike": [
+   "refund-denial",
+   "robocall-violation",
+   "subscription-trap",
+   "telemarketing-violation"
+  ],
+  "category": "consumer"
+ },
+ {
+  "issue": "subscription-trap",
+  "keywords": [
+   "subscription",
+   "subscription trap",
+   "trap"
+  ],
+  "alike": [
+   "product-safety-violation",
+   "refund-denial",
+   "robocall-violation",
+   "spam-violation"
+  ],
+  "category": "consumer"
+ },
+ {
+  "issue": "refund-denial",
+  "keywords": [
+   "denial",
+   "refund",
+   "refund denial"
+  ],
+  "alike": [
+   "access-to-courts-denial",
+   "benefits-denial",
+   "body-camera-disclosure-denial",
+   "denial-of-counsel",
+   "denial-of-jury-trial",
+   "disability-accommodation-denial-housing",
+   "disability-accommodation-denial-work",
+   "foia-denial",
+   "food-labeling-violation",
+   "language-access-denial",
+   "licensing-denial-without-process",
+   "medical-record-denial"
+  ],
+  "category": "consumer"
+ },
+ {
+  "issue": "product-safety-violation",
+  "keywords": [
+   "product",
+   "product safety violation",
+   "safety",
+   "violation"
+  ],
+  "alike": [
+   "counterfeit-goods-sale",
+   "food-labeling-violation",
+   "food-safety-violation",
+   "refund-denial",
+   "school-safety-violation",
+   "subscription-trap"
+  ],
+  "category": "consumer"
+ },
+ {
+  "issue": "food-labeling-violation",
+  "keywords": [
+   "food",
+   "food labeling violation",
+   "labeling",
+   "violation"
+  ],
+  "alike": [
+   "counterfeit-goods-sale",
+   "product-safety-violation",
+   "pyramid-scheme",
+   "refund-denial"
+  ],
+  "category": "consumer"
+ },
+ {
+  "issue": "counterfeit-goods-sale",
+  "keywords": [
+   "counterfeit",
+   "counterfeit goods sale",
+   "goods",
+   "sale"
+  ],
+  "alike": [
+   "counterfeit-trademark",
+   "food-labeling-violation",
+   "ponzi-scheme",
+   "product-safety-violation",
+   "pyramid-scheme"
+  ],
+  "category": "consumer"
+ },
+ {
+  "issue": "pyramid-scheme",
+  "keywords": [
+   "pyramid",
+   "pyramid scheme",
+   "scheme"
+  ],
+  "alike": [
+   "advance-fee-fraud",
+   "counterfeit-goods-sale",
+   "food-labeling-violation",
+   "ponzi-scheme"
+  ],
+  "category": "consumer"
+ },
+ {
+  "issue": "ponzi-scheme",
+  "keywords": [
+   "ponzi",
+   "ponzi scheme",
+   "scheme"
+  ],
+  "alike": [
+   "advance-fee-fraud",
+   "counterfeit-goods-sale",
+   "identity-theft",
+   "pyramid-scheme"
+  ],
+  "category": "consumer"
+ },
+ {
+  "issue": "advance-fee-fraud",
+  "keywords": [
+   "advance",
+   "advance fee fraud",
+   "fee",
+   "fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud",
+   "corporate-fraud",
+   "credit-card-fraud"
+  ],
+  "category": "consumer"
+ },
+ {
+  "issue": "identity-theft",
+  "keywords": [
+   "identity",
+   "identity theft",
+   "theft"
+  ],
+  "alike": [
+   "advance-fee-fraud",
+   "check-fraud",
+   "credit-card-fraud",
+   "mail-theft",
+   "package-theft",
+   "password-theft",
+   "ponzi-scheme",
+   "theft",
+   "tip-theft",
+   "trade-secret-cyber-theft",
+   "trade-secret-theft-by-employee",
+   "utility-theft"
+  ],
+  "category": "consumer"
+ },
+ {
+  "issue": "credit-card-fraud",
+  "keywords": [
+   "card",
+   "credit",
+   "credit card fraud",
+   "fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud",
+   "corporate-fraud"
+  ],
+  "category": "consumer"
+ },
+ {
+  "issue": "check-fraud",
+  "keywords": [
+   "check",
+   "check fraud",
+   "fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "background-check-violation",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "citizenship-fraud",
+   "contractor-fraud",
+   "corporate-fraud"
+  ],
+  "category": "consumer"
+ },
+ {
+  "issue": "race-discrimination",
+  "keywords": [
+   "discrimination",
+   "race",
+   "race discrimination"
+  ],
+  "alike": [
+   "age-discrimination",
+   "disability-discrimination",
+   "education-discrimination",
+   "genetic-information-discrimination",
+   "housing-discrimination",
+   "lgbtq-discrimination-where-protected",
+   "national-origin-discrimination",
+   "pregnancy-discrimination",
+   "public-accommodation-discrimination",
+   "religion-discrimination",
+   "school-discrimination",
+   "sex-discrimination"
+  ],
+  "category": "civil-rights"
+ },
+ {
+  "issue": "sex-discrimination",
+  "keywords": [
+   "discrimination",
+   "sex",
+   "sex discrimination"
+  ],
+  "alike": [
+   "age-discrimination",
+   "disability-discrimination",
+   "education-discrimination",
+   "genetic-information-discrimination",
+   "housing-discrimination",
+   "lgbtq-discrimination-where-protected",
+   "national-origin-discrimination",
+   "pregnancy-discrimination",
+   "public-accommodation-discrimination",
+   "race-discrimination",
+   "religion-discrimination",
+   "school-discrimination"
+  ],
+  "category": "civil-rights"
+ },
+ {
+  "issue": "age-discrimination",
+  "keywords": [
+   "age",
+   "age discrimination",
+   "discrimination"
+  ],
+  "alike": [
+   "disability-discrimination",
+   "education-discrimination",
+   "genetic-information-discrimination",
+   "housing-discrimination",
+   "lgbtq-discrimination-where-protected",
+   "national-origin-discrimination",
+   "pregnancy-discrimination",
+   "public-accommodation-discrimination",
+   "race-discrimination",
+   "religion-discrimination",
+   "school-discrimination",
+   "sex-discrimination"
+  ],
+  "category": "civil-rights"
+ },
+ {
+  "issue": "disability-discrimination",
+  "keywords": [
+   "disability",
+   "disability discrimination",
+   "discrimination"
+  ],
+  "alike": [
+   "age-discrimination",
+   "disability-accommodation-denial-housing",
+   "disability-accommodation-denial-work",
+   "education-discrimination",
+   "genetic-information-discrimination",
+   "housing-discrimination",
+   "lgbtq-discrimination-where-protected",
+   "national-origin-discrimination",
+   "pregnancy-discrimination",
+   "public-accommodation-discrimination",
+   "race-discrimination",
+   "religion-discrimination"
+  ],
+  "category": "civil-rights"
+ },
+ {
+  "issue": "religion-discrimination",
+  "keywords": [
+   "discrimination",
+   "religion",
+   "religion discrimination"
+  ],
+  "alike": [
+   "age-discrimination",
+   "disability-discrimination",
+   "education-discrimination",
+   "genetic-information-discrimination",
+   "housing-discrimination",
+   "lgbtq-discrimination-where-protected",
+   "national-origin-discrimination",
+   "pregnancy-discrimination",
+   "public-accommodation-discrimination",
+   "race-discrimination",
+   "school-discrimination",
+   "sex-discrimination"
+  ],
+  "category": "civil-rights"
+ },
+ {
+  "issue": "national-origin-discrimination",
+  "keywords": [
+   "discrimination",
+   "national",
+   "national origin discrimination",
+   "origin"
+  ],
+  "alike": [
+   "age-discrimination",
+   "disability-discrimination",
+   "education-discrimination",
+   "genetic-information-discrimination",
+   "housing-discrimination",
+   "lgbtq-discrimination-where-protected",
+   "pregnancy-discrimination",
+   "public-accommodation-discrimination",
+   "race-discrimination",
+   "religion-discrimination",
+   "school-discrimination",
+   "sex-discrimination"
+  ],
+  "category": "civil-rights"
+ },
+ {
+  "issue": "pregnancy-discrimination",
+  "keywords": [
+   "discrimination",
+   "pregnancy",
+   "pregnancy discrimination"
+  ],
+  "alike": [
+   "age-discrimination",
+   "disability-discrimination",
+   "education-discrimination",
+   "genetic-information-discrimination",
+   "housing-discrimination",
+   "lgbtq-discrimination-where-protected",
+   "national-origin-discrimination",
+   "public-accommodation-discrimination",
+   "race-discrimination",
+   "religion-discrimination",
+   "school-discrimination",
+   "sex-discrimination"
+  ],
+  "category": "civil-rights"
+ },
+ {
+  "issue": "voting-rights-violation",
+  "keywords": [
+   "rights",
+   "violation",
+   "voting",
+   "voting rights violation"
+  ],
+  "alike": [
+   "education-discrimination",
+   "immigrant-rights-violation",
+   "national-origin-discrimination",
+   "pregnancy-discrimination",
+   "prisoner-rights-violation",
+   "public-accommodation-discrimination"
+  ],
+  "category": "civil-rights"
+ },
+ {
+  "issue": "public-accommodation-discrimination",
+  "keywords": [
+   "accommodation",
+   "discrimination",
+   "public",
+   "public accommodation discrimination"
+  ],
+  "alike": [
+   "age-discrimination",
+   "disability-accommodation-denial-housing",
+   "disability-accommodation-denial-work",
+   "disability-discrimination",
+   "education-discrimination",
+   "genetic-information-discrimination",
+   "housing-discrimination",
+   "language-access-denial",
+   "lgbtq-discrimination-where-protected",
+   "national-origin-discrimination",
+   "pregnancy-discrimination",
+   "public-benefits-fraud"
+  ],
+  "category": "civil-rights"
+ },
+ {
+  "issue": "education-discrimination",
+  "keywords": [
+   "discrimination",
+   "education",
+   "education discrimination"
+  ],
+  "alike": [
+   "age-discrimination",
+   "disability-discrimination",
+   "genetic-information-discrimination",
+   "housing-discrimination",
+   "language-access-denial",
+   "lgbtq-discrimination-where-protected",
+   "national-origin-discrimination",
+   "pregnancy-discrimination",
+   "public-accommodation-discrimination",
+   "race-discrimination",
+   "religion-discrimination",
+   "religious-liberty-violation"
+  ],
+  "category": "civil-rights"
+ },
+ {
+  "issue": "language-access-denial",
+  "keywords": [
+   "access",
+   "denial",
+   "language",
+   "language access denial"
+  ],
+  "alike": [
+   "access-to-courts-denial",
+   "benefits-denial",
+   "body-camera-disclosure-denial",
+   "denial-of-counsel",
+   "denial-of-jury-trial",
+   "disability-accommodation-denial-housing",
+   "disability-accommodation-denial-work",
+   "education-discrimination",
+   "foia-denial",
+   "free-speech-violation",
+   "licensing-denial-without-process",
+   "medical-record-denial"
+  ],
+  "category": "civil-rights"
+ },
+ {
+  "issue": "religious-liberty-violation",
+  "keywords": [
+   "liberty",
+   "religious",
+   "religious liberty violation",
+   "violation"
+  ],
+  "alike": [
+   "education-discrimination",
+   "free-exercise-violation",
+   "free-speech-violation",
+   "language-access-denial"
+  ],
+  "category": "civil-rights"
+ },
+ {
+  "issue": "free-speech-violation",
+  "keywords": [
+   "free",
+   "free speech violation",
+   "speech",
+   "violation"
+  ],
+  "alike": [
+   "establishment-clause-violation",
+   "free-exercise-violation",
+   "free-speech-at-school-violation",
+   "language-access-denial",
+   "religious-liberty-violation"
+  ],
+  "category": "civil-rights"
+ },
+ {
+  "issue": "free-exercise-violation",
+  "keywords": [
+   "exercise",
+   "free",
+   "free exercise violation",
+   "violation"
+  ],
+  "alike": [
+   "establishment-clause-violation",
+   "free-speech-violation",
+   "religious-liberty-violation",
+   "search-and-seizure-violation"
+  ],
+  "category": "civil-rights"
+ },
+ {
+  "issue": "establishment-clause-violation",
+  "keywords": [
+   "clause",
+   "establishment",
+   "establishment clause violation",
+   "violation"
+  ],
+  "alike": [
+   "excessive-bail",
+   "free-exercise-violation",
+   "free-speech-violation",
+   "search-and-seizure-violation"
+  ],
+  "category": "civil-rights"
+ },
+ {
+  "issue": "search-and-seizure-violation",
+  "keywords": [
+   "and",
+   "search",
+   "search and seizure violation",
+   "seizure",
+   "violation"
+  ],
+  "alike": [
+   "denial-of-jury-trial",
+   "establishment-clause-violation",
+   "excessive-bail",
+   "free-exercise-violation",
+   "landlord-property-seizure",
+   "property-seizure-without-process",
+   "unlawful-search",
+   "unlawful-seizure"
+  ],
+  "category": "civil-rights"
+ },
+ {
+  "issue": "excessive-bail",
+  "keywords": [
+   "bail",
+   "excessive",
+   "excessive bail"
+  ],
+  "alike": [
+   "access-to-courts-denial",
+   "denial-of-jury-trial",
+   "establishment-clause-violation",
+   "excessive-force",
+   "search-and-seizure-violation"
+  ],
+  "category": "civil-rights"
+ },
+ {
+  "issue": "denial-of-jury-trial",
+  "keywords": [
+   "denial",
+   "denial of jury trial",
+   "jury",
+   "of",
+   "trial"
+  ],
+  "alike": [
+   "access-to-courts-denial",
+   "benefits-denial",
+   "body-camera-disclosure-denial",
+   "denial-of-counsel",
+   "disability-accommodation-denial-housing",
+   "disability-accommodation-denial-work",
+   "excessive-bail",
+   "foia-denial",
+   "language-access-denial",
+   "licensing-denial-without-process",
+   "medical-record-denial",
+   "permit-denial"
+  ],
+  "category": "civil-rights"
+ },
+ {
+  "issue": "access-to-courts-denial",
+  "keywords": [
+   "access",
+   "access to courts denial",
+   "courts",
+   "denial",
+   "to"
+  ],
+  "alike": [
+   "benefits-denial",
+   "body-camera-disclosure-denial",
+   "denial-of-counsel",
+   "denial-of-jury-trial",
+   "disability-accommodation-denial-housing",
+   "disability-accommodation-denial-work",
+   "excessive-bail",
+   "foia-denial",
+   "immigrant-rights-violation",
+   "language-access-denial",
+   "licensing-denial-without-process",
+   "medical-record-denial"
+  ],
+  "category": "civil-rights"
+ },
+ {
+  "issue": "prisoner-rights-violation",
+  "keywords": [
+   "prisoner",
+   "prisoner rights violation",
+   "rights",
+   "violation"
+  ],
+  "alike": [
+   "access-to-courts-denial",
+   "denial-of-jury-trial",
+   "immigrant-rights-violation",
+   "lgbtq-discrimination-where-protected",
+   "prisoner-abuse",
+   "voting-rights-violation"
+  ],
+  "category": "civil-rights"
+ },
+ {
+  "issue": "immigrant-rights-violation",
+  "keywords": [
+   "immigrant",
+   "immigrant rights violation",
+   "rights",
+   "violation"
+  ],
+  "alike": [
+   "access-to-courts-denial",
+   "lgbtq-discrimination-where-protected",
+   "prisoner-rights-violation",
+   "unlawful-employment-of-immigrant",
+   "veteran-discrimination",
+   "voting-rights-violation"
+  ],
+  "category": "civil-rights"
+ },
+ {
+  "issue": "lgbtq-discrimination-where-protected",
+  "keywords": [
+   "discrimination",
+   "lgbtq",
+   "lgbtq discrimination where protected",
+   "protected",
+   "where"
+  ],
+  "alike": [
+   "age-discrimination",
+   "disability-discrimination",
+   "education-discrimination",
+   "genetic-information-discrimination",
+   "housing-discrimination",
+   "immigrant-rights-violation",
+   "national-origin-discrimination",
+   "pregnancy-discrimination",
+   "prisoner-rights-violation",
+   "public-accommodation-discrimination",
+   "race-discrimination",
+   "religion-discrimination"
+  ],
+  "category": "civil-rights"
+ },
+ {
+  "issue": "veteran-discrimination",
+  "keywords": [
+   "discrimination",
+   "veteran",
+   "veteran discrimination"
+  ],
+  "alike": [
+   "age-discrimination",
+   "disability-discrimination",
+   "education-discrimination",
+   "genetic-information-discrimination",
+   "housing-discrimination",
+   "immigrant-rights-violation",
+   "lgbtq-discrimination-where-protected",
+   "national-origin-discrimination",
+   "pregnancy-discrimination",
+   "public-accommodation-discrimination",
+   "race-discrimination",
+   "religion-discrimination"
+  ],
+  "category": "civil-rights"
+ },
+ {
+  "issue": "genetic-information-discrimination",
+  "keywords": [
+   "discrimination",
+   "genetic",
+   "genetic information discrimination",
+   "information"
+  ],
+  "alike": [
+   "age-discrimination",
+   "disability-discrimination",
+   "education-discrimination",
+   "housing-discrimination",
+   "lgbtq-discrimination-where-protected",
+   "national-origin-discrimination",
+   "pregnancy-discrimination",
+   "public-accommodation-discrimination",
+   "race-discrimination",
+   "religion-discrimination",
+   "school-discrimination",
+   "sex-discrimination"
+  ],
+  "category": "civil-rights"
+ },
+ {
+  "issue": "child-custody-violation",
+  "keywords": [
+   "child",
+   "child custody violation",
+   "custody",
+   "violation"
+  ],
+  "alike": [
+   "child-abduction-by-parent",
+   "child-abuse",
+   "child-exploitation-online",
+   "child-labor-violation",
+   "child-neglect",
+   "child-restraint-violation",
+   "child-support-nonpayment",
+   "failure-to-provide-medical-care-in-custody",
+   "failure-to-report-child-abuse",
+   "visitation-interference"
+  ],
+  "category": "family"
+ },
+ {
+  "issue": "visitation-interference",
+  "keywords": [
+   "interference",
+   "visitation",
+   "visitation interference"
+  ],
+  "alike": [
+   "child-custody-violation",
+   "child-support-nonpayment",
+   "easement-interference",
+   "election-interference",
+   "spousal-support-nonpayment",
+   "tortious-interference",
+   "union-interference"
+  ],
+  "category": "family"
+ },
+ {
+  "issue": "child-support-nonpayment",
+  "keywords": [
+   "child",
+   "child support nonpayment",
+   "nonpayment",
+   "support"
+  ],
+  "alike": [
+   "child-abduction-by-parent",
+   "child-abuse",
+   "child-custody-violation",
+   "child-exploitation-online",
+   "child-labor-violation",
+   "child-neglect",
+   "child-restraint-violation",
+   "domestic-protective-order-violation",
+   "failure-to-report-child-abuse",
+   "spousal-support-nonpayment",
+   "visitation-interference"
+  ],
+  "category": "family"
+ },
+ {
+  "issue": "spousal-support-nonpayment",
+  "keywords": [
+   "nonpayment",
+   "spousal",
+   "spousal support nonpayment",
+   "support"
+  ],
+  "alike": [
+   "child-abduction-by-parent",
+   "child-support-nonpayment",
+   "domestic-protective-order-violation",
+   "visitation-interference"
+  ],
+  "category": "family"
+ },
+ {
+  "issue": "domestic-protective-order-violation",
+  "keywords": [
+   "domestic",
+   "domestic protective order violation",
+   "order",
+   "protective",
+   "violation"
+  ],
+  "alike": [
+   "child-abduction-by-parent",
+   "child-support-nonpayment",
+   "court-order-violation",
+   "domestic-violence",
+   "paternity-fraud",
+   "public-health-order-violation",
+   "spousal-support-nonpayment"
+  ],
+  "category": "family"
+ },
+ {
+  "issue": "child-abduction-by-parent",
+  "keywords": [
+   "abduction",
+   "by",
+   "child",
+   "child abduction by parent",
+   "parent"
+  ],
+  "alike": [
+   "adoption-fraud",
+   "child-abuse",
+   "child-custody-violation",
+   "child-exploitation-online",
+   "child-labor-violation",
+   "child-neglect",
+   "child-restraint-violation",
+   "child-support-nonpayment",
+   "domestic-protective-order-violation",
+   "failure-to-report-child-abuse",
+   "paternity-fraud",
+   "spousal-support-nonpayment"
+  ],
+  "category": "family"
+ },
+ {
+  "issue": "paternity-fraud",
+  "keywords": [
+   "fraud",
+   "paternity",
+   "paternity fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "child-abduction-by-parent",
+   "citizenship-fraud",
+   "contractor-fraud"
+  ],
+  "category": "family"
+ },
+ {
+  "issue": "adoption-fraud",
+  "keywords": [
+   "adoption",
+   "adoption fraud",
+   "fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "child-abduction-by-parent",
+   "citizenship-fraud",
+   "contractor-fraud",
+   "corporate-fraud"
+  ],
+  "category": "family"
+ },
+ {
+  "issue": "elder-guardianship-abuse",
+  "keywords": [
+   "abuse",
+   "elder",
+   "elder guardianship abuse",
+   "guardianship"
+  ],
+  "alike": [
+   "abuse-of-authority",
+   "adoption-fraud",
+   "child-abuse",
+   "debt-collection-abuse",
+   "elder-abuse",
+   "failure-to-report-child-abuse",
+   "monopoly-abuse",
+   "paternity-fraud",
+   "power-of-attorney-abuse",
+   "prisoner-abuse",
+   "probate-fraud"
+  ],
+  "category": "family"
+ },
+ {
+  "issue": "power-of-attorney-abuse",
+  "keywords": [
+   "abuse",
+   "attorney",
+   "of",
+   "power",
+   "power of attorney abuse"
+  ],
+  "alike": [
+   "abuse-of-authority",
+   "adoption-fraud",
+   "attorney-misconduct",
+   "child-abuse",
+   "debt-collection-abuse",
+   "elder-abuse",
+   "elder-guardianship-abuse",
+   "failure-to-report-child-abuse",
+   "monopoly-abuse",
+   "prisoner-abuse",
+   "probate-fraud",
+   "will-contest-issue"
+  ],
+  "category": "family"
+ },
+ {
+  "issue": "probate-fraud",
+  "keywords": [
+   "fraud",
+   "probate",
+   "probate fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud",
+   "corporate-fraud"
+  ],
+  "category": "family"
+ },
+ {
+  "issue": "will-contest-issue",
+  "keywords": [
+   "contest",
+   "issue",
+   "will",
+   "will contest issue"
+  ],
+  "alike": [
+   "default-judgment-issue",
+   "intestate-succession-dispute",
+   "marriage-fraud",
+   "power-of-attorney-abuse",
+   "probate-fraud",
+   "statute-of-limitations-issue"
+  ],
+  "category": "family"
+ },
+ {
+  "issue": "intestate-succession-dispute",
+  "keywords": [
+   "dispute",
+   "intestate",
+   "intestate succession dispute",
+   "succession"
+  ],
+  "alike": [
+   "abandoned-property-dispute",
+   "divorce-decree-violation",
+   "guest-removal-dispute",
+   "indemnity-dispute",
+   "marriage-fraud",
+   "mechanic-lien-dispute",
+   "occupant-removal-dispute",
+   "probate-fraud",
+   "property-tax-dispute",
+   "squatting-dispute",
+   "will-contest-issue"
+  ],
+  "category": "family"
+ },
+ {
+  "issue": "marriage-fraud",
+  "keywords": [
+   "fraud",
+   "marriage",
+   "marriage fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "alienation-claim",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud"
+  ],
+  "category": "family"
+ },
+ {
+  "issue": "divorce-decree-violation",
+  "keywords": [
+   "decree",
+   "divorce",
+   "divorce decree violation",
+   "violation"
+  ],
+  "alike": [
+   "alienation-claim",
+   "intestate-succession-dispute",
+   "marriage-fraud",
+   "truancy"
+  ],
+  "category": "family"
+ },
+ {
+  "issue": "alienation-claim",
+  "keywords": [
+   "alienation",
+   "alienation claim",
+   "claim"
+  ],
+  "alike": [
+   "birth-injury-claim",
+   "contributing-to-delinquency-of-minor",
+   "diagnosis-error-claim",
+   "divorce-decree-violation",
+   "gerrymandering-claim",
+   "marriage-fraud",
+   "surgical-error-claim",
+   "truancy"
+  ],
+  "category": "family"
+ },
+ {
+  "issue": "truancy",
+  "keywords": [
+   "truancy"
+  ],
+  "alike": [
+   "alienation-claim",
+   "contributing-to-delinquency-of-minor",
+   "divorce-decree-violation",
+   "failure-to-report-child-abuse",
+   "truancy-enforcement-violation"
+  ],
+  "category": "family"
+ },
+ {
+  "issue": "contributing-to-delinquency-of-minor",
+  "keywords": [
+   "contributing",
+   "contributing to delinquency of minor",
+   "delinquency",
+   "minor",
+   "of",
+   "to"
+  ],
+  "alike": [
+   "alienation-claim",
+   "failure-to-report-child-abuse",
+   "foster-care-violation",
+   "tobacco-sale-to-minor",
+   "truancy",
+   "vape-sale-to-minor"
+  ],
+  "category": "family"
+ },
+ {
+  "issue": "failure-to-report-child-abuse",
+  "keywords": [
+   "abuse",
+   "child",
+   "failure",
+   "failure to report child abuse",
+   "report",
+   "to"
+  ],
+  "alike": [
+   "abuse-of-authority",
+   "child-abduction-by-parent",
+   "child-abuse",
+   "child-custody-violation",
+   "child-exploitation-online",
+   "child-labor-violation",
+   "child-neglect",
+   "child-restraint-violation",
+   "child-support-nonpayment",
+   "contributing-to-delinquency-of-minor",
+   "debt-collection-abuse",
+   "elder-abuse"
+  ],
+  "category": "family"
+ },
+ {
+  "issue": "foster-care-violation",
+  "keywords": [
+   "care",
+   "foster",
+   "foster care violation",
+   "violation"
+  ],
+  "alike": [
+   "contributing-to-delinquency-of-minor",
+   "failure-to-report-child-abuse"
+  ],
+  "category": "family"
+ },
+ {
+  "issue": "speeding",
+  "keywords": [
+   "speeding"
+  ],
+  "alike": [
+   "driving-under-influence",
+   "reckless-driving"
+  ],
+  "category": "traffic"
+ },
+ {
+  "issue": "reckless-driving",
+  "keywords": [
+   "driving",
+   "reckless",
+   "reckless driving"
+  ],
+  "alike": [
+   "distracted-driving",
+   "driving-impaired-by-drugs",
+   "driving-under-influence",
+   "driving-without-insurance",
+   "driving-without-license",
+   "hit-and-run",
+   "reckless-endangerment",
+   "speeding"
+  ],
+  "category": "traffic"
+ },
+ {
+  "issue": "driving-under-influence",
+  "keywords": [
+   "driving",
+   "driving under influence",
+   "influence",
+   "under"
+  ],
+  "alike": [
+   "distracted-driving",
+   "driving-impaired-by-drugs",
+   "driving-without-insurance",
+   "driving-without-license",
+   "hit-and-run",
+   "reckless-driving",
+   "speeding"
+  ],
+  "category": "traffic"
+ },
+ {
+  "issue": "hit-and-run",
+  "keywords": [
+   "and",
+   "hit",
+   "hit and run",
+   "run"
+  ],
+  "alike": [
+   "driving-under-influence",
+   "driving-without-insurance",
+   "driving-without-license",
+   "reckless-driving"
+  ],
+  "category": "traffic"
+ },
+ {
+  "issue": "driving-without-license",
+  "keywords": [
+   "driving",
+   "driving without license",
+   "license",
+   "without"
+  ],
+  "alike": [
+   "distracted-driving",
+   "driving-impaired-by-drugs",
+   "driving-under-influence",
+   "driving-without-insurance",
+   "false-license-plate",
+   "hit-and-run",
+   "insurance-license-violation",
+   "license-violation",
+   "medical-license-violation",
+   "nursing-license-violation",
+   "real-estate-license-violation",
+   "reckless-driving"
+  ],
+  "category": "traffic"
+ },
+ {
+  "issue": "driving-without-insurance",
+  "keywords": [
+   "driving",
+   "driving without insurance",
+   "insurance",
+   "without"
+  ],
+  "alike": [
+   "distracted-driving",
+   "driving-impaired-by-drugs",
+   "driving-under-influence",
+   "driving-without-license",
+   "failure-to-yield",
+   "hit-and-run",
+   "insurance-fraud",
+   "insurance-license-violation",
+   "reckless-driving"
+  ],
+  "category": "traffic"
+ },
+ {
+  "issue": "distracted-driving",
+  "keywords": [
+   "distracted",
+   "distracted driving",
+   "driving"
+  ],
+  "alike": [
+   "driving-impaired-by-drugs",
+   "driving-under-influence",
+   "driving-without-insurance",
+   "driving-without-license",
+   "failure-to-yield",
+   "reckless-driving",
+   "running-red-light"
+  ],
+  "category": "traffic"
+ },
+ {
+  "issue": "failure-to-yield",
+  "keywords": [
+   "failure",
+   "failure to yield",
+   "to",
+   "yield"
+  ],
+  "alike": [
+   "distracted-driving",
+   "driving-without-insurance",
+   "failure-to-appear",
+   "failure-to-file-taxes",
+   "failure-to-identify-policy",
+   "failure-to-intervene",
+   "failure-to-perform",
+   "failure-to-protect",
+   "failure-to-provide-medical-care-in-custody",
+   "failure-to-repair",
+   "failure-to-report-child-abuse",
+   "illegal-parking"
+  ],
+  "category": "traffic"
+ },
+ {
+  "issue": "running-red-light",
+  "keywords": [
+   "light",
+   "red",
+   "running",
+   "running red light"
+  ],
+  "alike": [
+   "distracted-driving",
+   "failure-to-yield",
+   "false-light-privacy",
+   "illegal-parking",
+   "vehicle-registration-violation"
+  ],
+  "category": "traffic"
+ },
+ {
+  "issue": "illegal-parking",
+  "keywords": [
+   "illegal",
+   "illegal parking",
+   "parking"
+  ],
+  "alike": [
+   "failure-to-yield",
+   "illegal-dumping",
+   "illegal-dumping-environmental",
+   "inspection-violation",
+   "running-red-light",
+   "vehicle-registration-violation"
+  ],
+  "category": "traffic"
+ },
+ {
+  "issue": "vehicle-registration-violation",
+  "keywords": [
+   "registration",
+   "vehicle",
+   "vehicle registration violation",
+   "violation"
+  ],
+  "alike": [
+   "commercial-trucking-violation",
+   "illegal-parking",
+   "inspection-violation",
+   "overweight-vehicle",
+   "running-red-light",
+   "unauthorized-use-of-vehicle",
+   "vehicle-theft",
+   "voter-registration-violation"
+  ],
+  "category": "traffic"
+ },
+ {
+  "issue": "inspection-violation",
+  "keywords": [
+   "inspection",
+   "inspection violation",
+   "violation"
+  ],
+  "alike": [
+   "commercial-trucking-violation",
+   "hours-of-service-violation",
+   "illegal-parking",
+   "inspection-fraud",
+   "vehicle-registration-violation"
+  ],
+  "category": "traffic"
+ },
+ {
+  "issue": "commercial-trucking-violation",
+  "keywords": [
+   "commercial",
+   "commercial trucking violation",
+   "trucking",
+   "violation"
+  ],
+  "alike": [
+   "hours-of-service-violation",
+   "inspection-violation",
+   "overweight-vehicle",
+   "vehicle-registration-violation"
+  ],
+  "category": "traffic"
+ },
+ {
+  "issue": "hours-of-service-violation",
+  "keywords": [
+   "hours",
+   "hours of service violation",
+   "of",
+   "service",
+   "violation"
+  ],
+  "alike": [
+   "commercial-trucking-violation",
+   "emissions-violation",
+   "inspection-violation",
+   "overweight-vehicle",
+   "service-of-process-violation",
+   "terms-of-service-violation"
+  ],
+  "category": "traffic"
+ },
+ {
+  "issue": "overweight-vehicle",
+  "keywords": [
+   "overweight",
+   "overweight vehicle",
+   "vehicle"
+  ],
+  "alike": [
+   "commercial-trucking-violation",
+   "emissions-violation",
+   "hours-of-service-violation",
+   "seat-belt-violation",
+   "unauthorized-use-of-vehicle",
+   "vehicle-registration-violation",
+   "vehicle-theft"
+  ],
+  "category": "traffic"
+ },
+ {
+  "issue": "emissions-violation",
+  "keywords": [
+   "emissions",
+   "emissions violation",
+   "violation"
+  ],
+  "alike": [
+   "child-restraint-violation",
+   "hours-of-service-violation",
+   "overweight-vehicle",
+   "seat-belt-violation"
+  ],
+  "category": "traffic"
+ },
+ {
+  "issue": "seat-belt-violation",
+  "keywords": [
+   "belt",
+   "seat",
+   "seat belt violation",
+   "violation"
+  ],
+  "alike": [
+   "child-restraint-violation",
+   "emissions-violation",
+   "overweight-vehicle",
+   "school-bus-violation"
+  ],
+  "category": "traffic"
+ },
+ {
+  "issue": "child-restraint-violation",
+  "keywords": [
+   "child",
+   "child restraint violation",
+   "restraint",
+   "violation"
+  ],
+  "alike": [
+   "child-abduction-by-parent",
+   "child-abuse",
+   "child-custody-violation",
+   "child-exploitation-online",
+   "child-labor-violation",
+   "child-neglect",
+   "child-support-nonpayment",
+   "emissions-violation",
+   "failure-to-report-child-abuse",
+   "restraint-and-seclusion-violation",
+   "school-bus-violation",
+   "seat-belt-violation"
+  ],
+  "category": "traffic"
+ },
+ {
+  "issue": "school-bus-violation",
+  "keywords": [
+   "bus",
+   "school",
+   "school bus violation",
+   "violation"
+  ],
+  "alike": [
+   "bullying-at-school",
+   "child-restraint-violation",
+   "free-speech-at-school-violation",
+   "hazing-at-school",
+   "policy-violation-school",
+   "school-discrimination",
+   "school-safety-violation",
+   "school-zone-firearm-violation",
+   "seat-belt-violation",
+   "street-racing",
+   "vehicular-homicide"
+  ],
+  "category": "traffic"
+ },
+ {
+  "issue": "street-racing",
+  "keywords": [
+   "racing",
+   "street",
+   "street racing"
+  ],
+  "alike": [
+   "child-restraint-violation",
+   "leaving-scene-of-accident",
+   "school-bus-violation",
+   "vehicular-homicide"
+  ],
+  "category": "traffic"
+ },
+ {
+  "issue": "vehicular-homicide",
+  "keywords": [
+   "homicide",
+   "vehicular",
+   "vehicular homicide"
+  ],
+  "alike": [
+   "false-license-plate",
+   "homicide",
+   "leaving-scene-of-accident",
+   "school-bus-violation",
+   "street-racing"
+  ],
+  "category": "traffic"
+ },
+ {
+  "issue": "leaving-scene-of-accident",
+  "keywords": [
+   "accident",
+   "leaving",
+   "leaving scene of accident",
+   "of",
+   "scene"
+  ],
+  "alike": [
+   "false-license-plate",
+   "street-racing",
+   "vehicular-homicide"
+  ],
+  "category": "traffic"
+ },
+ {
+  "issue": "false-license-plate",
+  "keywords": [
+   "false",
+   "false license plate",
+   "license",
+   "plate"
+  ],
+  "alike": [
+   "driving-without-license",
+   "false-advertising",
+   "false-arrest",
+   "false-claims-act-violation",
+   "false-financial-statement",
+   "false-imprisonment",
+   "false-light-privacy",
+   "insurance-license-violation",
+   "leaving-scene-of-accident",
+   "license-violation",
+   "medical-license-violation",
+   "nursing-license-violation"
+  ],
+  "category": "traffic"
+ },
+ {
+  "issue": "water-pollution",
+  "keywords": [
+   "pollution",
+   "water",
+   "water pollution"
+  ],
+  "alike": [
+   "air-pollution",
+   "hazardous-waste-violation"
+  ],
+  "category": "environment"
+ },
+ {
+  "issue": "air-pollution",
+  "keywords": [
+   "air",
+   "air pollution",
+   "pollution"
+  ],
+  "alike": [
+   "hazardous-waste-violation",
+   "illegal-dumping-environmental",
+   "water-pollution"
+  ],
+  "category": "environment"
+ },
+ {
+  "issue": "hazardous-waste-violation",
+  "keywords": [
+   "hazardous",
+   "hazardous waste violation",
+   "violation",
+   "waste"
+  ],
+  "alike": [
+   "air-pollution",
+   "illegal-dumping-environmental",
+   "water-pollution",
+   "wetlands-violation"
+  ],
+  "category": "environment"
+ },
+ {
+  "issue": "illegal-dumping-environmental",
+  "keywords": [
+   "dumping",
+   "environmental",
+   "illegal",
+   "illegal dumping environmental"
+  ],
+  "alike": [
+   "air-pollution",
+   "endangered-species-violation",
+   "hazardous-waste-violation",
+   "illegal-dumping",
+   "illegal-parking",
+   "wetlands-violation"
+  ],
+  "category": "environment"
+ },
+ {
+  "issue": "wetlands-violation",
+  "keywords": [
+   "violation",
+   "wetlands",
+   "wetlands violation"
+  ],
+  "alike": [
+   "endangered-species-violation",
+   "hazardous-waste-violation",
+   "illegal-dumping-environmental",
+   "oil-spill-violation"
+  ],
+  "category": "environment"
+ },
+ {
+  "issue": "endangered-species-violation",
+  "keywords": [
+   "endangered",
+   "endangered species violation",
+   "species",
+   "violation"
+  ],
+  "alike": [
+   "illegal-dumping-environmental",
+   "invasive-species-violation",
+   "oil-spill-violation",
+   "pesticide-violation",
+   "wetlands-violation"
+  ],
+  "category": "environment"
+ },
+ {
+  "issue": "oil-spill-violation",
+  "keywords": [
+   "oil",
+   "oil spill violation",
+   "spill",
+   "violation"
+  ],
+  "alike": [
+   "endangered-species-violation",
+   "lead-contamination",
+   "pesticide-violation",
+   "wetlands-violation"
+  ],
+  "category": "environment"
+ },
+ {
+  "issue": "pesticide-violation",
+  "keywords": [
+   "pesticide",
+   "pesticide violation",
+   "violation"
+  ],
+  "alike": [
+   "asbestos-violation",
+   "endangered-species-violation",
+   "lead-contamination",
+   "oil-spill-violation"
+  ],
+  "category": "environment"
+ },
+ {
+  "issue": "lead-contamination",
+  "keywords": [
+   "contamination",
+   "lead",
+   "lead contamination"
+  ],
+  "alike": [
+   "asbestos-violation",
+   "noise-ordinance-violation",
+   "oil-spill-violation",
+   "pesticide-violation",
+   "well-contamination"
+  ],
+  "category": "environment"
+ },
+ {
+  "issue": "asbestos-violation",
+  "keywords": [
+   "asbestos",
+   "asbestos violation",
+   "violation"
+  ],
+  "alike": [
+   "lead-contamination",
+   "noise-ordinance-violation",
+   "pesticide-violation",
+   "stormwater-violation"
+  ],
+  "category": "environment"
+ },
+ {
+  "issue": "noise-ordinance-violation",
+  "keywords": [
+   "noise",
+   "noise ordinance violation",
+   "ordinance",
+   "violation"
+  ],
+  "alike": [
+   "asbestos-violation",
+   "lead-contamination",
+   "septic-violation",
+   "stormwater-violation"
+  ],
+  "category": "environment"
+ },
+ {
+  "issue": "stormwater-violation",
+  "keywords": [
+   "stormwater",
+   "stormwater violation",
+   "violation"
+  ],
+  "alike": [
+   "asbestos-violation",
+   "noise-ordinance-violation",
+   "septic-violation",
+   "well-contamination"
+  ],
+  "category": "environment"
+ },
+ {
+  "issue": "septic-violation",
+  "keywords": [
+   "septic",
+   "septic violation",
+   "violation"
+  ],
+  "alike": [
+   "mining-violation",
+   "noise-ordinance-violation",
+   "stormwater-violation",
+   "well-contamination"
+  ],
+  "category": "environment"
+ },
+ {
+  "issue": "well-contamination",
+  "keywords": [
+   "contamination",
+   "well",
+   "well contamination"
+  ],
+  "alike": [
+   "lead-contamination",
+   "mining-violation",
+   "septic-violation",
+   "stormwater-violation",
+   "timber-violation"
+  ],
+  "category": "environment"
+ },
+ {
+  "issue": "mining-violation",
+  "keywords": [
+   "mining",
+   "mining violation",
+   "violation"
+  ],
+  "alike": [
+   "septic-violation",
+   "timber-violation",
+   "well-contamination",
+   "wildlife-poaching"
+  ],
+  "category": "environment"
+ },
+ {
+  "issue": "timber-violation",
+  "keywords": [
+   "timber",
+   "timber violation",
+   "violation"
+  ],
+  "alike": [
+   "fishing-violation",
+   "mining-violation",
+   "well-contamination",
+   "wildlife-poaching"
+  ],
+  "category": "environment"
+ },
+ {
+  "issue": "wildlife-poaching",
+  "keywords": [
+   "poaching",
+   "wildlife",
+   "wildlife poaching"
+  ],
+  "alike": [
+   "fishing-violation",
+   "hunting-violation",
+   "mining-violation",
+   "timber-violation"
+  ],
+  "category": "environment"
+ },
+ {
+  "issue": "fishing-violation",
+  "keywords": [
+   "fishing",
+   "fishing violation",
+   "violation"
+  ],
+  "alike": [
+   "animal-cruelty",
+   "hunting-violation",
+   "timber-violation",
+   "wildlife-poaching"
+  ],
+  "category": "environment"
+ },
+ {
+  "issue": "hunting-violation",
+  "keywords": [
+   "hunting",
+   "hunting violation",
+   "violation"
+  ],
+  "alike": [
+   "animal-cruelty",
+   "animal-neglect",
+   "fishing-violation",
+   "wildlife-poaching"
+  ],
+  "category": "environment"
+ },
+ {
+  "issue": "animal-cruelty",
+  "keywords": [
+   "animal",
+   "animal cruelty",
+   "cruelty"
+  ],
+  "alike": [
+   "animal-neglect",
+   "dangerous-animal-violation",
+   "fishing-violation",
+   "hunting-violation"
+  ],
+  "category": "environment"
+ },
+ {
+  "issue": "animal-neglect",
+  "keywords": [
+   "animal",
+   "animal neglect",
+   "neglect"
+  ],
+  "alike": [
+   "animal-cruelty",
+   "child-neglect",
+   "dangerous-animal-violation",
+   "hunting-violation",
+   "invasive-species-violation",
+   "nursing-home-neglect"
+  ],
+  "category": "environment"
+ },
+ {
+  "issue": "dangerous-animal-violation",
+  "keywords": [
+   "animal",
+   "dangerous",
+   "dangerous animal violation",
+   "violation"
+  ],
+  "alike": [
+   "animal-cruelty",
+   "animal-neglect",
+   "invasive-species-violation"
+  ],
+  "category": "environment"
+ },
+ {
+  "issue": "invasive-species-violation",
+  "keywords": [
+   "invasive",
+   "invasive species violation",
+   "species",
+   "violation"
+  ],
+  "alike": [
+   "animal-neglect",
+   "dangerous-animal-violation",
+   "endangered-species-violation"
+  ],
+  "category": "environment"
+ },
+ {
+  "issue": "medical-malpractice",
+  "keywords": [
+   "malpractice",
+   "medical",
+   "medical malpractice"
+  ],
+  "alike": [
+   "accountant-malpractice",
+   "failure-to-provide-medical-care-in-custody",
+   "informed-consent-violation",
+   "medical-license-violation",
+   "medical-negligence",
+   "medical-record-denial",
+   "unlicensed-medical-practice",
+   "wrongful-death-medical"
+  ],
+  "category": "health"
+ },
+ {
+  "issue": "medical-negligence",
+  "keywords": [
+   "medical",
+   "medical negligence",
+   "negligence"
+  ],
+  "alike": [
+   "architect-negligence",
+   "engineering-negligence",
+   "failure-to-provide-medical-care-in-custody",
+   "hipaa-privacy-violation",
+   "hospital-negligence",
+   "informed-consent-violation",
+   "medical-license-violation",
+   "medical-malpractice",
+   "medical-record-denial",
+   "unlicensed-medical-practice",
+   "wrongful-death-medical"
+  ],
+  "category": "health"
+ },
+ {
+  "issue": "informed-consent-violation",
+  "keywords": [
+   "consent",
+   "informed",
+   "informed consent violation",
+   "violation"
+  ],
+  "alike": [
+   "hipaa-privacy-violation",
+   "medical-malpractice",
+   "medical-negligence",
+   "medical-record-denial"
+  ],
+  "category": "health"
+ },
+ {
+  "issue": "hipaa-privacy-violation",
+  "keywords": [
+   "hipaa",
+   "hipaa privacy violation",
+   "privacy",
+   "violation"
+  ],
+  "alike": [
+   "biometric-privacy-violation",
+   "false-light-privacy",
+   "hospital-negligence",
+   "informed-consent-violation",
+   "medical-negligence",
+   "medical-record-denial",
+   "privacy-act-violation",
+   "privacy-policy-violation",
+   "student-privacy-ferpa-violation"
+  ],
+  "category": "health"
+ },
+ {
+  "issue": "medical-record-denial",
+  "keywords": [
+   "denial",
+   "medical",
+   "medical record denial",
+   "record"
+  ],
+  "alike": [
+   "access-to-courts-denial",
+   "benefits-denial",
+   "body-camera-disclosure-denial",
+   "controlled-substance-record-violation",
+   "denial-of-counsel",
+   "denial-of-jury-trial",
+   "disability-accommodation-denial-housing",
+   "disability-accommodation-denial-work",
+   "failure-to-provide-medical-care-in-custody",
+   "foia-denial",
+   "hipaa-privacy-violation",
+   "hospital-negligence"
+  ],
+  "category": "health"
+ },
+ {
+  "issue": "hospital-negligence",
+  "keywords": [
+   "hospital",
+   "hospital negligence",
+   "negligence"
+  ],
+  "alike": [
+   "architect-negligence",
+   "engineering-negligence",
+   "hipaa-privacy-violation",
+   "medical-negligence",
+   "medical-record-denial",
+   "nursing-home-neglect",
+   "pharmacy-violation"
+  ],
+  "category": "health"
+ },
+ {
+  "issue": "nursing-home-neglect",
+  "keywords": [
+   "home",
+   "neglect",
+   "nursing",
+   "nursing home neglect"
+  ],
+  "alike": [
+   "animal-neglect",
+   "child-neglect",
+   "hospital-negligence",
+   "medical-record-denial",
+   "nursing-license-violation",
+   "pharmacy-violation",
+   "prescription-fraud"
+  ],
+  "category": "health"
+ },
+ {
+  "issue": "pharmacy-violation",
+  "keywords": [
+   "pharmacy",
+   "pharmacy violation",
+   "violation"
+  ],
+  "alike": [
+   "healthcare-fraud",
+   "hospital-negligence",
+   "nursing-home-neglect",
+   "prescription-fraud"
+  ],
+  "category": "health"
+ },
+ {
+  "issue": "prescription-fraud",
+  "keywords": [
+   "fraud",
+   "prescription",
+   "prescription fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud",
+   "corporate-fraud"
+  ],
+  "category": "health"
+ },
+ {
+  "issue": "healthcare-fraud",
+  "keywords": [
+   "fraud",
+   "healthcare",
+   "healthcare fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud",
+   "corporate-fraud"
+  ],
+  "category": "health"
+ },
+ {
+  "issue": "medicare-fraud",
+  "keywords": [
+   "fraud",
+   "medicare",
+   "medicare fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud",
+   "corporate-fraud"
+  ],
+  "category": "health"
+ },
+ {
+  "issue": "medicaid-fraud",
+  "keywords": [
+   "fraud",
+   "medicaid",
+   "medicaid fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud",
+   "corporate-fraud"
+  ],
+  "category": "health"
+ },
+ {
+  "issue": "unlicensed-medical-practice",
+  "keywords": [
+   "medical",
+   "practice",
+   "unlicensed",
+   "unlicensed medical practice"
+  ],
+  "alike": [
+   "deceptive-trade-practice",
+   "failure-to-provide-medical-care-in-custody",
+   "food-safety-violation",
+   "medicaid-fraud",
+   "medical-license-violation",
+   "medical-malpractice",
+   "medical-negligence",
+   "medical-record-denial",
+   "medicare-fraud",
+   "restaurant-health-violation",
+   "unlicensed-contracting",
+   "unlicensed-money-transmission"
+  ],
+  "category": "health"
+ },
+ {
+  "issue": "food-safety-violation",
+  "keywords": [
+   "food",
+   "food safety violation",
+   "safety",
+   "violation"
+  ],
+  "alike": [
+   "medicaid-fraud",
+   "product-safety-violation",
+   "public-health-order-violation",
+   "restaurant-health-violation",
+   "school-safety-violation",
+   "unlicensed-medical-practice"
+  ],
+  "category": "health"
+ },
+ {
+  "issue": "restaurant-health-violation",
+  "keywords": [
+   "health",
+   "restaurant",
+   "restaurant health violation",
+   "violation"
+  ],
+  "alike": [
+   "food-safety-violation",
+   "mental-health-commitment-violation",
+   "public-health-order-violation",
+   "unlicensed-medical-practice",
+   "vaccination-record-fraud"
+  ],
+  "category": "health"
+ },
+ {
+  "issue": "public-health-order-violation",
+  "keywords": [
+   "health",
+   "order",
+   "public",
+   "public health order violation",
+   "violation"
+  ],
+  "alike": [
+   "court-order-violation",
+   "domestic-protective-order-violation",
+   "food-safety-violation",
+   "mental-health-commitment-violation",
+   "public-accommodation-discrimination",
+   "public-benefits-fraud",
+   "public-records-denial",
+   "restaurant-health-violation",
+   "vaccination-record-fraud"
+  ],
+  "category": "health"
+ },
+ {
+  "issue": "vaccination-record-fraud",
+  "keywords": [
+   "fraud",
+   "record",
+   "vaccination",
+   "vaccination record fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud",
+   "controlled-substance-record-violation"
+  ],
+  "category": "health"
+ },
+ {
+  "issue": "mental-health-commitment-violation",
+  "keywords": [
+   "commitment",
+   "health",
+   "mental",
+   "mental health commitment violation",
+   "violation"
+  ],
+  "alike": [
+   "patient-abandonment",
+   "public-health-order-violation",
+   "restaurant-health-violation",
+   "vaccination-record-fraud",
+   "wrongful-death-medical"
+  ],
+  "category": "health"
+ },
+ {
+  "issue": "patient-abandonment",
+  "keywords": [
+   "abandonment",
+   "patient",
+   "patient abandonment"
+  ],
+  "alike": [
+   "abandonment",
+   "birth-injury-claim",
+   "mental-health-commitment-violation",
+   "vaccination-record-fraud",
+   "wrongful-death-medical"
+  ],
+  "category": "health"
+ },
+ {
+  "issue": "wrongful-death-medical",
+  "keywords": [
+   "death",
+   "medical",
+   "wrongful",
+   "wrongful death medical"
+  ],
+  "alike": [
+   "birth-injury-claim",
+   "failure-to-provide-medical-care-in-custody",
+   "medical-license-violation",
+   "medical-malpractice",
+   "medical-negligence",
+   "medical-record-denial",
+   "mental-health-commitment-violation",
+   "patient-abandonment",
+   "surgical-error-claim",
+   "unlicensed-medical-practice",
+   "wrongful-termination"
+  ],
+  "category": "health"
+ },
+ {
+  "issue": "birth-injury-claim",
+  "keywords": [
+   "birth",
+   "birth injury claim",
+   "claim",
+   "injury"
+  ],
+  "alike": [
+   "alienation-claim",
+   "diagnosis-error-claim",
+   "gerrymandering-claim",
+   "patient-abandonment",
+   "surgical-error-claim",
+   "wrongful-death-medical"
+  ],
+  "category": "health"
+ },
+ {
+  "issue": "surgical-error-claim",
+  "keywords": [
+   "claim",
+   "error",
+   "surgical",
+   "surgical error claim"
+  ],
+  "alike": [
+   "alienation-claim",
+   "birth-injury-claim",
+   "credit-reporting-error",
+   "diagnosis-error-claim",
+   "gerrymandering-claim",
+   "wrongful-death-medical"
+  ],
+  "category": "health"
+ },
+ {
+  "issue": "diagnosis-error-claim",
+  "keywords": [
+   "claim",
+   "diagnosis",
+   "diagnosis error claim",
+   "error"
+  ],
+  "alike": [
+   "alienation-claim",
+   "birth-injury-claim",
+   "credit-reporting-error",
+   "gerrymandering-claim",
+   "surgical-error-claim"
+  ],
+  "category": "health"
+ },
+ {
+  "issue": "student-discipline-violation",
+  "keywords": [
+   "discipline",
+   "student",
+   "student discipline violation",
+   "violation"
+  ],
+  "alike": [
+   "expulsion-without-process",
+   "special-education-violation",
+   "student-loan-fraud",
+   "student-privacy-ferpa-violation"
+  ],
+  "category": "education"
+ },
+ {
+  "issue": "expulsion-without-process",
+  "keywords": [
+   "expulsion",
+   "expulsion without process",
+   "process",
+   "without"
+  ],
+  "alike": [
+   "deportation-process-violation",
+   "due-process-violation",
+   "iep-violation",
+   "licensing-denial-without-process",
+   "property-seizure-without-process",
+   "service-of-process-violation",
+   "special-education-violation",
+   "student-discipline-violation"
+  ],
+  "category": "education"
+ },
+ {
+  "issue": "special-education-violation",
+  "keywords": [
+   "education",
+   "special",
+   "special education violation",
+   "violation"
+  ],
+  "alike": [
+   "education-discrimination",
+   "expulsion-without-process",
+   "iep-violation",
+   "student-discipline-violation",
+   "student-privacy-ferpa-violation"
+  ],
+  "category": "education"
+ },
+ {
+  "issue": "iep-violation",
+  "keywords": [
+   "iep",
+   "iep violation",
+   "violation"
+  ],
+  "alike": [
+   "expulsion-without-process",
+   "school-discrimination",
+   "special-education-violation",
+   "student-privacy-ferpa-violation"
+  ],
+  "category": "education"
+ },
+ {
+  "issue": "student-privacy-ferpa-violation",
+  "keywords": [
+   "ferpa",
+   "privacy",
+   "student",
+   "student privacy ferpa violation",
+   "violation"
+  ],
+  "alike": [
+   "biometric-privacy-violation",
+   "false-light-privacy",
+   "hipaa-privacy-violation",
+   "iep-violation",
+   "privacy-act-violation",
+   "privacy-policy-violation",
+   "school-discrimination",
+   "special-education-violation",
+   "student-discipline-violation",
+   "student-loan-fraud",
+   "teacher-misconduct"
+  ],
+  "category": "education"
+ },
+ {
+  "issue": "school-discrimination",
+  "keywords": [
+   "discrimination",
+   "school",
+   "school discrimination"
+  ],
+  "alike": [
+   "academic-dishonesty",
+   "age-discrimination",
+   "bullying-at-school",
+   "disability-discrimination",
+   "education-discrimination",
+   "free-speech-at-school-violation",
+   "genetic-information-discrimination",
+   "hazing-at-school",
+   "housing-discrimination",
+   "iep-violation",
+   "lgbtq-discrimination-where-protected",
+   "national-origin-discrimination"
+  ],
+  "category": "education"
+ },
+ {
+  "issue": "teacher-misconduct",
+  "keywords": [
+   "misconduct",
+   "teacher",
+   "teacher misconduct"
+  ],
+  "alike": [
+   "academic-dishonesty",
+   "attorney-misconduct",
+   "judicial-misconduct",
+   "plagiarism",
+   "school-discrimination",
+   "student-privacy-ferpa-violation"
+  ],
+  "category": "education"
+ },
+ {
+  "issue": "academic-dishonesty",
+  "keywords": [
+   "academic",
+   "academic dishonesty",
+   "dishonesty"
+  ],
+  "alike": [
+   "academic-policy-violation",
+   "hazing-at-school",
+   "plagiarism",
+   "school-discrimination",
+   "teacher-misconduct"
+  ],
+  "category": "education"
+ },
+ {
+  "issue": "plagiarism",
+  "keywords": [
+   "plagiarism"
+  ],
+  "alike": [
+   "academic-dishonesty",
+   "bullying-at-school",
+   "hazing-at-school",
+   "teacher-misconduct"
+  ],
+  "category": "education"
+ },
+ {
+  "issue": "hazing-at-school",
+  "keywords": [
+   "at",
+   "hazing",
+   "hazing at school",
+   "school"
+  ],
+  "alike": [
+   "academic-dishonesty",
+   "bullying-at-school",
+   "free-speech-at-school-violation",
+   "hazing",
+   "plagiarism",
+   "policy-violation-school",
+   "school-bus-violation",
+   "school-discrimination",
+   "school-safety-violation",
+   "school-zone-firearm-violation"
+  ],
+  "category": "education"
+ },
+ {
+  "issue": "bullying-at-school",
+  "keywords": [
+   "at",
+   "bullying",
+   "bullying at school",
+   "school"
+  ],
+  "alike": [
+   "bullying",
+   "free-speech-at-school-violation",
+   "hazing-at-school",
+   "plagiarism",
+   "policy-violation-school",
+   "school-bus-violation",
+   "school-discrimination",
+   "school-safety-violation",
+   "school-zone-firearm-violation",
+   "truancy-enforcement-violation"
+  ],
+  "category": "education"
+ },
+ {
+  "issue": "school-safety-violation",
+  "keywords": [
+   "safety",
+   "school",
+   "school safety violation",
+   "violation"
+  ],
+  "alike": [
+   "bullying-at-school",
+   "food-safety-violation",
+   "free-speech-at-school-violation",
+   "hazing-at-school",
+   "policy-violation-school",
+   "product-safety-violation",
+   "school-bus-violation",
+   "school-discrimination",
+   "school-zone-firearm-violation",
+   "student-loan-fraud",
+   "truancy-enforcement-violation"
+  ],
+  "category": "education"
+ },
+ {
+  "issue": "truancy-enforcement-violation",
+  "keywords": [
+   "enforcement",
+   "truancy",
+   "truancy enforcement violation",
+   "violation"
+  ],
+  "alike": [
+   "bullying-at-school",
+   "code-enforcement-selective",
+   "discriminatory-enforcement",
+   "financial-aid-fraud",
+   "school-safety-violation",
+   "student-loan-fraud",
+   "truancy"
+  ],
+  "category": "education"
+ },
+ {
+  "issue": "student-loan-fraud",
+  "keywords": [
+   "fraud",
+   "loan",
+   "student",
+   "student loan fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "accreditation-violation",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud"
+  ],
+  "category": "education"
+ },
+ {
+  "issue": "financial-aid-fraud",
+  "keywords": [
+   "aid",
+   "financial",
+   "financial aid fraud",
+   "fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "accreditation-violation",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud"
+  ],
+  "category": "education"
+ },
+ {
+  "issue": "accreditation-violation",
+  "keywords": [
+   "accreditation",
+   "accreditation violation",
+   "violation"
+  ],
+  "alike": [
+   "corporal-punishment-violation",
+   "financial-aid-fraud",
+   "restraint-and-seclusion-violation",
+   "student-loan-fraud"
+  ],
+  "category": "education"
+ },
+ {
+  "issue": "corporal-punishment-violation",
+  "keywords": [
+   "corporal",
+   "corporal punishment violation",
+   "punishment",
+   "violation"
+  ],
+  "alike": [
+   "accreditation-violation",
+   "cruel-and-unusual-punishment",
+   "financial-aid-fraud",
+   "restraint-and-seclusion-violation",
+   "title-ix-violation"
+  ],
+  "category": "education"
+ },
+ {
+  "issue": "restraint-and-seclusion-violation",
+  "keywords": [
+   "and",
+   "restraint",
+   "restraint and seclusion violation",
+   "seclusion",
+   "violation"
+  ],
+  "alike": [
+   "accreditation-violation",
+   "child-restraint-violation",
+   "corporal-punishment-violation",
+   "free-speech-at-school-violation",
+   "intrusion-upon-seclusion",
+   "title-ix-violation",
+   "unlawful-restraint"
+  ],
+  "category": "education"
+ },
+ {
+  "issue": "title-ix-violation",
+  "keywords": [
+   "ix",
+   "title",
+   "title ix violation",
+   "violation"
+  ],
+  "alike": [
+   "corporal-punishment-violation",
+   "free-speech-at-school-violation",
+   "restraint-and-seclusion-violation"
+  ],
+  "category": "education"
+ },
+ {
+  "issue": "free-speech-at-school-violation",
+  "keywords": [
+   "at",
+   "free",
+   "free speech at school violation",
+   "school",
+   "speech",
+   "violation"
+  ],
+  "alike": [
+   "bullying-at-school",
+   "free-speech-violation",
+   "hazing-at-school",
+   "policy-violation-school",
+   "restraint-and-seclusion-violation",
+   "school-bus-violation",
+   "school-discrimination",
+   "school-safety-violation",
+   "school-zone-firearm-violation",
+   "title-ix-violation"
+  ],
+  "category": "education"
+ },
+ {
+  "issue": "tax-evasion",
+  "keywords": [
+   "evasion",
+   "tax",
+   "tax evasion"
+  ],
+  "alike": [
+   "failure-to-file-taxes",
+   "tariff-evasion",
+   "tax-fraud"
+  ],
+  "category": "finance-tax"
+ },
+ {
+  "issue": "tax-fraud",
+  "keywords": [
+   "fraud",
+   "tax",
+   "tax fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud",
+   "corporate-fraud"
+  ],
+  "category": "finance-tax"
+ },
+ {
+  "issue": "failure-to-file-taxes",
+  "keywords": [
+   "failure",
+   "failure to file taxes",
+   "file",
+   "taxes",
+   "to"
+  ],
+  "alike": [
+   "failure-to-appear",
+   "failure-to-identify-policy",
+   "failure-to-intervene",
+   "failure-to-perform",
+   "failure-to-protect",
+   "failure-to-provide-medical-care-in-custody",
+   "failure-to-repair",
+   "failure-to-report-child-abuse",
+   "failure-to-yield",
+   "payroll-tax-violation",
+   "sales-tax-violation",
+   "tax-evasion"
+  ],
+  "category": "finance-tax"
+ },
+ {
+  "issue": "payroll-tax-violation",
+  "keywords": [
+   "payroll",
+   "payroll tax violation",
+   "tax",
+   "violation"
+  ],
+  "alike": [
+   "failure-to-file-taxes",
+   "property-tax-dispute",
+   "sales-tax-violation",
+   "tax-fraud"
+  ],
+  "category": "finance-tax"
+ },
+ {
+  "issue": "sales-tax-violation",
+  "keywords": [
+   "sales",
+   "sales tax violation",
+   "tax",
+   "violation"
+  ],
+  "alike": [
+   "failure-to-file-taxes",
+   "payroll-tax-violation",
+   "property-tax-dispute",
+   "securities-fraud"
+  ],
+  "category": "finance-tax"
+ },
+ {
+  "issue": "property-tax-dispute",
+  "keywords": [
+   "dispute",
+   "property",
+   "property tax dispute",
+   "tax"
+  ],
+  "alike": [
+   "abandoned-property-dispute",
+   "guest-removal-dispute",
+   "indemnity-dispute",
+   "insider-trading",
+   "intestate-succession-dispute",
+   "landlord-property-seizure",
+   "mechanic-lien-dispute",
+   "occupant-removal-dispute",
+   "payroll-tax-violation",
+   "property-damage",
+   "property-seizure-without-process",
+   "receiving-stolen-property"
+  ],
+  "category": "finance-tax"
+ },
+ {
+  "issue": "securities-fraud",
+  "keywords": [
+   "fraud",
+   "securities",
+   "securities fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud",
+   "corporate-fraud"
+  ],
+  "category": "finance-tax"
+ },
+ {
+  "issue": "insider-trading",
+  "keywords": [
+   "insider",
+   "insider trading",
+   "trading"
+  ],
+  "alike": [
+   "bank-fraud",
+   "investment-fraud",
+   "property-tax-dispute",
+   "securities-fraud"
+  ],
+  "category": "finance-tax"
+ },
+ {
+  "issue": "investment-fraud",
+  "keywords": [
+   "fraud",
+   "investment",
+   "investment fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud",
+   "corporate-fraud"
+  ],
+  "category": "finance-tax"
+ },
+ {
+  "issue": "bank-fraud",
+  "keywords": [
+   "bank",
+   "bank fraud",
+   "fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud",
+   "corporate-fraud",
+   "credit-card-fraud"
+  ],
+  "category": "finance-tax"
+ },
+ {
+  "issue": "wire-fraud",
+  "keywords": [
+   "fraud",
+   "wire",
+   "wire fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud",
+   "corporate-fraud"
+  ],
+  "category": "finance-tax"
+ },
+ {
+  "issue": "mail-fraud",
+  "keywords": [
+   "fraud",
+   "mail",
+   "mail fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud",
+   "corporate-fraud"
+  ],
+  "category": "finance-tax"
+ },
+ {
+  "issue": "money-laundering",
+  "keywords": [
+   "laundering",
+   "money",
+   "money laundering"
+  ],
+  "alike": [
+   "counterfeiting",
+   "forgery",
+   "mail-fraud",
+   "unlicensed-money-transmission",
+   "wire-fraud"
+  ],
+  "category": "finance-tax"
+ },
+ {
+  "issue": "counterfeiting",
+  "keywords": [
+   "counterfeiting"
+  ],
+  "alike": [
+   "false-financial-statement",
+   "forgery",
+   "mail-fraud",
+   "money-laundering"
+  ],
+  "category": "finance-tax"
+ },
+ {
+  "issue": "forgery",
+  "keywords": [
+   "forgery"
+  ],
+  "alike": [
+   "bankruptcy-fraud",
+   "counterfeiting",
+   "false-financial-statement",
+   "money-laundering"
+  ],
+  "category": "finance-tax"
+ },
+ {
+  "issue": "false-financial-statement",
+  "keywords": [
+   "false",
+   "false financial statement",
+   "financial",
+   "statement"
+  ],
+  "alike": [
+   "bankruptcy-fraud",
+   "counterfeiting",
+   "embezzlement-financial",
+   "false-advertising",
+   "false-arrest",
+   "false-claims-act-violation",
+   "false-imprisonment",
+   "false-license-plate",
+   "false-light-privacy",
+   "financial-aid-fraud",
+   "forgery",
+   "insurance-fraud"
+  ],
+  "category": "finance-tax"
+ },
+ {
+  "issue": "bankruptcy-fraud",
+  "keywords": [
+   "bankruptcy",
+   "bankruptcy fraud",
+   "fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud",
+   "corporate-fraud",
+   "credit-card-fraud"
+  ],
+  "category": "finance-tax"
+ },
+ {
+  "issue": "insurance-fraud",
+  "keywords": [
+   "fraud",
+   "insurance",
+   "insurance fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud",
+   "corporate-fraud"
+  ],
+  "category": "finance-tax"
+ },
+ {
+  "issue": "mortgage-fraud",
+  "keywords": [
+   "fraud",
+   "mortgage",
+   "mortgage fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud",
+   "corporate-fraud"
+  ],
+  "category": "finance-tax"
+ },
+ {
+  "issue": "loan-fraud",
+  "keywords": [
+   "fraud",
+   "loan",
+   "loan fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud",
+   "corporate-fraud"
+  ],
+  "category": "finance-tax"
+ },
+ {
+  "issue": "embezzlement-financial",
+  "keywords": [
+   "embezzlement",
+   "embezzlement financial",
+   "financial"
+  ],
+  "alike": [
+   "cryptocurrency-fraud",
+   "embezzlement",
+   "false-financial-statement",
+   "financial-aid-fraud",
+   "loan-fraud",
+   "mortgage-fraud",
+   "unlicensed-money-transmission"
+  ],
+  "category": "finance-tax"
+ },
+ {
+  "issue": "unlicensed-money-transmission",
+  "keywords": [
+   "money",
+   "transmission",
+   "unlicensed",
+   "unlicensed money transmission"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "cryptocurrency-fraud",
+   "embezzlement-financial",
+   "loan-fraud",
+   "money-laundering",
+   "unlicensed-contracting",
+   "unlicensed-medical-practice",
+   "unlicensed-practice-of-law"
+  ],
+  "category": "finance-tax"
+ },
+ {
+  "issue": "cryptocurrency-fraud",
+  "keywords": [
+   "cryptocurrency",
+   "cryptocurrency fraud",
+   "fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "audit-obstruction",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud"
+  ],
+  "category": "finance-tax"
+ },
+ {
+  "issue": "accounting-fraud",
+  "keywords": [
+   "accounting",
+   "accounting fraud",
+   "fraud"
+  ],
+  "alike": [
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "audit-obstruction",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud",
+   "corporate-fraud"
+  ],
+  "category": "finance-tax"
+ },
+ {
+  "issue": "audit-obstruction",
+  "keywords": [
+   "audit",
+   "audit obstruction",
+   "obstruction"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "cryptocurrency-fraud"
+  ],
+  "category": "finance-tax"
+ },
+ {
+  "issue": "immigration-fraud",
+  "keywords": [
+   "fraud",
+   "immigration",
+   "immigration fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud",
+   "corporate-fraud"
+  ],
+  "category": "immigration-elections"
+ },
+ {
+  "issue": "visa-fraud",
+  "keywords": [
+   "fraud",
+   "visa",
+   "visa fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud",
+   "corporate-fraud"
+  ],
+  "category": "immigration-elections"
+ },
+ {
+  "issue": "document-fraud-immigration",
+  "keywords": [
+   "document",
+   "document fraud immigration",
+   "fraud",
+   "immigration"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud",
+   "corporate-fraud"
+  ],
+  "category": "immigration-elections"
+ },
+ {
+  "issue": "human-smuggling",
+  "keywords": [
+   "human",
+   "human smuggling",
+   "smuggling"
+  ],
+  "alike": [
+   "asylum-fraud",
+   "document-fraud-immigration",
+   "human-trafficking",
+   "unlawful-employment-of-immigrant",
+   "visa-fraud"
+  ],
+  "category": "immigration-elections"
+ },
+ {
+  "issue": "unlawful-employment-of-immigrant",
+  "keywords": [
+   "employment",
+   "immigrant",
+   "of",
+   "unlawful",
+   "unlawful employment of immigrant"
+  ],
+  "alike": [
+   "asylum-fraud",
+   "deportation-process-violation",
+   "document-fraud-immigration",
+   "human-smuggling",
+   "immigrant-rights-violation",
+   "unlawful-checkpoint",
+   "unlawful-detention",
+   "unlawful-eviction",
+   "unlawful-firearm-possession",
+   "unlawful-recording",
+   "unlawful-restraint",
+   "unlawful-search"
+  ],
+  "category": "immigration-elections"
+ },
+ {
+  "issue": "asylum-fraud",
+  "keywords": [
+   "asylum",
+   "asylum fraud",
+   "fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud",
+   "corporate-fraud",
+   "credit-card-fraud"
+  ],
+  "category": "immigration-elections"
+ },
+ {
+  "issue": "deportation-process-violation",
+  "keywords": [
+   "deportation",
+   "deportation process violation",
+   "process",
+   "violation"
+  ],
+  "alike": [
+   "asylum-fraud",
+   "detention-violation-immigration",
+   "due-process-violation",
+   "expulsion-without-process",
+   "licensing-denial-without-process",
+   "property-seizure-without-process",
+   "service-of-process-violation",
+   "unlawful-employment-of-immigrant",
+   "voter-fraud"
+  ],
+  "category": "immigration-elections"
+ },
+ {
+  "issue": "detention-violation-immigration",
+  "keywords": [
+   "detention",
+   "detention violation immigration",
+   "immigration",
+   "violation"
+  ],
+  "alike": [
+   "asylum-fraud",
+   "deportation-process-violation",
+   "document-fraud-immigration",
+   "election-interference",
+   "immigration-fraud",
+   "unlawful-detention",
+   "voter-fraud"
+  ],
+  "category": "immigration-elections"
+ },
+ {
+  "issue": "voter-fraud",
+  "keywords": [
+   "fraud",
+   "voter",
+   "voter fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "campaign-finance-violation",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud"
+  ],
+  "category": "immigration-elections"
+ },
+ {
+  "issue": "election-interference",
+  "keywords": [
+   "election",
+   "election interference",
+   "interference"
+  ],
+  "alike": [
+   "ballot-tampering",
+   "campaign-finance-violation",
+   "detention-violation-immigration",
+   "easement-interference",
+   "election-misinformation-official",
+   "tortious-interference",
+   "union-interference",
+   "visitation-interference",
+   "voter-fraud"
+  ],
+  "category": "immigration-elections"
+ },
+ {
+  "issue": "campaign-finance-violation",
+  "keywords": [
+   "campaign",
+   "campaign finance violation",
+   "finance",
+   "violation"
+  ],
+  "alike": [
+   "ballot-tampering",
+   "election-interference",
+   "gerrymandering-claim",
+   "voter-fraud"
+  ],
+  "category": "immigration-elections"
+ },
+ {
+  "issue": "ballot-tampering",
+  "keywords": [
+   "ballot",
+   "ballot tampering",
+   "tampering"
+  ],
+  "alike": [
+   "absentee-ballot-violation",
+   "campaign-finance-violation",
+   "election-interference",
+   "gerrymandering-claim",
+   "tampering-with-evidence",
+   "voter-registration-violation"
+  ],
+  "category": "immigration-elections"
+ },
+ {
+  "issue": "gerrymandering-claim",
+  "keywords": [
+   "claim",
+   "gerrymandering",
+   "gerrymandering claim"
+  ],
+  "alike": [
+   "alienation-claim",
+   "ballot-tampering",
+   "birth-injury-claim",
+   "campaign-finance-violation",
+   "diagnosis-error-claim",
+   "polling-place-violation",
+   "surgical-error-claim",
+   "voter-registration-violation"
+  ],
+  "category": "immigration-elections"
+ },
+ {
+  "issue": "voter-registration-violation",
+  "keywords": [
+   "registration",
+   "violation",
+   "voter",
+   "voter registration violation"
+  ],
+  "alike": [
+   "absentee-ballot-violation",
+   "ballot-tampering",
+   "gerrymandering-claim",
+   "polling-place-violation",
+   "vehicle-registration-violation",
+   "voter-fraud",
+   "voter-intimidation-by-official"
+  ],
+  "category": "immigration-elections"
+ },
+ {
+  "issue": "polling-place-violation",
+  "keywords": [
+   "place",
+   "polling",
+   "polling place violation",
+   "violation"
+  ],
+  "alike": [
+   "absentee-ballot-violation",
+   "election-misinformation-official",
+   "gerrymandering-claim",
+   "voter-registration-violation"
+  ],
+  "category": "immigration-elections"
+ },
+ {
+  "issue": "absentee-ballot-violation",
+  "keywords": [
+   "absentee",
+   "absentee ballot violation",
+   "ballot",
+   "violation"
+  ],
+  "alike": [
+   "ballot-tampering",
+   "census-violation",
+   "election-misinformation-official",
+   "polling-place-violation",
+   "voter-registration-violation"
+  ],
+  "category": "immigration-elections"
+ },
+ {
+  "issue": "election-misinformation-official",
+  "keywords": [
+   "election",
+   "election misinformation official",
+   "misinformation",
+   "official"
+  ],
+  "alike": [
+   "absentee-ballot-violation",
+   "bribery-of-official",
+   "census-violation",
+   "election-interference",
+   "official-corruption",
+   "official-oppression",
+   "passport-fraud",
+   "perjury-by-official",
+   "polling-place-violation",
+   "voter-intimidation-by-official"
+  ],
+  "category": "immigration-elections"
+ },
+ {
+  "issue": "census-violation",
+  "keywords": [
+   "census",
+   "census violation",
+   "violation"
+  ],
+  "alike": [
+   "absentee-ballot-violation",
+   "citizenship-fraud",
+   "election-misinformation-official",
+   "passport-fraud"
+  ],
+  "category": "immigration-elections"
+ },
+ {
+  "issue": "passport-fraud",
+  "keywords": [
+   "fraud",
+   "passport",
+   "passport fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "census-violation",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud"
+  ],
+  "category": "immigration-elections"
+ },
+ {
+  "issue": "citizenship-fraud",
+  "keywords": [
+   "citizenship",
+   "citizenship fraud",
+   "fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "census-violation",
+   "check-fraud",
+   "contractor-fraud",
+   "corporate-fraud"
+  ],
+  "category": "immigration-elections"
+ },
+ {
+  "issue": "unlawful-firearm-possession",
+  "keywords": [
+   "firearm",
+   "possession",
+   "unlawful",
+   "unlawful firearm possession"
+  ],
+  "alike": [
+   "drug-possession",
+   "felon-in-possession",
+   "firearm-discharge-violation",
+   "firearm-trafficking",
+   "school-zone-firearm-violation",
+   "straw-purchase-firearm",
+   "unlawful-checkpoint",
+   "unlawful-detention",
+   "unlawful-employment-of-immigrant",
+   "unlawful-eviction",
+   "unlawful-recording",
+   "unlawful-restraint"
+  ],
+  "category": "firearms-drugs"
+ },
+ {
+  "issue": "firearm-trafficking",
+  "keywords": [
+   "firearm",
+   "firearm trafficking",
+   "trafficking"
+  ],
+  "alike": [
+   "drug-trafficking",
+   "felon-in-possession",
+   "firearm-discharge-violation",
+   "human-trafficking",
+   "school-zone-firearm-violation",
+   "straw-purchase-firearm",
+   "unlawful-firearm-possession"
+  ],
+  "category": "firearms-drugs"
+ },
+ {
+  "issue": "straw-purchase-firearm",
+  "keywords": [
+   "firearm",
+   "purchase",
+   "straw",
+   "straw purchase firearm"
+  ],
+  "alike": [
+   "concealed-carry-violation",
+   "felon-in-possession",
+   "firearm-discharge-violation",
+   "firearm-trafficking",
+   "school-zone-firearm-violation",
+   "unlawful-firearm-possession"
+  ],
+  "category": "firearms-drugs"
+ },
+ {
+  "issue": "felon-in-possession",
+  "keywords": [
+   "felon",
+   "felon in possession",
+   "in",
+   "possession"
+  ],
+  "alike": [
+   "concealed-carry-violation",
+   "drug-possession",
+   "firearm-trafficking",
+   "open-carry-violation",
+   "straw-purchase-firearm",
+   "unlawful-firearm-possession"
+  ],
+  "category": "firearms-drugs"
+ },
+ {
+  "issue": "concealed-carry-violation",
+  "keywords": [
+   "carry",
+   "concealed",
+   "concealed carry violation",
+   "violation"
+  ],
+  "alike": [
+   "felon-in-possession",
+   "firearm-discharge-violation",
+   "open-carry-violation",
+   "straw-purchase-firearm"
+  ],
+  "category": "firearms-drugs"
+ },
+ {
+  "issue": "open-carry-violation",
+  "keywords": [
+   "carry",
+   "open",
+   "open carry violation",
+   "violation"
+  ],
+  "alike": [
+   "concealed-carry-violation",
+   "felon-in-possession",
+   "firearm-discharge-violation",
+   "school-zone-firearm-violation"
+  ],
+  "category": "firearms-drugs"
+ },
+ {
+  "issue": "firearm-discharge-violation",
+  "keywords": [
+   "discharge",
+   "firearm",
+   "firearm discharge violation",
+   "violation"
+  ],
+  "alike": [
+   "concealed-carry-violation",
+   "drug-possession",
+   "firearm-trafficking",
+   "open-carry-violation",
+   "school-zone-firearm-violation",
+   "straw-purchase-firearm",
+   "unlawful-firearm-possession"
+  ],
+  "category": "firearms-drugs"
+ },
+ {
+  "issue": "school-zone-firearm-violation",
+  "keywords": [
+   "firearm",
+   "school",
+   "school zone firearm violation",
+   "violation",
+   "zone"
+  ],
+  "alike": [
+   "bullying-at-school",
+   "drug-distribution",
+   "drug-possession",
+   "firearm-discharge-violation",
+   "firearm-trafficking",
+   "free-speech-at-school-violation",
+   "hazing-at-school",
+   "open-carry-violation",
+   "policy-violation-school",
+   "school-bus-violation",
+   "school-discrimination",
+   "school-safety-violation"
+  ],
+  "category": "firearms-drugs"
+ },
+ {
+  "issue": "drug-possession",
+  "keywords": [
+   "drug",
+   "drug possession",
+   "possession"
+  ],
+  "alike": [
+   "drug-distribution",
+   "drug-manufacturing",
+   "felon-in-possession",
+   "firearm-discharge-violation",
+   "school-zone-firearm-violation",
+   "unlawful-firearm-possession"
+  ],
+  "category": "firearms-drugs"
+ },
+ {
+  "issue": "drug-distribution",
+  "keywords": [
+   "distribution",
+   "drug",
+   "drug distribution"
+  ],
+  "alike": [
+   "drug-manufacturing",
+   "drug-possession",
+   "drug-trafficking",
+   "school-zone-firearm-violation"
+  ],
+  "category": "firearms-drugs"
+ },
+ {
+  "issue": "drug-manufacturing",
+  "keywords": [
+   "drug",
+   "drug manufacturing",
+   "manufacturing"
+  ],
+  "alike": [
+   "drug-distribution",
+   "drug-possession",
+   "drug-trafficking",
+   "prescription-drug-diversion"
+  ],
+  "category": "firearms-drugs"
+ },
+ {
+  "issue": "drug-trafficking",
+  "keywords": [
+   "drug",
+   "drug trafficking",
+   "trafficking"
+  ],
+  "alike": [
+   "drug-distribution",
+   "drug-manufacturing",
+   "firearm-trafficking",
+   "human-trafficking",
+   "marijuana-regulation-violation",
+   "prescription-drug-diversion"
+  ],
+  "category": "firearms-drugs"
+ },
+ {
+  "issue": "prescription-drug-diversion",
+  "keywords": [
+   "diversion",
+   "drug",
+   "prescription",
+   "prescription drug diversion"
+  ],
+  "alike": [
+   "alcohol-sale-violation",
+   "drug-manufacturing",
+   "drug-trafficking",
+   "marijuana-regulation-violation",
+   "prescription-fraud"
+  ],
+  "category": "firearms-drugs"
+ },
+ {
+  "issue": "marijuana-regulation-violation",
+  "keywords": [
+   "marijuana",
+   "marijuana regulation violation",
+   "regulation",
+   "violation"
+  ],
+  "alike": [
+   "alcohol-sale-violation",
+   "drug-trafficking",
+   "prescription-drug-diversion",
+   "tobacco-sale-to-minor"
+  ],
+  "category": "firearms-drugs"
+ },
+ {
+  "issue": "alcohol-sale-violation",
+  "keywords": [
+   "alcohol",
+   "alcohol sale violation",
+   "sale",
+   "violation"
+  ],
+  "alike": [
+   "marijuana-regulation-violation",
+   "prescription-drug-diversion",
+   "tobacco-sale-to-minor",
+   "vape-sale-to-minor"
+  ],
+  "category": "firearms-drugs"
+ },
+ {
+  "issue": "tobacco-sale-to-minor",
+  "keywords": [
+   "minor",
+   "sale",
+   "to",
+   "tobacco",
+   "tobacco sale to minor"
+  ],
+  "alike": [
+   "alcohol-sale-violation",
+   "contributing-to-delinquency-of-minor",
+   "controlled-substance-record-violation",
+   "marijuana-regulation-violation",
+   "vape-sale-to-minor"
+  ],
+  "category": "firearms-drugs"
+ },
+ {
+  "issue": "vape-sale-to-minor",
+  "keywords": [
+   "minor",
+   "sale",
+   "to",
+   "vape",
+   "vape sale to minor"
+  ],
+  "alike": [
+   "alcohol-sale-violation",
+   "contributing-to-delinquency-of-minor",
+   "controlled-substance-record-violation",
+   "paraphernalia-violation",
+   "tobacco-sale-to-minor"
+  ],
+  "category": "firearms-drugs"
+ },
+ {
+  "issue": "controlled-substance-record-violation",
+  "keywords": [
+   "controlled",
+   "controlled substance record violation",
+   "record",
+   "substance",
+   "violation"
+  ],
+  "alike": [
+   "driving-impaired-by-drugs",
+   "medical-record-denial",
+   "paraphernalia-violation",
+   "tobacco-sale-to-minor",
+   "vaccination-record-fraud",
+   "vape-sale-to-minor"
+  ],
+  "category": "firearms-drugs"
+ },
+ {
+  "issue": "paraphernalia-violation",
+  "keywords": [
+   "paraphernalia",
+   "paraphernalia violation",
+   "violation"
+  ],
+  "alike": [
+   "controlled-substance-record-violation",
+   "driving-impaired-by-drugs",
+   "vape-sale-to-minor"
+  ],
+  "category": "firearms-drugs"
+ },
+ {
+  "issue": "driving-impaired-by-drugs",
+  "keywords": [
+   "by",
+   "driving",
+   "driving impaired by drugs",
+   "drugs",
+   "impaired"
+  ],
+  "alike": [
+   "controlled-substance-record-violation",
+   "distracted-driving",
+   "driving-under-influence",
+   "driving-without-insurance",
+   "driving-without-license",
+   "paraphernalia-violation",
+   "reckless-driving"
+  ],
+  "category": "firearms-drugs"
+ },
+ {
+  "issue": "computer-hacking",
+  "keywords": [
+   "computer",
+   "computer hacking",
+   "hacking"
+  ],
+  "alike": [
+   "ransomware",
+   "unauthorized-computer-access"
+  ],
+  "category": "fraud-cyber-privacy"
+ },
+ {
+  "issue": "unauthorized-computer-access",
+  "keywords": [
+   "access",
+   "computer",
+   "unauthorized",
+   "unauthorized computer access"
+  ],
+  "alike": [
+   "access-to-courts-denial",
+   "computer-hacking",
+   "language-access-denial",
+   "phishing",
+   "ransomware",
+   "unauthorized-use-of-vehicle"
+  ],
+  "category": "fraud-cyber-privacy"
+ },
+ {
+  "issue": "ransomware",
+  "keywords": [
+   "ransomware"
+  ],
+  "alike": [
+   "computer-hacking",
+   "data-breach-notification-violation",
+   "phishing",
+   "unauthorized-computer-access"
+  ],
+  "category": "fraud-cyber-privacy"
+ },
+ {
+  "issue": "phishing",
+  "keywords": [
+   "phishing"
+  ],
+  "alike": [
+   "data-breach-notification-violation",
+   "privacy-policy-violation",
+   "ransomware",
+   "unauthorized-computer-access"
+  ],
+  "category": "fraud-cyber-privacy"
+ },
+ {
+  "issue": "data-breach-notification-violation",
+  "keywords": [
+   "breach",
+   "data",
+   "data breach notification violation",
+   "notification",
+   "violation"
+  ],
+  "alike": [
+   "biometric-privacy-violation",
+   "breach-of-contract",
+   "breach-of-contract-general",
+   "breach-of-fiduciary-duty",
+   "phishing",
+   "privacy-policy-violation",
+   "ransomware",
+   "warranty-breach-contract"
+  ],
+  "category": "fraud-cyber-privacy"
+ },
+ {
+  "issue": "privacy-policy-violation",
+  "keywords": [
+   "policy",
+   "privacy",
+   "privacy policy violation",
+   "violation"
+  ],
+  "alike": [
+   "academic-policy-violation",
+   "biometric-privacy-violation",
+   "contract-policy-violation",
+   "data-breach-notification-violation",
+   "failure-to-identify-policy",
+   "false-light-privacy",
+   "hipaa-privacy-violation",
+   "housing-policy-violation",
+   "phishing",
+   "policy-violation-agency",
+   "policy-violation-employer",
+   "policy-violation-school"
+  ],
+  "category": "fraud-cyber-privacy"
+ },
+ {
+  "issue": "biometric-privacy-violation",
+  "keywords": [
+   "biometric",
+   "biometric privacy violation",
+   "privacy",
+   "violation"
+  ],
+  "alike": [
+   "data-breach-notification-violation",
+   "false-light-privacy",
+   "hipaa-privacy-violation",
+   "privacy-act-violation",
+   "privacy-policy-violation",
+   "student-privacy-ferpa-violation",
+   "unlawful-recording",
+   "wiretapping"
+  ],
+  "category": "fraud-cyber-privacy"
+ },
+ {
+  "issue": "wiretapping",
+  "keywords": [
+   "wiretapping"
+  ],
+  "alike": [
+   "biometric-privacy-violation",
+   "privacy-policy-violation",
+   "surveillance-violation",
+   "unlawful-recording"
+  ],
+  "category": "fraud-cyber-privacy"
+ },
+ {
+  "issue": "unlawful-recording",
+  "keywords": [
+   "recording",
+   "unlawful",
+   "unlawful recording"
+  ],
+  "alike": [
+   "biometric-privacy-violation",
+   "doxxing",
+   "surveillance-violation",
+   "unlawful-checkpoint",
+   "unlawful-detention",
+   "unlawful-employment-of-immigrant",
+   "unlawful-eviction",
+   "unlawful-firearm-possession",
+   "unlawful-restraint",
+   "unlawful-search",
+   "unlawful-seizure",
+   "wiretapping"
+  ],
+  "category": "fraud-cyber-privacy"
+ },
+ {
+  "issue": "surveillance-violation",
+  "keywords": [
+   "surveillance",
+   "surveillance violation",
+   "violation"
+  ],
+  "alike": [
+   "doxxing",
+   "online-harassment",
+   "unlawful-recording",
+   "wiretapping"
+  ],
+  "category": "fraud-cyber-privacy"
+ },
+ {
+  "issue": "doxxing",
+  "keywords": [
+   "doxxing"
+  ],
+  "alike": [
+   "cyberstalking",
+   "online-harassment",
+   "surveillance-violation",
+   "unlawful-recording"
+  ],
+  "category": "fraud-cyber-privacy"
+ },
+ {
+  "issue": "online-harassment",
+  "keywords": [
+   "harassment",
+   "online",
+   "online harassment"
+  ],
+  "alike": [
+   "child-exploitation-online",
+   "cyberstalking",
+   "doxxing",
+   "harassment",
+   "online-impersonation",
+   "revenge-porn-nonconsensual-image",
+   "sexual-harassment",
+   "sexual-harassment-at-work",
+   "surveillance-violation",
+   "workplace-harassment"
+  ],
+  "category": "fraud-cyber-privacy"
+ },
+ {
+  "issue": "cyberstalking",
+  "keywords": [
+   "cyberstalking"
+  ],
+  "alike": [
+   "deepfake-fraud",
+   "doxxing",
+   "online-harassment",
+   "revenge-porn-nonconsensual-image"
+  ],
+  "category": "fraud-cyber-privacy"
+ },
+ {
+  "issue": "revenge-porn-nonconsensual-image",
+  "keywords": [
+   "image",
+   "nonconsensual",
+   "porn",
+   "revenge",
+   "revenge porn nonconsensual image"
+  ],
+  "alike": [
+   "cyberstalking",
+   "deepfake-fraud",
+   "online-harassment",
+   "social-engineering-fraud"
+  ],
+  "category": "fraud-cyber-privacy"
+ },
+ {
+  "issue": "deepfake-fraud",
+  "keywords": [
+   "deepfake",
+   "deepfake fraud",
+   "fraud"
+  ],
+  "alike": [
+   "account-takeover",
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud"
+  ],
+  "category": "fraud-cyber-privacy"
+ },
+ {
+  "issue": "social-engineering-fraud",
+  "keywords": [
+   "engineering",
+   "fraud",
+   "social",
+   "social engineering fraud"
+  ],
+  "alike": [
+   "account-takeover",
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud"
+  ],
+  "category": "fraud-cyber-privacy"
+ },
+ {
+  "issue": "account-takeover",
+  "keywords": [
+   "account",
+   "account takeover",
+   "takeover"
+  ],
+  "alike": [
+   "deepfake-fraud",
+   "password-theft",
+   "social-engineering-fraud",
+   "trade-secret-cyber-theft"
+  ],
+  "category": "fraud-cyber-privacy"
+ },
+ {
+  "issue": "password-theft",
+  "keywords": [
+   "password",
+   "password theft",
+   "theft"
+  ],
+  "alike": [
+   "account-takeover",
+   "child-exploitation-online",
+   "identity-theft",
+   "mail-theft",
+   "package-theft",
+   "social-engineering-fraud",
+   "theft",
+   "tip-theft",
+   "trade-secret-cyber-theft",
+   "trade-secret-theft-by-employee",
+   "utility-theft",
+   "vehicle-theft"
+  ],
+  "category": "fraud-cyber-privacy"
+ },
+ {
+  "issue": "trade-secret-cyber-theft",
+  "keywords": [
+   "cyber",
+   "secret",
+   "theft",
+   "trade",
+   "trade secret cyber theft"
+  ],
+  "alike": [
+   "account-takeover",
+   "child-exploitation-online",
+   "deceptive-trade-practice",
+   "identity-theft",
+   "mail-theft",
+   "package-theft",
+   "password-theft",
+   "sextortion",
+   "theft",
+   "tip-theft",
+   "trade-dress-violation",
+   "trade-secret-misappropriation"
+  ],
+  "category": "fraud-cyber-privacy"
+ },
+ {
+  "issue": "child-exploitation-online",
+  "keywords": [
+   "child",
+   "child exploitation online",
+   "exploitation",
+   "online"
+  ],
+  "alike": [
+   "child-abduction-by-parent",
+   "child-abuse",
+   "child-custody-violation",
+   "child-labor-violation",
+   "child-neglect",
+   "child-restraint-violation",
+   "child-support-nonpayment",
+   "failure-to-report-child-abuse",
+   "online-harassment",
+   "online-impersonation",
+   "password-theft",
+   "sextortion"
+  ],
+  "category": "fraud-cyber-privacy"
+ },
+ {
+  "issue": "sextortion",
+  "keywords": [
+   "sextortion"
+  ],
+  "alike": [
+   "child-exploitation-online",
+   "defamation",
+   "online-impersonation",
+   "trade-secret-cyber-theft"
+  ],
+  "category": "fraud-cyber-privacy"
+ },
+ {
+  "issue": "online-impersonation",
+  "keywords": [
+   "impersonation",
+   "online",
+   "online impersonation"
+  ],
+  "alike": [
+   "child-exploitation-online",
+   "defamation",
+   "false-light-privacy",
+   "online-harassment",
+   "sextortion"
+  ],
+  "category": "fraud-cyber-privacy"
+ },
+ {
+  "issue": "defamation",
+  "keywords": [
+   "defamation"
+  ],
+  "alike": [
+   "false-light-privacy",
+   "intrusion-upon-seclusion",
+   "online-impersonation",
+   "sextortion"
+  ],
+  "category": "fraud-cyber-privacy"
+ },
+ {
+  "issue": "false-light-privacy",
+  "keywords": [
+   "false",
+   "false light privacy",
+   "light",
+   "privacy"
+  ],
+  "alike": [
+   "biometric-privacy-violation",
+   "defamation",
+   "false-advertising",
+   "false-arrest",
+   "false-claims-act-violation",
+   "false-financial-statement",
+   "false-imprisonment",
+   "false-license-plate",
+   "hipaa-privacy-violation",
+   "intrusion-upon-seclusion",
+   "online-impersonation",
+   "privacy-act-violation"
+  ],
+  "category": "fraud-cyber-privacy"
+ },
+ {
+  "issue": "intrusion-upon-seclusion",
+  "keywords": [
+   "intrusion",
+   "intrusion upon seclusion",
+   "seclusion",
+   "upon"
+  ],
+  "alike": [
+   "defamation",
+   "false-light-privacy",
+   "restraint-and-seclusion-violation"
+  ],
+  "category": "fraud-cyber-privacy"
+ },
+ {
+  "issue": "copyright-infringement",
+  "keywords": [
+   "copyright",
+   "copyright infringement",
+   "infringement"
+  ],
+  "alike": [
+   "patent-infringement",
+   "trademark-infringement"
+  ],
+  "category": "intellectual-property-business"
+ },
+ {
+  "issue": "trademark-infringement",
+  "keywords": [
+   "infringement",
+   "trademark",
+   "trademark infringement"
+  ],
+  "alike": [
+   "copyright-infringement",
+   "counterfeit-trademark",
+   "patent-infringement",
+   "trade-dress-violation"
+  ],
+  "category": "intellectual-property-business"
+ },
+ {
+  "issue": "patent-infringement",
+  "keywords": [
+   "infringement",
+   "patent",
+   "patent infringement"
+  ],
+  "alike": [
+   "copyright-infringement",
+   "trade-dress-violation",
+   "trade-secret-misappropriation",
+   "trademark-infringement"
+  ],
+  "category": "intellectual-property-business"
+ },
+ {
+  "issue": "trade-dress-violation",
+  "keywords": [
+   "dress",
+   "trade",
+   "trade dress violation",
+   "violation"
+  ],
+  "alike": [
+   "counterfeit-trademark",
+   "deceptive-trade-practice",
+   "patent-infringement",
+   "trade-secret-cyber-theft",
+   "trade-secret-misappropriation",
+   "trade-secret-theft-by-employee",
+   "trademark-infringement"
+  ],
+  "category": "intellectual-property-business"
+ },
+ {
+  "issue": "trade-secret-misappropriation",
+  "keywords": [
+   "misappropriation",
+   "secret",
+   "trade",
+   "trade secret misappropriation"
+  ],
+  "alike": [
+   "counterfeit-trademark",
+   "deceptive-trade-practice",
+   "license-violation",
+   "patent-infringement",
+   "trade-dress-violation",
+   "trade-secret-cyber-theft",
+   "trade-secret-theft-by-employee"
+  ],
+  "category": "intellectual-property-business"
+ },
+ {
+  "issue": "counterfeit-trademark",
+  "keywords": [
+   "counterfeit",
+   "counterfeit trademark",
+   "trademark"
+  ],
+  "alike": [
+   "counterfeit-goods-sale",
+   "franchise-violation",
+   "license-violation",
+   "trade-dress-violation",
+   "trade-secret-misappropriation",
+   "trademark-infringement"
+  ],
+  "category": "intellectual-property-business"
+ },
+ {
+  "issue": "license-violation",
+  "keywords": [
+   "license",
+   "license violation",
+   "violation"
+  ],
+  "alike": [
+   "antitrust-violation",
+   "counterfeit-trademark",
+   "driving-without-license",
+   "false-license-plate",
+   "franchise-violation",
+   "insurance-license-violation",
+   "medical-license-violation",
+   "nursing-license-violation",
+   "real-estate-license-violation",
+   "teaching-license-violation",
+   "trade-secret-misappropriation"
+  ],
+  "category": "intellectual-property-business"
+ },
+ {
+  "issue": "franchise-violation",
+  "keywords": [
+   "franchise",
+   "franchise violation",
+   "violation"
+  ],
+  "alike": [
+   "antitrust-violation",
+   "counterfeit-trademark",
+   "license-violation",
+   "price-fixing"
+  ],
+  "category": "intellectual-property-business"
+ },
+ {
+  "issue": "antitrust-violation",
+  "keywords": [
+   "antitrust",
+   "antitrust violation",
+   "violation"
+  ],
+  "alike": [
+   "bid-rigging",
+   "franchise-violation",
+   "license-violation",
+   "price-fixing"
+  ],
+  "category": "intellectual-property-business"
+ },
+ {
+  "issue": "price-fixing",
+  "keywords": [
+   "fixing",
+   "price",
+   "price fixing"
+  ],
+  "alike": [
+   "antitrust-violation",
+   "bid-rigging",
+   "franchise-violation",
+   "monopoly-abuse",
+   "price-gouging"
+  ],
+  "category": "intellectual-property-business"
+ },
+ {
+  "issue": "bid-rigging",
+  "keywords": [
+   "bid",
+   "bid rigging",
+   "rigging"
+  ],
+  "alike": [
+   "antitrust-violation",
+   "corporate-fraud",
+   "monopoly-abuse",
+   "price-fixing"
+  ],
+  "category": "intellectual-property-business"
+ },
+ {
+  "issue": "monopoly-abuse",
+  "keywords": [
+   "abuse",
+   "monopoly",
+   "monopoly abuse"
+  ],
+  "alike": [
+   "abuse-of-authority",
+   "bid-rigging",
+   "child-abuse",
+   "corporate-fraud",
+   "debt-collection-abuse",
+   "elder-abuse",
+   "elder-guardianship-abuse",
+   "failure-to-report-child-abuse",
+   "power-of-attorney-abuse",
+   "price-fixing",
+   "prisoner-abuse",
+   "shareholder-oppression"
+  ],
+  "category": "intellectual-property-business"
+ },
+ {
+  "issue": "corporate-fraud",
+  "keywords": [
+   "corporate",
+   "corporate fraud",
+   "fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "bid-rigging",
+   "breach-of-fiduciary-duty",
+   "check-fraud",
+   "citizenship-fraud"
+  ],
+  "category": "intellectual-property-business"
+ },
+ {
+  "issue": "shareholder-oppression",
+  "keywords": [
+   "oppression",
+   "shareholder",
+   "shareholder oppression"
+  ],
+  "alike": [
+   "breach-of-contract",
+   "breach-of-fiduciary-duty",
+   "corporate-fraud",
+   "monopoly-abuse",
+   "official-oppression"
+  ],
+  "category": "intellectual-property-business"
+ },
+ {
+  "issue": "breach-of-fiduciary-duty",
+  "keywords": [
+   "breach",
+   "breach of fiduciary duty",
+   "duty",
+   "fiduciary",
+   "of"
+  ],
+  "alike": [
+   "breach-of-contract",
+   "breach-of-contract-general",
+   "corporate-fraud",
+   "data-breach-notification-violation",
+   "shareholder-oppression",
+   "tortious-interference",
+   "warranty-breach-contract"
+  ],
+  "category": "intellectual-property-business"
+ },
+ {
+  "issue": "breach-of-contract",
+  "keywords": [
+   "breach",
+   "breach of contract",
+   "contract",
+   "of"
+  ],
+  "alike": [
+   "breach-of-contract-general",
+   "breach-of-fiduciary-duty",
+   "contract-policy-violation",
+   "data-breach-notification-violation",
+   "government-contract-fraud",
+   "shareholder-oppression",
+   "tortious-interference",
+   "unfair-competition",
+   "warranty-breach-contract"
+  ],
+  "category": "intellectual-property-business"
+ },
+ {
+  "issue": "tortious-interference",
+  "keywords": [
+   "interference",
+   "tortious",
+   "tortious interference"
+  ],
+  "alike": [
+   "breach-of-contract",
+   "breach-of-fiduciary-duty",
+   "easement-interference",
+   "election-interference",
+   "false-claims-act-violation",
+   "unfair-competition",
+   "union-interference",
+   "visitation-interference"
+  ],
+  "category": "intellectual-property-business"
+ },
+ {
+  "issue": "unfair-competition",
+  "keywords": [
+   "competition",
+   "unfair",
+   "unfair competition"
+  ],
+  "alike": [
+   "breach-of-contract",
+   "false-claims-act-violation",
+   "government-contract-fraud",
+   "tortious-interference",
+   "unfair-lending"
+  ],
+  "category": "intellectual-property-business"
+ },
+ {
+  "issue": "false-claims-act-violation",
+  "keywords": [
+   "act",
+   "claims",
+   "false",
+   "false claims act violation",
+   "violation"
+  ],
+  "alike": [
+   "export-control-violation",
+   "false-advertising",
+   "false-arrest",
+   "false-financial-statement",
+   "false-imprisonment",
+   "false-license-plate",
+   "false-light-privacy",
+   "government-contract-fraud",
+   "tortious-interference",
+   "unfair-competition"
+  ],
+  "category": "intellectual-property-business"
+ },
+ {
+  "issue": "government-contract-fraud",
+  "keywords": [
+   "contract",
+   "fraud",
+   "government",
+   "government contract fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "breach-of-contract",
+   "breach-of-contract-general",
+   "check-fraud",
+   "citizenship-fraud"
+  ],
+  "category": "intellectual-property-business"
+ },
+ {
+  "issue": "export-control-violation",
+  "keywords": [
+   "control",
+   "export",
+   "export control violation",
+   "violation"
+  ],
+  "alike": [
+   "customs-violation",
+   "false-claims-act-violation",
+   "government-contract-fraud",
+   "sanctions-violation"
+  ],
+  "category": "intellectual-property-business"
+ },
+ {
+  "issue": "sanctions-violation",
+  "keywords": [
+   "sanctions",
+   "sanctions violation",
+   "violation"
+  ],
+  "alike": [
+   "customs-violation",
+   "export-control-violation",
+   "government-contract-fraud",
+   "tariff-evasion"
+  ],
+  "category": "intellectual-property-business"
+ },
+ {
+  "issue": "customs-violation",
+  "keywords": [
+   "customs",
+   "customs violation",
+   "violation"
+  ],
+  "alike": [
+   "export-control-violation",
+   "sanctions-violation",
+   "tariff-evasion"
+  ],
+  "category": "intellectual-property-business"
+ },
+ {
+  "issue": "tariff-evasion",
+  "keywords": [
+   "evasion",
+   "tariff",
+   "tariff evasion"
+  ],
+  "alike": [
+   "customs-violation",
+   "sanctions-violation",
+   "tax-evasion"
+  ],
+  "category": "intellectual-property-business"
+ },
+ {
+  "issue": "unlicensed-practice-of-law",
+  "keywords": [
+   "law",
+   "of",
+   "practice",
+   "unlicensed",
+   "unlicensed practice of law"
+  ],
+  "alike": [
+   "deceptive-trade-practice",
+   "real-estate-license-violation",
+   "unlicensed-contracting",
+   "unlicensed-medical-practice",
+   "unlicensed-money-transmission"
+  ],
+  "category": "professional-licensing"
+ },
+ {
+  "issue": "unlicensed-contracting",
+  "keywords": [
+   "contracting",
+   "unlicensed",
+   "unlicensed contracting"
+  ],
+  "alike": [
+   "insurance-license-violation",
+   "real-estate-license-violation",
+   "unlicensed-medical-practice",
+   "unlicensed-money-transmission",
+   "unlicensed-practice-of-law"
+  ],
+  "category": "professional-licensing"
+ },
+ {
+  "issue": "real-estate-license-violation",
+  "keywords": [
+   "estate",
+   "license",
+   "real",
+   "real estate license violation",
+   "violation"
+  ],
+  "alike": [
+   "driving-without-license",
+   "false-license-plate",
+   "insurance-license-violation",
+   "license-violation",
+   "medical-license-violation",
+   "nursing-license-violation",
+   "teaching-license-violation",
+   "unlicensed-contracting",
+   "unlicensed-practice-of-law"
+  ],
+  "category": "professional-licensing"
+ },
+ {
+  "issue": "insurance-license-violation",
+  "keywords": [
+   "insurance",
+   "insurance license violation",
+   "license",
+   "violation"
+  ],
+  "alike": [
+   "driving-without-insurance",
+   "driving-without-license",
+   "false-license-plate",
+   "insurance-fraud",
+   "license-violation",
+   "medical-license-violation",
+   "nursing-license-violation",
+   "real-estate-license-violation",
+   "teaching-license-violation",
+   "unlicensed-contracting"
+  ],
+  "category": "professional-licensing"
+ },
+ {
+  "issue": "nursing-license-violation",
+  "keywords": [
+   "license",
+   "nursing",
+   "nursing license violation",
+   "violation"
+  ],
+  "alike": [
+   "driving-without-license",
+   "false-license-plate",
+   "insurance-license-violation",
+   "license-violation",
+   "medical-license-violation",
+   "nursing-home-neglect",
+   "real-estate-license-violation",
+   "teaching-license-violation"
+  ],
+  "category": "professional-licensing"
+ },
+ {
+  "issue": "medical-license-violation",
+  "keywords": [
+   "license",
+   "medical",
+   "medical license violation",
+   "violation"
+  ],
+  "alike": [
+   "cosmetology-violation",
+   "driving-without-license",
+   "failure-to-provide-medical-care-in-custody",
+   "false-license-plate",
+   "insurance-license-violation",
+   "license-violation",
+   "medical-malpractice",
+   "medical-negligence",
+   "medical-record-denial",
+   "nursing-license-violation",
+   "real-estate-license-violation",
+   "teaching-license-violation"
+  ],
+  "category": "professional-licensing"
+ },
+ {
+  "issue": "teaching-license-violation",
+  "keywords": [
+   "license",
+   "teaching",
+   "teaching license violation",
+   "violation"
+  ],
+  "alike": [
+   "cosmetology-violation",
+   "driving-without-license",
+   "false-license-plate",
+   "insurance-license-violation",
+   "license-violation",
+   "medical-license-violation",
+   "nursing-license-violation",
+   "plumbing-code-violation",
+   "real-estate-license-violation"
+  ],
+  "category": "professional-licensing"
+ },
+ {
+  "issue": "cosmetology-violation",
+  "keywords": [
+   "cosmetology",
+   "cosmetology violation",
+   "violation"
+  ],
+  "alike": [
+   "electrical-code-violation",
+   "medical-license-violation",
+   "plumbing-code-violation",
+   "teaching-license-violation"
+  ],
+  "category": "professional-licensing"
+ },
+ {
+  "issue": "plumbing-code-violation",
+  "keywords": [
+   "code",
+   "plumbing",
+   "plumbing code violation",
+   "violation"
+  ],
+  "alike": [
+   "cosmetology-violation",
+   "electrical-code-violation",
+   "engineering-negligence",
+   "teaching-license-violation"
+  ],
+  "category": "professional-licensing"
+ },
+ {
+  "issue": "electrical-code-violation",
+  "keywords": [
+   "code",
+   "electrical",
+   "electrical code violation",
+   "violation"
+  ],
+  "alike": [
+   "architect-negligence",
+   "cosmetology-violation",
+   "engineering-negligence",
+   "plumbing-code-violation"
+  ],
+  "category": "professional-licensing"
+ },
+ {
+  "issue": "engineering-negligence",
+  "keywords": [
+   "engineering",
+   "engineering negligence",
+   "negligence"
+  ],
+  "alike": [
+   "accountant-malpractice",
+   "architect-negligence",
+   "electrical-code-violation",
+   "hospital-negligence",
+   "medical-negligence",
+   "plumbing-code-violation",
+   "social-engineering-fraud"
+  ],
+  "category": "professional-licensing"
+ },
+ {
+  "issue": "architect-negligence",
+  "keywords": [
+   "architect",
+   "architect negligence",
+   "negligence"
+  ],
+  "alike": [
+   "accountant-malpractice",
+   "attorney-misconduct",
+   "electrical-code-violation",
+   "engineering-negligence",
+   "hospital-negligence",
+   "medical-negligence"
+  ],
+  "category": "professional-licensing"
+ },
+ {
+  "issue": "accountant-malpractice",
+  "keywords": [
+   "accountant",
+   "accountant malpractice",
+   "malpractice"
+  ],
+  "alike": [
+   "architect-negligence",
+   "attorney-misconduct",
+   "engineering-negligence",
+   "judicial-misconduct",
+   "medical-malpractice"
+  ],
+  "category": "professional-licensing"
+ },
+ {
+  "issue": "attorney-misconduct",
+  "keywords": [
+   "attorney",
+   "attorney misconduct",
+   "misconduct"
+  ],
+  "alike": [
+   "accountant-malpractice",
+   "architect-negligence",
+   "judicial-misconduct",
+   "notary-violation",
+   "power-of-attorney-abuse",
+   "teacher-misconduct"
+  ],
+  "category": "professional-licensing"
+ },
+ {
+  "issue": "judicial-misconduct",
+  "keywords": [
+   "judicial",
+   "judicial misconduct",
+   "misconduct"
+  ],
+  "alike": [
+   "accountant-malpractice",
+   "appraisal-fraud",
+   "attorney-misconduct",
+   "notary-violation",
+   "teacher-misconduct"
+  ],
+  "category": "professional-licensing"
+ },
+ {
+  "issue": "notary-violation",
+  "keywords": [
+   "notary",
+   "notary violation",
+   "violation"
+  ],
+  "alike": [
+   "appraisal-fraud",
+   "attorney-misconduct",
+   "inspection-fraud",
+   "judicial-misconduct"
+  ],
+  "category": "professional-licensing"
+ },
+ {
+  "issue": "appraisal-fraud",
+  "keywords": [
+   "appraisal",
+   "appraisal fraud",
+   "fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud",
+   "corporate-fraud",
+   "credit-card-fraud"
+  ],
+  "category": "professional-licensing"
+ },
+ {
+  "issue": "inspection-fraud",
+  "keywords": [
+   "fraud",
+   "inspection",
+   "inspection fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud",
+   "corporate-fraud"
+  ],
+  "category": "professional-licensing"
+ },
+ {
+  "issue": "security-guard-violation",
+  "keywords": [
+   "guard",
+   "security",
+   "security guard violation",
+   "violation"
+  ],
+  "alike": [
+   "appraisal-fraud",
+   "inspection-fraud",
+   "private-investigator-violation",
+   "security-deposit-violation",
+   "social-security-disability-denial"
+  ],
+  "category": "professional-licensing"
+ },
+ {
+  "issue": "private-investigator-violation",
+  "keywords": [
+   "investigator",
+   "private",
+   "private investigator violation",
+   "violation"
+  ],
+  "alike": [
+   "inspection-fraud",
+   "security-guard-violation"
+  ],
+  "category": "professional-licensing"
+ },
+ {
+  "issue": "breach-of-contract-general",
+  "keywords": [
+   "breach",
+   "breach of contract general",
+   "contract",
+   "general",
+   "of"
+  ],
+  "alike": [
+   "breach-of-contract",
+   "breach-of-fiduciary-duty",
+   "contract-policy-violation",
+   "data-breach-notification-violation",
+   "failure-to-perform",
+   "government-contract-fraud",
+   "late-performance",
+   "warranty-breach-contract"
+  ],
+  "category": "contract-procedural"
+ },
+ {
+  "issue": "failure-to-perform",
+  "keywords": [
+   "failure",
+   "failure to perform",
+   "perform",
+   "to"
+  ],
+  "alike": [
+   "breach-of-contract-general",
+   "defective-performance",
+   "failure-to-appear",
+   "failure-to-file-taxes",
+   "failure-to-identify-policy",
+   "failure-to-intervene",
+   "failure-to-protect",
+   "failure-to-provide-medical-care-in-custody",
+   "failure-to-repair",
+   "failure-to-report-child-abuse",
+   "failure-to-yield",
+   "late-performance"
+  ],
+  "category": "contract-procedural"
+ },
+ {
+  "issue": "late-performance",
+  "keywords": [
+   "late",
+   "late performance",
+   "performance"
+  ],
+  "alike": [
+   "breach-of-contract-general",
+   "defective-performance",
+   "failure-to-perform",
+   "warranty-breach-contract"
+  ],
+  "category": "contract-procedural"
+ },
+ {
+  "issue": "defective-performance",
+  "keywords": [
+   "defective",
+   "defective performance",
+   "performance"
+  ],
+  "alike": [
+   "failure-to-perform",
+   "indemnity-dispute",
+   "late-performance",
+   "warranty-breach-contract"
+  ],
+  "category": "contract-procedural"
+ },
+ {
+  "issue": "warranty-breach-contract",
+  "keywords": [
+   "breach",
+   "contract",
+   "warranty",
+   "warranty breach contract"
+  ],
+  "alike": [
+   "arbitration-violation",
+   "breach-of-contract",
+   "breach-of-contract-general",
+   "breach-of-fiduciary-duty",
+   "contract-policy-violation",
+   "data-breach-notification-violation",
+   "defective-performance",
+   "government-contract-fraud",
+   "indemnity-dispute",
+   "late-performance",
+   "warranty-violation"
+  ],
+  "category": "contract-procedural"
+ },
+ {
+  "issue": "indemnity-dispute",
+  "keywords": [
+   "dispute",
+   "indemnity",
+   "indemnity dispute"
+  ],
+  "alike": [
+   "abandoned-property-dispute",
+   "arbitration-violation",
+   "defective-performance",
+   "guest-removal-dispute",
+   "intestate-succession-dispute",
+   "mechanic-lien-dispute",
+   "mediation-violation",
+   "occupant-removal-dispute",
+   "property-tax-dispute",
+   "squatting-dispute",
+   "warranty-breach-contract"
+  ],
+  "category": "contract-procedural"
+ },
+ {
+  "issue": "arbitration-violation",
+  "keywords": [
+   "arbitration",
+   "arbitration violation",
+   "violation"
+  ],
+  "alike": [
+   "court-order-violation",
+   "indemnity-dispute",
+   "mediation-violation",
+   "warranty-breach-contract"
+  ],
+  "category": "contract-procedural"
+ },
+ {
+  "issue": "mediation-violation",
+  "keywords": [
+   "mediation",
+   "mediation violation",
+   "violation"
+  ],
+  "alike": [
+   "arbitration-violation",
+   "contempt-of-court",
+   "court-order-violation",
+   "indemnity-dispute"
+  ],
+  "category": "contract-procedural"
+ },
+ {
+  "issue": "court-order-violation",
+  "keywords": [
+   "court",
+   "court order violation",
+   "order",
+   "violation"
+  ],
+  "alike": [
+   "arbitration-violation",
+   "contempt-of-court",
+   "domestic-protective-order-violation",
+   "failure-to-appear",
+   "mediation-violation",
+   "public-health-order-violation"
+  ],
+  "category": "contract-procedural"
+ },
+ {
+  "issue": "contempt-of-court",
+  "keywords": [
+   "contempt",
+   "contempt of court",
+   "court",
+   "of"
+  ],
+  "alike": [
+   "court-order-violation",
+   "default-judgment-issue",
+   "failure-to-appear",
+   "mediation-violation"
+  ],
+  "category": "contract-procedural"
+ },
+ {
+  "issue": "failure-to-appear",
+  "keywords": [
+   "appear",
+   "failure",
+   "failure to appear",
+   "to"
+  ],
+  "alike": [
+   "contempt-of-court",
+   "court-order-violation",
+   "default-judgment-issue",
+   "failure-to-file-taxes",
+   "failure-to-identify-policy",
+   "failure-to-intervene",
+   "failure-to-perform",
+   "failure-to-protect",
+   "failure-to-provide-medical-care-in-custody",
+   "failure-to-repair",
+   "failure-to-report-child-abuse",
+   "failure-to-yield"
+  ],
+  "category": "contract-procedural"
+ },
+ {
+  "issue": "default-judgment-issue",
+  "keywords": [
+   "default",
+   "default judgment issue",
+   "issue",
+   "judgment"
+  ],
+  "alike": [
+   "contempt-of-court",
+   "discovery-violation",
+   "failure-to-appear",
+   "service-of-process-violation",
+   "statute-of-limitations-issue",
+   "will-contest-issue"
+  ],
+  "category": "contract-procedural"
+ },
+ {
+  "issue": "service-of-process-violation",
+  "keywords": [
+   "of",
+   "process",
+   "service",
+   "service of process violation",
+   "violation"
+  ],
+  "alike": [
+   "default-judgment-issue",
+   "deportation-process-violation",
+   "discovery-violation",
+   "due-process-violation",
+   "expulsion-without-process",
+   "failure-to-appear",
+   "hours-of-service-violation",
+   "licensing-denial-without-process",
+   "property-seizure-without-process",
+   "spoliation-of-evidence",
+   "terms-of-service-violation"
+  ],
+  "category": "contract-procedural"
+ },
+ {
+  "issue": "discovery-violation",
+  "keywords": [
+   "discovery",
+   "discovery violation",
+   "violation"
+  ],
+  "alike": [
+   "default-judgment-issue",
+   "service-of-process-violation",
+   "spoliation-of-evidence",
+   "statute-of-limitations-issue"
+  ],
+  "category": "contract-procedural"
+ },
+ {
+  "issue": "spoliation-of-evidence",
+  "keywords": [
+   "evidence",
+   "of",
+   "spoliation",
+   "spoliation of evidence"
+  ],
+  "alike": [
+   "destruction-of-evidence",
+   "discovery-violation",
+   "evidence-fabrication",
+   "jurisdiction-defect",
+   "service-of-process-violation",
+   "statute-of-limitations-issue",
+   "tampering-with-evidence"
+  ],
+  "category": "contract-procedural"
+ },
+ {
+  "issue": "statute-of-limitations-issue",
+  "keywords": [
+   "issue",
+   "limitations",
+   "of",
+   "statute",
+   "statute of limitations issue"
+  ],
+  "alike": [
+   "default-judgment-issue",
+   "discovery-violation",
+   "jurisdiction-defect",
+   "spoliation-of-evidence",
+   "venue-defect",
+   "will-contest-issue"
+  ],
+  "category": "contract-procedural"
+ },
+ {
+  "issue": "jurisdiction-defect",
+  "keywords": [
+   "defect",
+   "jurisdiction",
+   "jurisdiction defect"
+  ],
+  "alike": [
+   "spoliation-of-evidence",
+   "standing-defect",
+   "statute-of-limitations-issue",
+   "venue-defect"
+  ],
+  "category": "contract-procedural"
+ },
+ {
+  "issue": "venue-defect",
+  "keywords": [
+   "defect",
+   "venue",
+   "venue defect"
+  ],
+  "alike": [
+   "class-action-violation",
+   "jurisdiction-defect",
+   "standing-defect",
+   "statute-of-limitations-issue"
+  ],
+  "category": "contract-procedural"
+ },
+ {
+  "issue": "standing-defect",
+  "keywords": [
+   "defect",
+   "standing",
+   "standing defect"
+  ],
+  "alike": [
+   "class-action-violation",
+   "jurisdiction-defect",
+   "settlement-violation",
+   "venue-defect"
+  ],
+  "category": "contract-procedural"
+ },
+ {
+  "issue": "class-action-violation",
+  "keywords": [
+   "action",
+   "class",
+   "class action violation",
+   "violation"
+  ],
+  "alike": [
+   "injunction-violation",
+   "settlement-violation",
+   "standing-defect",
+   "venue-defect"
+  ],
+  "category": "contract-procedural"
+ },
+ {
+  "issue": "settlement-violation",
+  "keywords": [
+   "settlement",
+   "settlement violation",
+   "violation"
+  ],
+  "alike": [
+   "class-action-violation",
+   "injunction-violation",
+   "standing-defect",
+   "subpoena-violation"
+  ],
+  "category": "contract-procedural"
+ },
+ {
+  "issue": "injunction-violation",
+  "keywords": [
+   "injunction",
+   "injunction violation",
+   "violation"
+  ],
+  "alike": [
+   "class-action-violation",
+   "garnishment-violation",
+   "settlement-violation",
+   "subpoena-violation"
+  ],
+  "category": "contract-procedural"
+ },
+ {
+  "issue": "subpoena-violation",
+  "keywords": [
+   "subpoena",
+   "subpoena violation",
+   "violation"
+  ],
+  "alike": [
+   "garnishment-violation",
+   "injunction-violation",
+   "lien-violation",
+   "settlement-violation"
+  ],
+  "category": "contract-procedural"
+ },
+ {
+  "issue": "garnishment-violation",
+  "keywords": [
+   "garnishment",
+   "garnishment violation",
+   "violation"
+  ],
+  "alike": [
+   "injunction-violation",
+   "lien-violation",
+   "mechanic-lien-dispute",
+   "subpoena-violation"
+  ],
+  "category": "contract-procedural"
+ },
+ {
+  "issue": "lien-violation",
+  "keywords": [
+   "lien",
+   "lien violation",
+   "violation"
+  ],
+  "alike": [
+   "garnishment-violation",
+   "mechanic-lien-dispute",
+   "subpoena-violation"
+  ],
+  "category": "contract-procedural"
+ },
+ {
+  "issue": "mechanic-lien-dispute",
+  "keywords": [
+   "dispute",
+   "lien",
+   "mechanic",
+   "mechanic lien dispute"
+  ],
+  "alike": [
+   "abandoned-property-dispute",
+   "garnishment-violation",
+   "guest-removal-dispute",
+   "indemnity-dispute",
+   "intestate-succession-dispute",
+   "lien-violation",
+   "occupant-removal-dispute",
+   "property-tax-dispute",
+   "squatting-dispute"
+  ],
+  "category": "contract-procedural"
+ },
+ {
+  "issue": "constitutional-violation-general",
+  "keywords": [
+   "constitutional",
+   "constitutional violation general",
+   "general",
+   "violation"
+  ],
+  "alike": [
+   "administrative-procedure-violation",
+   "rulemaking-violation"
+  ],
+  "category": "constitutional-admin-policy"
+ },
+ {
+  "issue": "administrative-procedure-violation",
+  "keywords": [
+   "administrative",
+   "administrative procedure violation",
+   "procedure",
+   "violation"
+  ],
+  "alike": [
+   "constitutional-violation-general",
+   "licensing-denial-without-process",
+   "rulemaking-violation"
+  ],
+  "category": "constitutional-admin-policy"
+ },
+ {
+  "issue": "rulemaking-violation",
+  "keywords": [
+   "rulemaking",
+   "rulemaking violation",
+   "violation"
+  ],
+  "alike": [
+   "administrative-procedure-violation",
+   "benefits-denial",
+   "constitutional-violation-general",
+   "licensing-denial-without-process"
+  ],
+  "category": "constitutional-admin-policy"
+ },
+ {
+  "issue": "licensing-denial-without-process",
+  "keywords": [
+   "denial",
+   "licensing",
+   "licensing denial without process",
+   "process",
+   "without"
+  ],
+  "alike": [
+   "access-to-courts-denial",
+   "administrative-procedure-violation",
+   "benefits-denial",
+   "body-camera-disclosure-denial",
+   "denial-of-counsel",
+   "denial-of-jury-trial",
+   "deportation-process-violation",
+   "disability-accommodation-denial-housing",
+   "disability-accommodation-denial-work",
+   "due-process-violation",
+   "expulsion-without-process",
+   "foia-denial"
+  ],
+  "category": "constitutional-admin-policy"
+ },
+ {
+  "issue": "benefits-denial",
+  "keywords": [
+   "benefits",
+   "benefits denial",
+   "denial"
+  ],
+  "alike": [
+   "access-to-courts-denial",
+   "body-camera-disclosure-denial",
+   "denial-of-counsel",
+   "denial-of-jury-trial",
+   "disability-accommodation-denial-housing",
+   "disability-accommodation-denial-work",
+   "foia-denial",
+   "language-access-denial",
+   "licensing-denial-without-process",
+   "medical-record-denial",
+   "permit-denial",
+   "public-benefits-fraud"
+  ],
+  "category": "constitutional-admin-policy"
+ },
+ {
+  "issue": "social-security-disability-denial",
+  "keywords": [
+   "denial",
+   "disability",
+   "security",
+   "social",
+   "social security disability denial"
+  ],
+  "alike": [
+   "access-to-courts-denial",
+   "benefits-denial",
+   "body-camera-disclosure-denial",
+   "denial-of-counsel",
+   "denial-of-jury-trial",
+   "disability-accommodation-denial-housing",
+   "disability-accommodation-denial-work",
+   "disability-discrimination",
+   "foia-denial",
+   "language-access-denial",
+   "licensing-denial-without-process",
+   "medical-record-denial"
+  ],
+  "category": "constitutional-admin-policy"
+ },
+ {
+  "issue": "veterans-benefits-denial",
+  "keywords": [
+   "benefits",
+   "denial",
+   "veterans",
+   "veterans benefits denial"
+  ],
+  "alike": [
+   "access-to-courts-denial",
+   "benefits-denial",
+   "body-camera-disclosure-denial",
+   "denial-of-counsel",
+   "denial-of-jury-trial",
+   "disability-accommodation-denial-housing",
+   "disability-accommodation-denial-work",
+   "foia-denial",
+   "language-access-denial",
+   "licensing-denial-without-process",
+   "medical-record-denial",
+   "permit-denial"
+  ],
+  "category": "constitutional-admin-policy"
+ },
+ {
+  "issue": "public-benefits-fraud",
+  "keywords": [
+   "benefits",
+   "fraud",
+   "public",
+   "public benefits fraud"
+  ],
+  "alike": [
+   "accounting-fraud",
+   "adoption-fraud",
+   "advance-fee-fraud",
+   "appraisal-fraud",
+   "asylum-fraud",
+   "auto-dealer-fraud",
+   "bank-fraud",
+   "bankruptcy-fraud",
+   "benefits-denial",
+   "check-fraud",
+   "citizenship-fraud",
+   "contractor-fraud"
+  ],
+  "category": "constitutional-admin-policy"
+ },
+ {
+  "issue": "permit-denial",
+  "keywords": [
+   "denial",
+   "permit",
+   "permit denial"
+  ],
+  "alike": [
+   "access-to-courts-denial",
+   "benefits-denial",
+   "body-camera-disclosure-denial",
+   "code-enforcement-selective",
+   "denial-of-counsel",
+   "denial-of-jury-trial",
+   "disability-accommodation-denial-housing",
+   "disability-accommodation-denial-work",
+   "foia-denial",
+   "language-access-denial",
+   "licensing-denial-without-process",
+   "medical-record-denial"
+  ],
+  "category": "constitutional-admin-policy"
+ },
+ {
+  "issue": "zoning-denial",
+  "keywords": [
+   "denial",
+   "zoning",
+   "zoning denial"
+  ],
+  "alike": [
+   "access-to-courts-denial",
+   "benefits-denial",
+   "body-camera-disclosure-denial",
+   "code-enforcement-selective",
+   "denial-of-counsel",
+   "denial-of-jury-trial",
+   "disability-accommodation-denial-housing",
+   "disability-accommodation-denial-work",
+   "foia-denial",
+   "language-access-denial",
+   "licensing-denial-without-process",
+   "medical-record-denial"
+  ],
+  "category": "constitutional-admin-policy"
+ },
+ {
+  "issue": "code-enforcement-selective",
+  "keywords": [
+   "code",
+   "code enforcement selective",
+   "enforcement",
+   "selective"
+  ],
+  "alike": [
+   "discriminatory-enforcement",
+   "permit-denial",
+   "policy-violation-agency",
+   "policy-violation-employer",
+   "truancy-enforcement-violation",
+   "zoning-denial"
+  ],
+  "category": "constitutional-admin-policy"
+ },
+ {
+  "issue": "policy-violation-agency",
+  "keywords": [
+   "agency",
+   "policy",
+   "policy violation agency",
+   "violation"
+  ],
+  "alike": [
+   "academic-policy-violation",
+   "code-enforcement-selective",
+   "contract-policy-violation",
+   "failure-to-identify-policy",
+   "housing-policy-violation",
+   "policy-violation-employer",
+   "policy-violation-school",
+   "privacy-policy-violation",
+   "zoning-denial"
+  ],
+  "category": "constitutional-admin-policy"
+ },
+ {
+  "issue": "policy-violation-employer",
+  "keywords": [
+   "employer",
+   "policy",
+   "policy violation employer",
+   "violation"
+  ],
+  "alike": [
+   "academic-policy-violation",
+   "code-enforcement-selective",
+   "contract-policy-violation",
+   "failure-to-identify-policy",
+   "housing-policy-violation",
+   "policy-violation-agency",
+   "policy-violation-school",
+   "privacy-policy-violation"
+  ],
+  "category": "constitutional-admin-policy"
+ },
+ {
+  "issue": "policy-violation-school",
+  "keywords": [
+   "policy",
+   "policy violation school",
+   "school",
+   "violation"
+  ],
+  "alike": [
+   "academic-policy-violation",
+   "bullying-at-school",
+   "contract-policy-violation",
+   "failure-to-identify-policy",
+   "free-speech-at-school-violation",
+   "hazing-at-school",
+   "housing-policy-violation",
+   "policy-violation-agency",
+   "policy-violation-employer",
+   "privacy-policy-violation",
+   "school-bus-violation",
+   "school-discrimination"
+  ],
+  "category": "constitutional-admin-policy"
+ },
+ {
+  "issue": "contract-policy-violation",
+  "keywords": [
+   "contract",
+   "contract policy violation",
+   "policy",
+   "violation"
+  ],
+  "alike": [
+   "academic-policy-violation",
+   "breach-of-contract",
+   "breach-of-contract-general",
+   "community-standards-violation",
+   "failure-to-identify-policy",
+   "government-contract-fraud",
+   "housing-policy-violation",
+   "policy-violation-agency",
+   "policy-violation-employer",
+   "policy-violation-school",
+   "privacy-policy-violation",
+   "terms-of-service-violation"
+  ],
+  "category": "constitutional-admin-policy"
+ },
+ {
+  "issue": "terms-of-service-violation",
+  "keywords": [
+   "of",
+   "service",
+   "terms",
+   "terms of service violation",
+   "violation"
+  ],
+  "alike": [
+   "community-standards-violation",
+   "contract-policy-violation",
+   "hours-of-service-violation",
+   "policy-violation-school",
+   "professional-ethics-violation",
+   "service-of-process-violation"
+  ],
+  "category": "constitutional-admin-policy"
+ },
+ {
+  "issue": "community-standards-violation",
+  "keywords": [
+   "community",
+   "community standards violation",
+   "standards",
+   "violation"
+  ],
+  "alike": [
+   "academic-policy-violation",
+   "contract-policy-violation",
+   "professional-ethics-violation",
+   "terms-of-service-violation"
+  ],
+  "category": "constitutional-admin-policy"
+ },
+ {
+  "issue": "professional-ethics-violation",
+  "keywords": [
+   "ethics",
+   "professional",
+   "professional ethics violation",
+   "violation"
+  ],
+  "alike": [
+   "academic-policy-violation",
+   "community-standards-violation",
+   "ethics-violation",
+   "housing-policy-violation",
+   "terms-of-service-violation"
+  ],
+  "category": "constitutional-admin-policy"
+ },
+ {
+  "issue": "academic-policy-violation",
+  "keywords": [
+   "academic",
+   "academic policy violation",
+   "policy",
+   "violation"
+  ],
+  "alike": [
+   "academic-dishonesty",
+   "community-standards-violation",
+   "contract-policy-violation",
+   "failure-to-identify-policy",
+   "housing-policy-violation",
+   "policy-violation-agency",
+   "policy-violation-employer",
+   "policy-violation-school",
+   "privacy-policy-violation",
+   "professional-ethics-violation",
+   "records-retention-violation"
+  ],
+  "category": "constitutional-admin-policy"
+ },
+ {
+  "issue": "housing-policy-violation",
+  "keywords": [
+   "housing",
+   "housing policy violation",
+   "policy",
+   "violation"
+  ],
+  "alike": [
+   "academic-policy-violation",
+   "contract-policy-violation",
+   "disability-accommodation-denial-housing",
+   "failure-to-identify-policy",
+   "fair-housing-retaliation",
+   "foia-denial",
+   "housing-discrimination",
+   "policy-violation-agency",
+   "policy-violation-employer",
+   "policy-violation-school",
+   "privacy-policy-violation",
+   "professional-ethics-violation"
+  ],
+  "category": "constitutional-admin-policy"
+ },
+ {
+  "issue": "records-retention-violation",
+  "keywords": [
+   "records",
+   "records retention violation",
+   "retention",
+   "violation"
+  ],
+  "alike": [
+   "academic-policy-violation",
+   "foia-denial",
+   "housing-policy-violation",
+   "privacy-act-violation",
+   "public-records-denial"
+  ],
+  "category": "constitutional-admin-policy"
+ },
+ {
+  "issue": "foia-denial",
+  "keywords": [
+   "denial",
+   "foia",
+   "foia denial"
+  ],
+  "alike": [
+   "access-to-courts-denial",
+   "benefits-denial",
+   "body-camera-disclosure-denial",
+   "denial-of-counsel",
+   "denial-of-jury-trial",
+   "disability-accommodation-denial-housing",
+   "disability-accommodation-denial-work",
+   "housing-policy-violation",
+   "language-access-denial",
+   "licensing-denial-without-process",
+   "medical-record-denial",
+   "permit-denial"
+  ],
+  "category": "constitutional-admin-policy"
+ },
+ {
+  "issue": "privacy-act-violation",
+  "keywords": [
+   "act",
+   "privacy",
+   "privacy act violation",
+   "violation"
+  ],
+  "alike": [
+   "biometric-privacy-violation",
+   "false-light-privacy",
+   "foia-denial",
+   "hipaa-privacy-violation",
+   "privacy-policy-violation",
+   "records-retention-violation",
+   "student-privacy-ferpa-violation"
+  ],
+  "category": "constitutional-admin-policy"
+ }
+]
