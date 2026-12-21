@@ -1,0 +1,78 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Signature Law Library — State &amp; Federal Laws</title>
+<meta name="description" content="Free library index of federal and state law: U.S. Code, CFR, Federal Rules, all 50 states, DC and territories. ELF applicable-law scan.">
+<style>
+:root{--bg:#050b1e;--card:#0b1736;--blue:#3ea6ff;--gold:#e8c15a;--text:#eef3ff;--muted:#a9b8d8}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(1000px 500px at 50% -10%,#12306e,var(--bg));color:var(--text)}
+header,main,footer{max-width:1100px;margin:auto;padding:20px}h1{font-size:clamp(28px,6vw,52px);margin:.2em 0}.gold{color:var(--gold)}
+.card{background:var(--card);border:1px solid #24407c;border-radius:16px;padding:16px;margin:14px 0}
+input,select,textarea,button{font:inherit;padding:11px;border-radius:10px;border:1px solid #33539b;background:#07122c;color:var(--text);width:100%}
+button{background:linear-gradient(90deg,#1769d6,#0d3f86);cursor:pointer;font-weight:700}.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
+a{color:var(--blue)}.muted{color:var(--muted)}.pill{display:inline-block;border:1px solid var(--gold);color:var(--gold);border-radius:999px;padding:2px 9px;margin:2px;font-size:.85em}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header><p class="gold">∞ THE SIGNATURE LAW LIBRARY · FREE FOREVER</p>
+<h1>All state &amp; federal laws, <span class="gold">one library.</span></h1>
+<p>Federal Constitution, U.S. Code titles 1–54, CFR titles 1–50, Federal Rules, Public Laws index — plus all 50 states, DC, and territories (PR, GU, VI, AS, MP): constitution, statutes/code, regulations, and court rules for each.</p>
+<p class="muted">Stored here: metadata index records. Full law text: referenced at official sources, harvester expandable where public-domain/licensing allows. Never invented law text or citations. Legal information, not legal advice. Candidates are potential only — elements and evidence decide, only a court/agency concludes.</p>
+<p><a href="accessible.html">Accessible plain version</a> · <a href="api.json">api.json</a> · <a href="pull-manifest.json">pull-manifest.json</a> · <a href="https://justinahiggins614-cmyk.github.io/signature-case-advocate/v2/">ELF 2.0</a> · <a href="https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/">Anything Maker 2.0</a></p></header>
+<main>
+<section class="card" aria-label="Search"><h2>Search the library</h2><div class="row">
+<label>Jurisdiction<select id="jur"></select></label>
+<label>Level<select id="level"><option value="">All levels</option><option>federal</option><option>state</option><option>territory</option></select></label>
+<label>Kind<select id="kind"><option value="">All kinds</option><option>constitution</option><option>statute-code</option><option>statute-section</option><option>regulation</option><option>court-rules</option><option>session-laws</option></select></label>
+<label>Keywords<input id="q" placeholder="body camera, eviction, Title 18…"></label></div>
+<p id="count" class="muted" role="status"></p><div id="results"></div></section>
+
+<section class="card" aria-label="Rant scan"><h2>ELF rant scan — applicable laws</h2>
+<p>Paste a rant or story. It is scanned <strong>locally on this device</strong>; only the jurisdiction and extracted issue keywords go into the library query. ELF uses the same format.</p>
+<label>Jurisdiction code<input id="scanJur" value="NC" maxlength="2"></label>
+<label>Your story (stays on device)<textarea id="rant" rows="5" placeholder="Tell what happened in your own words…"></textarea></label>
+<button id="scanBtn">Scan for applicable state + federal laws</button>
+<p id="scanOut" role="status"></p><div id="scanResults"></div></section>
+
+<section class="card" aria-label="Deadline calculator"><h2>Deadline / limitations estimator</h2>
+<p class="muted">Estimator only, not legal advice. Verify the real deadline in the cited law and court rules; counting rules, weekends, holidays, tolling, and service can change it.</p>
+<div class="row"><label>Start date<input type="date" id="dstart"></label><label>Days<input type="number" id="ddays" value="30"></label></div>
+<button id="dBtn">Estimate date</button><p id="dOut" role="status"></p></section>
+</main>
+<footer><p>By Anonymous of Peace. Free forever. Built with Anything Maker 2.0 standard. ELF integration: <code>?jurisdiction=NC&amp;issue=body-camera,eviction</code> · machine index <a href="api.json">api.json</a></p></footer>
+<script src="scan.js"></script><script>
+let RECS=[],IMAP=[];
+const $=id=>document.getElementById(id);
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+function card(r){return `<article class="card"><span class="pill">${esc(r.jurisdiction)}</span><span class="pill">${esc(r.level)}</span><span class="pill">${esc(r.kind)}</span>
+<h3>${esc(r.title)}</h3><p><strong>Citation:</strong> ${esc(r.citation)} · <strong>Source date:</strong> ${esc(r.source_date)}</p>
+<p>${esc(r.authority_label)}</p><p><strong>Elements to check:</strong> ${esc(r.elements_to_check)}</p>
+<p class="muted">${esc(r.status)} · Stored: ${esc(r.stored)} · Full text: ${esc(r.full_text)}</p>
+<p><a href="${esc(r.official_source_url)}" rel="noopener">Official source</a></p></article>`}
+function render(list,el){el.innerHTML=list.slice(0,120).map(card).join("")||"<p>No matches. Try fewer keywords.</p>"}
+function apply(){const j=$("jur").value,l=$("level").value,k=$("kind").value,q=$("q").value.toLowerCase();
+ const list=RECS.filter(r=>(!j||r.jurisdiction===j||(j!=="US"&&r.jurisdiction==="US"&&l==="federal"))&&(!l||r.level===l)&&(!k||r.kind===k)&&(!q||(r.title+" "+r.citation+" "+r.keywords.join(" ")).toLowerCase().includes(q)));
+ $("count").textContent=list.length+" records (showing up to 120)";render(list,$("results"))}
+Promise.all([fetch("data/law-index.json").then(r=>r.json()),fetch("data/issue-map.json").then(r=>r.json())]).then(([recs,imap])=>{
+ RECS=recs;IMAP=imap;const js=[...new Map(recs.map(r=>[r.jurisdiction,r.jurisdiction_name])).entries()];
+ $("jur").innerHTML='<option value="">All jurisdictions</option>'+js.map(([c,n])=>`<option value="${c}">${c} — ${esc(n)}</option>`).join("");
+ const p=new URLSearchParams(location.search);
+ if(p.get("jurisdiction")){$("jur").value=p.get("jurisdiction").toUpperCase();$("scanJur").value=p.get("jurisdiction").toUpperCase()}
+ if(p.get("level"))$("level").value=p.get("level"); if(p.get("kind"))$("kind").value=p.get("kind");
+ if(p.get("q"))$("q").value=p.get("q");
+ const issue=p.get("issue");
+ if(issue){const issues=issue.split(",").map(s=>s.trim()).filter(Boolean);
+   const cands=LawScan.candidates(RECS,$("scanJur").value,issues,IMAP);
+   $("scanOut").innerHTML="ELF query issues: <strong>"+esc(issues.join(", "))+"</strong> — "+cands.length+" state+federal candidates (potential only).";
+   render(cands,$("scanResults"));}
+ apply();
+});
+["jur","level","kind","q"].forEach(id=>$(id).addEventListener("input",apply));
+$("scanBtn").onclick=()=>{const jur=($("scanJur").value||"NC").toUpperCase();
+ const issues=LawScan.extractIssues($("rant").value);
+ if(!issues.length){$("scanOut").textContent="No issue keywords recognized yet. Add what happened: who, what, where, when.";$("scanResults").innerHTML="";return}
+ const qs=LawScan.scanQuery(jur,issues);
+ history.replaceState(null,"",qs);
+ const cands=LawScan.candidates(RECS,jur,issues,IMAP);
+ $("scanOut").innerHTML="Issues found locally: <strong>"+esc(issues.map(i=>i.issue+" ("+i.matched.join(", ")+")").join("; "))+"</strong><br>ELF query (keywords only, rant stays on device): <code>"+esc(location.pathname+qs)+"</code><br>"+cands.length+" candidates, potential only.";
+ render(cands,$("scanResults"));};
+$("dBtn").onclick=()=>{const v=LawScan.deadlineEstimate($("dstart").value,$("ddays").value);
+ $("dOut").textContent=v?("Estimated date: "+v+" — verify counting rules, weekends/holidays, tolling in the cited law. Not legal advice."):"Pick a start date."};
+</script></body></html>

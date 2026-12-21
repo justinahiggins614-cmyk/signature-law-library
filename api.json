@@ -1,0 +1,53 @@
+{
+ "name": "The Signature Law Library",
+ "author": "Anonymous of Peace",
+ "free": true,
+ "version": "1.0.0",
+ "generated": "2026-12-21",
+ "base_url": "https://justinahiggins614-cmyk.github.io/signature-law-library/",
+ "records_stored": 340,
+ "issue_maps": 14,
+ "coverage": {
+  "federal": "Constitution, U.S. Code titles 1-54 (53 reserved), CFR titles 1-50 (35 reserved), Federal Rules (6 sets), Public Laws/Statutes at Large index",
+  "states": "50 states + DC + PR, GU, VI, AS, MP: constitution, statutes/code index, regulations index, court rules index each",
+  "stored": "metadata records stored here",
+  "referenced": "full law text referenced at official sources; harvester expandable toward full text where public-domain/licensing allows; never invented"
+ },
+ "elf_integration": {
+  "purpose": "ELF scans rants/stories locally on device, extracts issue keywords, queries this library for applicable state+federal candidates (potential only)",
+  "privacy": "rant/story text stays on device in ELF; only jurisdiction + extracted issue keywords are put in the query URL/fetch",
+  "human_url": "https://justinahiggins614-cmyk.github.io/signature-law-library/?jurisdiction=NC&issue=body-camera,eviction",
+  "machine_index": "https://justinahiggins614-cmyk.github.io/signature-law-library/api.json",
+  "data_index": "https://justinahiggins614-cmyk.github.io/signature-law-library/data/law-index.json",
+  "issue_map": "https://justinahiggins614-cmyk.github.io/signature-law-library/data/issue-map.json",
+  "pull_manifest": "https://justinahiggins614-cmyk.github.io/signature-law-library/pull-manifest.json",
+  "query_parameters": {
+   "jurisdiction": "state/territory code e.g. NC, or US for federal; ELF should query jurisdiction + US together",
+   "issue": "comma-separated issue slugs or keywords e.g. body-camera,eviction,police-conduct",
+   "q": "free keywords extracted locally from rant",
+   "level": "federal|state|territory",
+   "kind": "constitution|statute-code|statute-section|regulation|court-rules|session-laws"
+  },
+  "response_fields": [
+   "id",
+   "jurisdiction",
+   "level",
+   "kind",
+   "title",
+   "citation",
+   "official_source_url",
+   "authority_label",
+   "elements_to_check",
+   "source_date",
+   "status"
+  ],
+  "scan_design": "issue keywords -> issue-map elements -> state candidates + federal candidates -> ELF shows potential only with citation/source/elements, never a legal conclusion"
+ },
+ "endpoints": {
+  "index": "api.json",
+  "data": "data/law-index.json",
+  "issue_map": "data/issue-map.json",
+  "pull_manifest": "pull-manifest.json",
+  "accessible": "accessible.html"
+ }
+}

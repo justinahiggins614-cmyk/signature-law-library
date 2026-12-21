@@ -1,0 +1,218 @@
+[
+ {
+  "id": "JAH-LAW-SIG-0001",
+  "issue": "body-camera",
+  "keywords": [
+   "body camera",
+   "bodycam",
+   "body-worn",
+   "dashboard camera",
+   "recording disclosure",
+   "viewing"
+  ],
+  "elements_to_check": "Law enforcement recordings: preservation, disclosure/viewing, court-ordered release are separate tracks; check who is depicted, agency custody, deadlines.",
+  "scan": "ELF extracts keywords locally from rant/story; only jurisdiction + issue keywords query this index; candidates are potential only",
+  "citation_format": "Jurisdiction + citation + official_source_url + source_date + authority_label"
+ },
+ {
+  "id": "JAH-LAW-SIG-0002",
+  "issue": "public-records",
+  "keywords": [
+   "public record",
+   "records request",
+   "foia",
+   "sunshine",
+   "open records"
+  ],
+  "elements_to_check": "Public records: check record classification, exemptions, custodian, request form, fees, appeal route.",
+  "scan": "ELF extracts keywords locally from rant/story; only jurisdiction + issue keywords query this index; candidates are potential only",
+  "citation_format": "Jurisdiction + citation + official_source_url + source_date + authority_label"
+ },
+ {
+  "id": "JAH-LAW-SIG-0003",
+  "issue": "eviction",
+  "keywords": [
+   "evict",
+   "lockout",
+   "locked out",
+   "landlord",
+   "tenant",
+   "lease",
+   "rent",
+   "guest",
+   "occupant"
+  ],
+  "elements_to_check": "Landlord-tenant: tenant vs guest vs occupant status, notice, court process; self-help limits.",
+  "scan": "ELF extracts keywords locally from rant/story; only jurisdiction + issue keywords query this index; candidates are potential only",
+  "citation_format": "Jurisdiction + citation + official_source_url + source_date + authority_label"
+ },
+ {
+  "id": "JAH-LAW-SIG-0004",
+  "issue": "trespass",
+  "keywords": [
+   "trespass",
+   "unwelcome",
+   "banned",
+   "told to leave",
+   "refused to leave",
+   "entered"
+  ],
+  "elements_to_check": "Trespass: authority to exclude, notice, entry/remaining after notice, exceptions.",
+  "scan": "ELF extracts keywords locally from rant/story; only jurisdiction + issue keywords query this index; candidates are potential only",
+  "citation_format": "Jurisdiction + citation + official_source_url + source_date + authority_label"
+ },
+ {
+  "id": "JAH-LAW-SIG-0005",
+  "issue": "police-conduct",
+  "keywords": [
+   "officer",
+   "police",
+   "badge",
+   "sheriff",
+   "deputy",
+   "arrest",
+   "search",
+   "seizure",
+   "force"
+  ],
+  "elements_to_check": "Police conduct: agency policy vs statute vs constitutional claim; complaint channel, evidence, timelines.",
+  "scan": "ELF extracts keywords locally from rant/story; only jurisdiction + issue keywords query this index; candidates are potential only",
+  "citation_format": "Jurisdiction + citation + official_source_url + source_date + authority_label"
+ },
+ {
+  "id": "JAH-LAW-SIG-0006",
+  "issue": "recording",
+  "keywords": [
+   "recorded",
+   "recording",
+   "video",
+   "audio",
+   "wiretap",
+   "consent to record"
+  ],
+  "elements_to_check": "Recording/interception: public vs private, one/two-party consent, audio vs video, publication.",
+  "scan": "ELF extracts keywords locally from rant/story; only jurisdiction + issue keywords query this index; candidates are potential only",
+  "citation_format": "Jurisdiction + citation + official_source_url + source_date + authority_label"
+ },
+ {
+  "id": "JAH-LAW-SIG-0007",
+  "issue": "harassment-threats",
+  "keywords": [
+   "harass",
+   "threat",
+   "stalk",
+   "intimidat",
+   "repeated texts"
+  ],
+  "elements_to_check": "Harassment/threats: course of conduct, credible threat, protective order elements.",
+  "scan": "ELF extracts keywords locally from rant/story; only jurisdiction + issue keywords query this index; candidates are potential only",
+  "citation_format": "Jurisdiction + citation + official_source_url + source_date + authority_label"
+ },
+ {
+  "id": "JAH-LAW-SIG-0008",
+  "issue": "property-damage",
+  "keywords": [
+   "damage",
+   "broke",
+   "smashed",
+   "vandal",
+   "door",
+   "window",
+   "stole",
+   "theft"
+  ],
+  "elements_to_check": "Property crime/damage: ownership, intent, value, identification evidence.",
+  "scan": "ELF extracts keywords locally from rant/story; only jurisdiction + issue keywords query this index; candidates are potential only",
+  "citation_format": "Jurisdiction + citation + official_source_url + source_date + authority_label"
+ },
+ {
+  "id": "JAH-LAW-SIG-0009",
+  "issue": "assault",
+  "keywords": [
+   "hit",
+   "beat",
+   "assault",
+   "blood",
+   "injury",
+   "punched",
+   "attacked"
+  ],
+  "elements_to_check": "Assault/injury: act, intent, injury level, self-defense, medical evidence.",
+  "scan": "ELF extracts keywords locally from rant/story; only jurisdiction + issue keywords query this index; candidates are potential only",
+  "citation_format": "Jurisdiction + citation + official_source_url + source_date + authority_label"
+ },
+ {
+  "id": "JAH-LAW-SIG-0010",
+  "issue": "civil-rights",
+  "keywords": [
+   "civil rights",
+   "discriminat",
+   "retaliat",
+   "first amendment",
+   "fourth amendment",
+   "due process"
+  ],
+  "elements_to_check": "Civil rights: state action, protected right/activity, causation, immunities, filing deadlines.",
+  "scan": "ELF extracts keywords locally from rant/story; only jurisdiction + issue keywords query this index; candidates are potential only",
+  "citation_format": "Jurisdiction + citation + official_source_url + source_date + authority_label"
+ },
+ {
+  "id": "JAH-LAW-SIG-0011",
+  "issue": "consumer",
+  "keywords": [
+   "scam",
+   "fraud",
+   "contract",
+   "refund",
+   "debt",
+   "collector"
+  ],
+  "elements_to_check": "Consumer: contract terms, deception elements, regulator complaint vs court claim.",
+  "scan": "ELF extracts keywords locally from rant/story; only jurisdiction + issue keywords query this index; candidates are potential only",
+  "citation_format": "Jurisdiction + citation + official_source_url + source_date + authority_label"
+ },
+ {
+  "id": "JAH-LAW-SIG-0012",
+  "issue": "employment",
+  "keywords": [
+   "fired",
+   "employer",
+   "wages",
+   "workplace",
+   "overtime"
+  ],
+  "elements_to_check": "Employment: status, wage/hour, discrimination/retaliation elements, agency charge deadlines.",
+  "scan": "ELF extracts keywords locally from rant/story; only jurisdiction + issue keywords query this index; candidates are potential only",
+  "citation_format": "Jurisdiction + citation + official_source_url + source_date + authority_label"
+ },
+ {
+  "id": "JAH-LAW-SIG-0013",
+  "issue": "court-procedure",
+  "keywords": [
+   "court",
+   "lawsuit",
+   "sue",
+   "filing",
+   "deadline",
+   "hearing",
+   "appeal"
+  ],
+  "elements_to_check": "Procedure: jurisdiction, venue, service, deadlines, forms, fees.",
+  "scan": "ELF extracts keywords locally from rant/story; only jurisdiction + issue keywords query this index; candidates are potential only",
+  "citation_format": "Jurisdiction + citation + official_source_url + source_date + authority_label"
+ },
+ {
+  "id": "JAH-LAW-SIG-0014",
+  "issue": "evidence",
+  "keywords": [
+   "evidence",
+   "screenshot",
+   "witness",
+   "photo",
+   "preserve"
+  ],
+  "elements_to_check": "Evidence: preservation, authentication, chain of custody, hearsay, originals.",
+  "scan": "ELF extracts keywords locally from rant/story; only jurisdiction + issue keywords query this index; candidates are potential only",
+  "citation_format": "Jurisdiction + citation + official_source_url + source_date + authority_label"
+ }
+]

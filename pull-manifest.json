@@ -1,0 +1,29 @@
+{
+ "name": "signature-law-library",
+ "pull": [
+  {
+   "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/api.json",
+   "use": "ELF applicable-law scan index"
+  },
+  {
+   "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/data/law-index.json",
+   "use": "full stored metadata records"
+  },
+  {
+   "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/data/issue-map.json",
+   "use": "rant keyword -> issue/elements map"
+  },
+  {
+   "url": "https://justinahiggins614-cmyk.github.io/signature-law-library/?jurisdiction=NC&issue=body-camera",
+   "use": "human candidate view"
+  }
+ ],
+ "query_parameters": {
+  "jurisdiction": "state/territory code e.g. NC, or US for federal; ELF should query jurisdiction + US together",
+  "issue": "comma-separated issue slugs or keywords e.g. body-camera,eviction,police-conduct",
+  "q": "free keywords extracted locally from rant",
+  "level": "federal|state|territory",
+  "kind": "constitution|statute-code|statute-section|regulation|court-rules|session-laws"
+ },
+ "privacy": "rant/story text stays on device in ELF; only jurisdiction + extracted issue keywords are put in the query URL/fetch"
+}
