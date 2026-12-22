@@ -1,0 +1,31 @@
+# The Signature Law Library
+
+By Anonymous of Peace. Free to use. No payment needed.
+Legal information, not legal advice.
+
+Official-source-referenced index of federal and state law: U.S. Code titles 1-54,
+CFR titles 1-50, Federal Rules, and constitution/statutes/regulations/court-rules
+indexes for all 50 states, DC, PR, GU, VI, AS, MP.
+
+Stored vs referenced: 340 metadata records are stored here; full law text is
+referenced at official sources and never invented. Candidates are potential only.
+
+Violation Catalog: 484 violation types, 20 categories, alike-grouped, potential
+only — a reported event is not a conclusion, and this is not a claim of every
+possible violation.
+
+Privacy: ELF scans rants/stories locally on device and extracts issue keywords;
+only jurisdiction + extracted issue keywords are put in the query URL/fetch.
+Rant/story text stays on device. No case facts are sent.
+
+## Links (plain URLs)
+Site: https://justinahiggins614-cmyk.github.io/signature-law-library/
+Violations catalog (484 types): https://justinahiggins614-cmyk.github.io/signature-law-library/violations.html
+Violations data: https://justinahiggins614-cmyk.github.io/signature-law-library/data/violations.json
+API: https://justinahiggins614-cmyk.github.io/signature-law-library/api.json
+Plain text: https://justinahiggins614-cmyk.github.io/signature-law-library/accessible.txt
+Accessible HTML: https://justinahiggins614-cmyk.github.io/signature-law-library/accessible.html
+Law data index: https://justinahiggins614-cmyk.github.io/signature-law-library/data/law-index.json
+Issue map: https://justinahiggins614-cmyk.github.io/signature-law-library/data/issue-map.json
+Pull manifest: https://justinahiggins614-cmyk.github.io/signature-law-library/pull-manifest.json
+ELF query example: https://justinahiggins614-cmyk.github.io/signature-law-library/?jurisdiction=NC&issue=body-camera,eviction

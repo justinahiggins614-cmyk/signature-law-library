@@ -7,6 +7,13 @@
  "base_url": "https://justinahiggins614-cmyk.github.io/signature-law-library/",
  "records_stored": 340,
  "issue_maps": 14,
+ "violations": {
+  "count": 484,
+  "categories": 20,
+  "endpoint": "https://justinahiggins614-cmyk.github.io/signature-law-library/violations.html",
+  "data": "https://justinahiggins614-cmyk.github.io/signature-law-library/data/violations.json",
+  "label": "484 violation types, alike-grouped, potential only \u2014 a reported event is not a conclusion"
+ },
  "coverage": {
   "federal": "Constitution, U.S. Code titles 1-54 (53 reserved), CFR titles 1-50 (35 reserved), Federal Rules (6 sets), Public Laws/Statutes at Large index",
   "states": "50 states + DC + PR, GU, VI, AS, MP: constitution, statutes/code index, regulations index, court rules index each",
@@ -48,6 +55,11 @@
   "data": "data/law-index.json",
   "issue_map": "data/issue-map.json",
   "pull_manifest": "pull-manifest.json",
-  "accessible": "accessible.html"
- }
+  "accessible": "accessible.html",
+  "llms": "llms.txt",
+  "accessible_txt": "accessible.txt",
+  "violations": "violations.html",
+  "violations_data": "data/violations.json"
+ },
+ "free_label": "Free to use"
 }
