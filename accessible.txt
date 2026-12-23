@@ -1708,3 +1708,5 @@ JAH-LAW-000340 | MP | territory | court-rules | Northern Mariana Islands Court R
   Authority: binding within jurisdiction if current official text; index page links to official sources — verify at official legislature/court/agency
   Elements: Current official text, effective/amendment date, elements, definitions, jurisdiction, binding vs persuasive.
   Official source: https://www.usa.gov/state-local-governments
+
+Service: AI scan first (tell what happened, laws matched on device), then Information search.

@@ -12,24 +12,26 @@ a{color:var(--blue)}.muted{color:var(--muted)}.pill{display:inline-block;border:
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
 <header><p class="gold">∞ THE SIGNATURE LAW LIBRARY · FREE TO USE</p>
-<h1>All state &amp; federal laws, <span class="gold">one library.</span></h1>
+<h1>Tell what happened. <span class="gold">Find the laws that may apply.</span></h1>
+<p><strong>AI scan</strong> below: paste your story, it is scanned on this device and matched to state + federal laws. Or use <strong>Information</strong> to search the library yourself — all state &amp; federal laws, one library.</p>
 <p>Federal Constitution, U.S. Code titles 1–54, CFR titles 1–50, Federal Rules, Public Laws index — plus all 50 states, DC, and territories (PR, GU, VI, AS, MP): constitution, statutes/code, regulations, and court rules for each.</p>
 <p class="muted">Stored here: metadata index records. Full law text: referenced at official sources, harvester expandable where public-domain/licensing allows. Never invented law text or citations. Legal information, not legal advice. Candidates are potential only — elements and evidence decide, only a court/agency concludes.</p>
+<p><a href="#ai-scan"><strong>AI scan — do it now</strong></a> · <a href="#information"><strong>Information — search the laws</strong></a> · <a href="violations.html">Violation Catalog (484)</a></p>
 <p><a href="accessible.html">Accessible plain version</a> · <a href="api.json">api.json</a> · <a href="pull-manifest.json">pull-manifest.json</a> · <a href="https://justinahiggins614-cmyk.github.io/signature-case-advocate/v2/">ELF 2.0</a> · <a href="https://justinahiggins614-cmyk.github.io/signature-anything-maker-2-0/">Anything Maker 2.0</a></p></header>
 <main>
-<section class="card" aria-label="Search"><h2>Search the library</h2><div class="row">
+<section class="card" id="ai-scan" aria-label="AI scan"><h2>AI scan — tell what happened, get applicable laws</h2>
+<p>Paste a rant or story. It is scanned <strong>locally on this device</strong>; only the jurisdiction and extracted issue keywords go into the library query. ELF uses the same format.</p>
+<label>Jurisdiction code<input id="scanJur" value="NC" maxlength="2"></label>
+<label>Your story (stays on device)<textarea id="rant" rows="5" placeholder="Tell what happened in your own words…"></textarea></label>
+<button id="scanBtn">Run the AI scan</button>
+<p id="scanOut" role="status"></p><div id="scanResults"></div></section>
+
+<section class="card" id="information" aria-label="Information"><h2>Information — search state &amp; federal laws</h2><div class="row">
 <label>Jurisdiction<select id="jur"></select></label>
 <label>Level<select id="level"><option value="">All levels</option><option>federal</option><option>state</option><option>territory</option></select></label>
 <label>Kind<select id="kind"><option value="">All kinds</option><option>constitution</option><option>statute-code</option><option>statute-section</option><option>regulation</option><option>court-rules</option><option>session-laws</option></select></label>
 <label>Keywords<input id="q" placeholder="body camera, eviction, Title 18…"></label></div>
 <p id="count" class="muted" role="status"></p><div id="results"></div></section>
-
-<section class="card" aria-label="Rant scan"><h2>ELF rant scan — applicable laws</h2>
-<p>Paste a rant or story. It is scanned <strong>locally on this device</strong>; only the jurisdiction and extracted issue keywords go into the library query. ELF uses the same format.</p>
-<label>Jurisdiction code<input id="scanJur" value="NC" maxlength="2"></label>
-<label>Your story (stays on device)<textarea id="rant" rows="5" placeholder="Tell what happened in your own words…"></textarea></label>
-<button id="scanBtn">Scan for applicable state + federal laws</button>
-<p id="scanOut" role="status"></p><div id="scanResults"></div></section>
 
 <section class="card" aria-label="Deadline calculator"><h2>Deadline / limitations estimator</h2>
 <p class="muted">Estimator only, not legal advice. Verify the real deadline in the cited law and court rules; counting rules, weekends, holidays, tolling, and service can change it.</p>

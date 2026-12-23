@@ -29,3 +29,5 @@ Law data index: https://justinahiggins614-cmyk.github.io/signature-law-library/d
 Issue map: https://justinahiggins614-cmyk.github.io/signature-law-library/data/issue-map.json
 Pull manifest: https://justinahiggins614-cmyk.github.io/signature-law-library/pull-manifest.json
 ELF query example: https://justinahiggins614-cmyk.github.io/signature-law-library/?jurisdiction=NC&issue=body-camera,eviction
+
+Service: AI scan (#ai-scan, do-it first) and Information (#information search) on the home page.

@@ -1,0 +1,2 @@
+2026-12-22 service-first clean 2.0: headline "Tell what happened. Find the laws that may apply."; AI scan section first (do-it), Information search second, both labeled; violations page links back to Information/AI scan; data, scan logic, and wording preserved.
+Rollback: git revert the commit that added this entry.

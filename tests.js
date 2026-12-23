@@ -40,4 +40,6 @@ const atxt=fs.readFileSync(__dirname+"/accessible.txt","utf8");
 ok(atxt.includes("484 violation types")&&atxt.includes("JAH-LAW-000001")&&atxt.includes("stays on device"),"accessible.txt trio");
 const viol=fs.readFileSync(__dirname+"/violations.html","utf8");
 ok(!viol.includes("Every Possible Violation")&&viol.includes("484 types, alike-grouped (potential only)"),"violations H1 honest");
+ok(html.includes("Tell what happened")&&html.indexOf('id="ai-scan"')<html.indexOf('id="information"'),"service-first scan before information");
+ok(html.includes("AI scan — tell what happened")&&html.includes("Information — search"),"Information/AI scan labels");
 console.log("PASS",n,"tests; rant issues:",issues.join(","),"; query:",qs,"; candidates:",cands.length);
